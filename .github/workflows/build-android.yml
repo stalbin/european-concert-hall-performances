@@ -43,3 +43,20 @@ jobs:
         run: ./gradlew --no-daemon assembleDebug
 
       - name: Bygg Play-version (AAB)
+        if: env.KEYSTORE_FILE != ''
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: ./gradlew --no-daemon bundleRelease
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: european-concert-halls-debug-apk
+          path: android/app/build/outputs/apk/debug/*.apk
+
+      - uses: actions/upload-artifact@v4
+        if: env.KEYSTORE_FILE != ''
+        with:
+          name: european-concert-halls-play-aab
+          path: android/app/build/outputs/bundle/release/*.aab
