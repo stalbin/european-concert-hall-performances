@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">European Concert Halls</string>
+    <string name="cd_search_open">Concerten zoeken</string>
+    <string name="cd_search_close">Zoeken sluiten</string>
+    <string name="cd_about">Over de app</string>
+    <string name="no_performances">Geen concerten.</string>
+    <string name="retry">Opnieuw proberen</string>
+    <string name="city_placeholder">Plaats</string>
+    <string name="cd_all_cities">Alle plaatsen</string>
+    <string name="from_today">Vanaf vandaag</string>
+    <string name="from_date">Vanaf %1$s</string>
+    <string name="date_show">Tonen</string>
+    <string name="date_title">Concerten tonen vanaf</string>
+    <string name="search_placeholder">Zoek concert of concertzaal</string>
+    <string name="cd_clear_search">Zoekopdracht wissen</string>
+    <string name="all_houses">Alle concertzalen</string>
+    <string name="nothing_matches">Geen concerten gevonden.</string>
+    <string name="show_all">Alles tonen</string>
+    <string name="today">Vandaag</string>
+    <string name="tomorrow">Morgen</string>
+    <string name="status_sold_out">Uitverkocht</string>
+    <string name="status_cancelled">Geannuleerd</string>
+    <string name="status_few_left">Laatste kaarten</string>
+    <string name="footer">Bijgewerkt %1$s. De concerten worden eenmaal per dag opgehaald van de websites van de concertzalen – controleer altijd tijd en plaats bij de concertzaal voordat je kaartjes koopt.</string>
+    <string name="unknown">onbekend</string>
+    <string name="choose_houses">Concertzalen kiezen</string>
+    <string name="none_selected_hint">Niets gekozen = alle concertzalen worden getoond.</string>
+    <string name="season_summer">festival</string>
+    <string name="season_project">onafhankelijk operagezelschap</string>
+    <string name="season_district">regionale opera</string>
+    <string name="none_right_now">momenteel geen</string>
+    <string name="close">Sluiten</string>
+    <string name="about_title">Over European Concert Halls</string>
+    <string name="about_text">Concerten in concertzalen, bij orkesten, in jazzclubs en op muziekfestivals in heel Europa – orkestmuziek, kamermuziek, recitals, koormuziek, opera in concertvorm en jazz – op één plek verzameld, vanaf vandaag. Tik op een concert om meer te lezen op de eigen pagina van de concertzaal.</string>
+    <string name="updated">Bijgewerkt %1$s</string>
+    <string name="error_no_data">De concerten konden niet worden opgehaald. Controleer je internetverbinding en probeer het opnieuw.</string>
+    <string name="error_offline">Geen verbinding – de laatst opgehaalde concerten worden getoond.</string>
+    <string name="note_premiere">Première</string>
+    <string name="note_period">Speelt %1$s</string>
+    <string name="note_other_organizer">Andere organisator</string>
+    <string name="tap_for_info">Tik voor meer informatie</string>
+    <string name="tickets">Kaarten</string>
+    <string name="country_ru">Russische Federatie</string>
+    <string name="coverage_note">Omvat een selectie grotere concertzalen en festivals – niet elk podium in Europa. Er komen er geleidelijk meer bij.</string>
+    <string name="unreachable_note">De agenda\'s van sommige concertzalen kunnen momenteel niet automatisch worden gelezen, daarom ontbreken hun concerten in de app.</string>
+    <string name="add_to_calendar">Toevoegen aan agenda</string>
+    <string name="no_calendar_app">Geen agenda-app gevonden op deze telefoon.</string>
+    <string name="genre_orchestra">Orkest</string>
+    <string name="genre_chamber">Kamermuziek</string>
+    <string name="genre_recital">Recital</string>
+    <string name="genre_choral">Koor &amp; zang</string>
+    <string name="genre_opera">Opera</string>
+    <string name="genre_jazz">Jazz</string>
+    <string name="genre_family">Familie</string>
+    <string name="genre_other">Overig</string>
+    <string name="fmt_day">EEEE d MMMM</string>
+    <string name="fmt_day_year">EEEE d MMMM yyyy</string>
+    <string name="fmt_short">d MMM</string>
+    <string name="fmt_short_year">d MMM yyyy</string>
+    <plurals name="n_houses">
+        <item quantity="one">%d concertzaal</item>
+        <item quantity="other">%d concertzalen</item>
+    </plurals>
+    <plurals name="n_selected">
+        <item quantity="one">%d gekozen</item>
+        <item quantity="other">%d gekozen</item>
+    </plurals>
+    <plurals name="n_performances">
+        <item quantity="one">%d concert</item>
+        <item quantity="other">%d concerten</item>
+    </plurals>
+    <plurals name="n_countries">
+        <item quantity="one">%d land</item>
+        <item quantity="other">%d landen</item>
+    </plurals>
+</resources>

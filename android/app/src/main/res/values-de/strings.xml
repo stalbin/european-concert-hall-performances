@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">European Concert Halls</string>
+    <string name="cd_search_open">Konzerte suchen</string>
+    <string name="cd_search_close">Suche schließen</string>
+    <string name="cd_about">Über die App</string>
+    <string name="no_performances">Keine Konzerte.</string>
+    <string name="retry">Erneut versuchen</string>
+    <string name="city_placeholder">Stadt</string>
+    <string name="cd_all_cities">Alle Städte</string>
+    <string name="from_today">Ab heute</string>
+    <string name="from_date">Ab %1$s</string>
+    <string name="date_show">Anzeigen</string>
+    <string name="date_title">Konzerte anzeigen ab</string>
+    <string name="search_placeholder">Konzert oder Konzerthaus suchen</string>
+    <string name="cd_clear_search">Suche löschen</string>
+    <string name="all_houses">Alle Konzerthäuser</string>
+    <string name="nothing_matches">Keine passenden Konzerte.</string>
+    <string name="show_all">Alle anzeigen</string>
+    <string name="today">Heute</string>
+    <string name="tomorrow">Morgen</string>
+    <string name="status_sold_out">Ausverkauft</string>
+    <string name="status_cancelled">Abgesagt</string>
+    <string name="status_few_left">Wenige Karten</string>
+    <string name="footer">Aktualisiert %1$s. Die Konzerte werden einmal täglich von den Websites der Konzerthäuser abgerufen – prüfen Sie Zeit und Ort immer beim Konzerthaus, bevor Sie Karten kaufen.</string>
+    <string name="unknown">unbekannt</string>
+    <string name="choose_houses">Konzerthäuser auswählen</string>
+    <string name="none_selected_hint">Keine Auswahl = alle Konzerthäuser werden angezeigt.</string>
+    <string name="season_summer">Festival</string>
+    <string name="season_project">freie Operncompagnie</string>
+    <string name="season_district">Regionaloper</string>
+    <string name="none_right_now">derzeit keine</string>
+    <string name="close">Schließen</string>
+    <string name="about_title">Über European Concert Halls</string>
+    <string name="about_text">Konzerte in Konzerthäusern, bei Orchestern, in Jazzclubs und bei Musikfestivals in ganz Europa – Orchestermusik, Kammermusik, Recitals, Chormusik, konzertante Oper und Jazz – ab heute an einem Ort gesammelt. Tippen Sie auf ein Konzert, um auf der Seite des Konzerthauses mehr zu erfahren.</string>
+    <string name="updated">Aktualisiert %1$s</string>
+    <string name="error_no_data">Die Konzerte konnten nicht geladen werden. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.</string>
+    <string name="error_offline">Keine Verbindung – es werden die zuletzt geladenen Konzerte angezeigt.</string>
+    <string name="note_premiere">Premiere</string>
+    <string name="note_period">Gespielt %1$s</string>
+    <string name="note_other_organizer">Anderer Veranstalter</string>
+    <string name="tap_for_info">Tippen für mehr Informationen</string>
+    <string name="tickets">Karten</string>
+    <string name="country_ru">Russische Föderation</string>
+    <string name="coverage_note">Umfasst eine Auswahl größerer Konzerthäuser und Festivals – nicht jede Bühne in Europa. Weitere kommen nach und nach hinzu.</string>
+    <string name="unreachable_note">Die Spielpläne einiger Konzerthäuser lassen sich derzeit nicht automatisch einlesen, deshalb fehlen ihre Konzerte in der App.</string>
+    <string name="add_to_calendar">Zum Kalender hinzufügen</string>
+    <string name="no_calendar_app">Auf diesem Telefon wurde keine Kalender-App gefunden.</string>
+    <string name="genre_orchestra">Orchester</string>
+    <string name="genre_chamber">Kammermusik</string>
+    <string name="genre_recital">Recital</string>
+    <string name="genre_choral">Chor &amp; Gesang</string>
+    <string name="genre_opera">Oper</string>
+    <string name="genre_jazz">Jazz</string>
+    <string name="genre_family">Familie</string>
+    <string name="genre_other">Sonstiges</string>
+    <string name="fmt_day">EEEE, d. MMMM</string>
+    <string name="fmt_day_year">EEEE, d. MMMM yyyy</string>
+    <string name="fmt_short">d. MMM</string>
+    <string name="fmt_short_year">d. MMM yyyy</string>
+    <plurals name="n_houses">
+        <item quantity="one">%d Konzerthaus</item>
+        <item quantity="other">%d Konzerthäuser</item>
+    </plurals>
+    <plurals name="n_selected">
+        <item quantity="one">%d ausgewählt</item>
+        <item quantity="other">%d ausgewählt</item>
+    </plurals>
+    <plurals name="n_performances">
+        <item quantity="one">%d Konzert</item>
+        <item quantity="other">%d Konzerte</item>
+    </plurals>
+    <plurals name="n_countries">
+        <item quantity="one">%d Land</item>
+        <item quantity="other">%d Länder</item>
+    </plurals>
+</resources>

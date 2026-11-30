@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">European Concert Halls</string>
+    <string name="cd_search_open">Koncertek keresése</string>
+    <string name="cd_search_close">Keresés bezárása</string>
+    <string name="cd_about">Az alkalmazásról</string>
+    <string name="no_performances">Nincs koncert.</string>
+    <string name="retry">Újra</string>
+    <string name="city_placeholder">Város</string>
+    <string name="cd_all_cities">Minden város</string>
+    <string name="from_today">Mától</string>
+    <string name="from_date">Ettől: %1$s</string>
+    <string name="date_show">Mutasd</string>
+    <string name="date_title">Koncertek megjelenítése ettől:</string>
+    <string name="search_placeholder">Koncert vagy koncertterem keresése</string>
+    <string name="cd_clear_search">Keresés törlése</string>
+    <string name="all_houses">Minden koncertterem</string>
+    <string name="nothing_matches">Nincs megfelelő koncert.</string>
+    <string name="show_all">Összes mutatása</string>
+    <string name="today">Ma</string>
+    <string name="tomorrow">Holnap</string>
+    <string name="status_sold_out">Telt ház</string>
+    <string name="status_cancelled">Elmarad</string>
+    <string name="status_few_left">Kevés jegy</string>
+    <string name="footer">Frissítve: %1$s. A koncerteket naponta egyszer töltjük le a koncerttermek honlapjairól – jegyvásárlás előtt mindig ellenőrizze az időpontot és a helyszínt a koncertteremnél.</string>
+    <string name="unknown">ismeretlen</string>
+    <string name="choose_houses">Koncerttermek kiválasztása</string>
+    <string name="none_selected_hint">Nincs kiválasztás = minden koncertterem látható.</string>
+    <string name="season_summer">fesztivál</string>
+    <string name="season_project">független operatársulat</string>
+    <string name="season_district">regionális opera</string>
+    <string name="none_right_now">jelenleg nincs</string>
+    <string name="close">Bezárás</string>
+    <string name="about_title">A European Concert Halls névjegye</string>
+    <string name="about_text">Koncerttermek, zenekarok, jazzklubok és zenei fesztiválok koncertjei egész Európából – zenekari zene, kamarazene, szólóestek, kórusmű, koncertszerű opera és jazz – egy helyen, mától kezdve. Koppintson egy koncertre, hogy többet olvasson a koncertterem oldalán.</string>
+    <string name="updated">Frissítve: %1$s</string>
+    <string name="error_no_data">Nem sikerült letölteni a koncerteket. Ellenőrizze az internetkapcsolatot, és próbálja újra.</string>
+    <string name="error_offline">Nincs kapcsolat – a legutóbb letöltött koncertek láthatók.</string>
+    <string name="note_premiere">Bemutató</string>
+    <string name="note_period">Műsoron: %1$s</string>
+    <string name="note_other_organizer">Más szervező</string>
+    <string name="tap_for_info">Koppintson a részletekért</string>
+    <string name="tickets">Jegyek</string>
+    <string name="country_ru">Oroszországi Föderáció</string>
+    <string name="coverage_note">Nagyobb koncerttermek és fesztiválok válogatása – nem Európa összes színpada. Továbbiak folyamatosan kerülnek be.</string>
+    <string name="unreachable_note">Néhány koncertterem műsorát jelenleg nem lehet automatikusan beolvasni, ezért koncertjeik hiányoznak az alkalmazásból.</string>
+    <string name="add_to_calendar">Hozzáadás a naptárhoz</string>
+    <string name="no_calendar_app">Nem található naptáralkalmazás a telefonon.</string>
+    <string name="genre_orchestra">Zenekari</string>
+    <string name="genre_chamber">Kamarazene</string>
+    <string name="genre_recital">Szólóest</string>
+    <string name="genre_choral">Kórus és ének</string>
+    <string name="genre_opera">Opera</string>
+    <string name="genre_jazz">Jazz</string>
+    <string name="genre_family">Család</string>
+    <string name="genre_other">Egyéb</string>
+    <string name="fmt_day">MMMM d., EEEE</string>
+    <string name="fmt_day_year">yyyy. MMMM d., EEEE</string>
+    <string name="fmt_short">MMM d.</string>
+    <string name="fmt_short_year">yyyy. MMM d.</string>
+    <plurals name="n_houses">
+        <item quantity="one">%d koncertterem</item>
+        <item quantity="other">%d koncertterem</item>
+    </plurals>
+    <plurals name="n_selected">
+        <item quantity="one">%d kiválasztva</item>
+        <item quantity="other">%d kiválasztva</item>
+    </plurals>
+    <plurals name="n_performances">
+        <item quantity="one">%d koncert</item>
+        <item quantity="other">%d koncert</item>
+    </plurals>
+    <plurals name="n_countries">
+        <item quantity="one">%d ország</item>
+        <item quantity="other">%d ország</item>
+    </plurals>
+</resources>

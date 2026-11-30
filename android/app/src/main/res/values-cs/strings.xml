@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">European Concert Halls</string>
+    <string name="cd_search_open">Hledat koncerty</string>
+    <string name="cd_search_close">Zavřít hledání</string>
+    <string name="cd_about">O aplikaci</string>
+    <string name="no_performances">Žádné koncerty.</string>
+    <string name="retry">Zkusit znovu</string>
+    <string name="city_placeholder">Město</string>
+    <string name="cd_all_cities">Všechna města</string>
+    <string name="from_today">Od dneška</string>
+    <string name="from_date">Od %1$s</string>
+    <string name="date_show">Zobrazit</string>
+    <string name="date_title">Zobrazit koncerty od</string>
+    <string name="search_placeholder">Hledat koncert nebo sál</string>
+    <string name="cd_clear_search">Vymazat hledání</string>
+    <string name="all_houses">Všechny koncertní sály</string>
+    <string name="nothing_matches">Žádné odpovídající koncerty.</string>
+    <string name="show_all">Zobrazit vše</string>
+    <string name="today">Dnes</string>
+    <string name="tomorrow">Zítra</string>
+    <string name="status_sold_out">Vyprodáno</string>
+    <string name="status_cancelled">Zrušeno</string>
+    <string name="status_few_left">Poslední vstupenky</string>
+    <string name="footer">Aktualizováno %1$s. Koncerty se načítají jednou denně z webů koncertních sálů – před nákupem vstupenek si vždy ověřte čas a místo u pořadatele.</string>
+    <string name="unknown">neznámé</string>
+    <string name="choose_houses">Vybrat koncertní sály</string>
+    <string name="none_selected_hint">Bez výběru = zobrazí se všechny sály.</string>
+    <string name="season_summer">festival</string>
+    <string name="season_project">nezávislý operní soubor</string>
+    <string name="season_district">regionální opera</string>
+    <string name="none_right_now">momentálně žádná</string>
+    <string name="close">Zavřít</string>
+    <string name="about_title">O aplikaci European Concert Halls</string>
+    <string name="about_text">Koncerty v koncertních sálech, orchestrů, jazzových klubů a hudebních festivalů z celé Evropy – orchestrální a komorní hudba, recitály, sborová hudba, opera v koncertním provedení a jazz – na jednom místě, ode dneška. Klepnutím na koncert se dozvíte více na stránce sálu.</string>
+    <string name="updated">Aktualizováno %1$s</string>
+    <string name="error_no_data">Koncerty se nepodařilo načíst. Zkontrolujte připojení k internetu a zkuste to znovu.</string>
+    <string name="error_offline">Bez připojení – zobrazují se naposledy načtené koncerty.</string>
+    <string name="note_premiere">Premiéra</string>
+    <string name="note_period">Hraje se %1$s</string>
+    <string name="note_other_organizer">Jiný pořadatel</string>
+    <string name="tap_for_info">Klepněte pro více informací</string>
+    <string name="tickets">Vstupenky</string>
+    <string name="country_ru">Ruská federace</string>
+    <string name="coverage_note">Zahrnuje výběr větších koncertních sálů a festivalů – ne všechna pódia v Evropě. Další budou postupně přibývat.</string>
+    <string name="unreachable_note">Programy některých sálů zatím nelze načíst automaticky, proto jejich koncerty v aplikaci chybí.</string>
+    <string name="add_to_calendar">Přidat do kalendáře</string>
+    <string name="no_calendar_app">V telefonu nebyla nalezena žádná aplikace kalendáře.</string>
+    <string name="genre_orchestra">Orchestr</string>
+    <string name="genre_chamber">Komorní hudba</string>
+    <string name="genre_recital">Recitál</string>
+    <string name="genre_choral">Sbor a zpěv</string>
+    <string name="genre_opera">Opera</string>
+    <string name="genre_jazz">Jazz</string>
+    <string name="genre_family">Rodina</string>
+    <string name="genre_other">Ostatní</string>
+    <string name="fmt_day">EEEE d. MMMM</string>
+    <string name="fmt_day_year">EEEE d. MMMM yyyy</string>
+    <string name="fmt_short">d. MMM</string>
+    <string name="fmt_short_year">d. MMM yyyy</string>
+    <plurals name="n_houses">
+        <item quantity="one">%d koncertní sál</item>
+        <item quantity="few">%d koncertní sály</item>
+        <item quantity="many">%d koncertního sálu</item>
+        <item quantity="other">%d koncertních sálů</item>
+    </plurals>
+    <plurals name="n_selected">
+        <item quantity="one">%d vybrán</item>
+        <item quantity="few">%d vybrány</item>
+        <item quantity="many">%d vybráno</item>
+        <item quantity="other">%d vybráno</item>
+    </plurals>
+    <plurals name="n_performances">
+        <item quantity="one">%d koncert</item>
+        <item quantity="few">%d koncerty</item>
+        <item quantity="many">%d koncertu</item>
+        <item quantity="other">%d koncertů</item>
+    </plurals>
+    <plurals name="n_countries">
+        <item quantity="one">%d země</item>
+        <item quantity="few">%d země</item>
+        <item quantity="many">%d země</item>
+        <item quantity="other">%d zemí</item>
+    </plurals>
+</resources>

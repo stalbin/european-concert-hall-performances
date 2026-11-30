@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">European Concert Halls</string>
+    <string name="cd_search_open">Konser ara</string>
+    <string name="cd_search_close">Aramayı kapat</string>
+    <string name="cd_about">Uygulama hakkında</string>
+    <string name="no_performances">Konser yok.</string>
+    <string name="retry">Tekrar dene</string>
+    <string name="city_placeholder">Şehir</string>
+    <string name="cd_all_cities">Tüm şehirler</string>
+    <string name="from_today">Bugünden itibaren</string>
+    <string name="from_date">%1$s tarihinden itibaren</string>
+    <string name="date_show">Göster</string>
+    <string name="date_title">Şu tarihten itibaren konserleri göster</string>
+    <string name="search_placeholder">Konser veya konser salonu ara</string>
+    <string name="cd_clear_search">Aramayı temizle</string>
+    <string name="all_houses">Tüm konser salonları</string>
+    <string name="nothing_matches">Eşleşen konser yok.</string>
+    <string name="show_all">Tümünü göster</string>
+    <string name="today">Bugün</string>
+    <string name="tomorrow">Yarın</string>
+    <string name="status_sold_out">Tükendi</string>
+    <string name="status_cancelled">İptal edildi</string>
+    <string name="status_few_left">Az bilet kaldı</string>
+    <string name="footer">Güncellendi: %1$s. Konserler, konser salonlarının web sitelerinden günde bir kez alınır – bilet almadan önce saati ve yeri her zaman salondan kontrol edin.</string>
+    <string name="unknown">bilinmiyor</string>
+    <string name="choose_houses">Konser salonlarını seç</string>
+    <string name="none_selected_hint">Seçim yok = tüm salonlar gösterilir.</string>
+    <string name="season_summer">festival</string>
+    <string name="season_project">bağımsız opera topluluğu</string>
+    <string name="season_district">bölgesel opera</string>
+    <string name="none_right_now">şu an yok</string>
+    <string name="close">Kapat</string>
+    <string name="about_title">European Concert Halls hakkında</string>
+    <string name="about_text">Avrupa\'nın dört bir yanındaki konser salonlarının, orkestraların, caz kulüplerinin ve müzik festivallerinin konserleri – senfonik müzik, oda müziği, resitaller, koro müziği, konser formunda opera ve caz – bugünden itibaren tek bir yerde. Daha fazla bilgi için bir konsere dokunun.</string>
+    <string name="updated">Güncellendi: %1$s</string>
+    <string name="error_no_data">Konserler alınamadı. İnternet bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="error_offline">Bağlantı yok – en son alınan konserler gösteriliyor.</string>
+    <string name="note_premiere">Prömiyer</string>
+    <string name="note_period">Sahnede: %1$s</string>
+    <string name="note_other_organizer">Başka düzenleyici</string>
+    <string name="tap_for_info">Daha fazla bilgi için dokunun</string>
+    <string name="tickets">Biletler</string>
+    <string name="country_ru">Rusya Federasyonu</string>
+    <string name="coverage_note">Daha büyük konser salonları ve festivallerden bir seçki – Avrupa\'daki her sahne değil. Zamanla yenileri eklenir.</string>
+    <string name="unreachable_note">Bazı konser salonlarının takvimleri şu anda otomatik olarak okunamıyor, bu yüzden konserleri uygulamada yer almıyor.</string>
+    <string name="add_to_calendar">Takvime ekle</string>
+    <string name="no_calendar_app">Telefonda takvim uygulaması bulunamadı.</string>
+    <string name="genre_orchestra">Orkestra</string>
+    <string name="genre_chamber">Oda müziği</string>
+    <string name="genre_recital">Resital</string>
+    <string name="genre_choral">Koro ve vokal</string>
+    <string name="genre_opera">Opera</string>
+    <string name="genre_jazz">Caz</string>
+    <string name="genre_family">Aile</string>
+    <string name="genre_other">Diğer</string>
+    <string name="fmt_day">d MMMM EEEE</string>
+    <string name="fmt_day_year">d MMMM yyyy EEEE</string>
+    <string name="fmt_short">d MMM</string>
+    <string name="fmt_short_year">d MMM yyyy</string>
+    <plurals name="n_houses">
+        <item quantity="one">%d konser salonu</item>
+        <item quantity="other">%d konser salonu</item>
+    </plurals>
+    <plurals name="n_selected">
+        <item quantity="one">%d seçili</item>
+        <item quantity="other">%d seçili</item>
+    </plurals>
+    <plurals name="n_performances">
+        <item quantity="one">%d konser</item>
+        <item quantity="other">%d konser</item>
+    </plurals>
+    <plurals name="n_countries">
+        <item quantity="one">%d ülke</item>
+        <item quantity="other">%d ülke</item>
+    </plurals>
+</resources>

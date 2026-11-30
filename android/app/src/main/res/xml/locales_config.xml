@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Språk som kan väljas för appen under Inställningar → Appar → European Opera → Språk (Android 13+) -->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="en" />
+    <locale android:name="sv" />
+    <locale android:name="da" />
+    <locale android:name="nb" />
+    <locale android:name="nn" />
+    <locale android:name="fi" />
+    <locale android:name="is" />
+    <locale android:name="de" />
+    <locale android:name="fr" />
+    <locale android:name="it" />
+    <locale android:name="es" />
+    <locale android:name="pt" />
+    <locale android:name="nl" />
+    <locale android:name="pl" />
+    <locale android:name="cs" />
+    <locale android:name="hu" />
+    <locale android:name="ru" />
+    <locale android:name="tr" />
+</locale-config>

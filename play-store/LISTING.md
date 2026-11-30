@@ -1,0 +1,647 @@
+# Google Play – butikstexter för European Concert Halls
+
+Klistra in under *Play Console → Väx → Butiksnärvaro → Huvudbutiksinfo*. Engelska (en-GB) är standardspråk;
+övriga läggs till under *Hantera översättningar → Lägg till egna översättningar*. Genereras av `listing.py`,
+som också kontrollerar Plays teckengränser (titel 30, kort beskrivning 80, fullständig beskrivning 4 000).
+
+Integritetspolicyns adress: https://github.com/Stalbin/european-concert-hall-performances/blob/main/PRIVACY.md
+
+Grafik: `icon-512.png` (appikon 512×512) och `feature-1024x500.png` (funktionsbild 1024×500) i den här mappen,
+gjorda av `gen_icon/play_graphics.py`. Skärmbilder från telefonen (minst 2) laddar du upp själv.
+
+## Datasäkerhet (Play Console → Policy → Appinnehåll → Datasäkerhet)
+
+- Samlar eller delar appen användardata? **Nej.** Appen hämtar bara en offentlig datafil och sparar filterval lokalt.
+- Krypteras data under överföring? **Ja** (https till raw.githubusercontent.com).
+- Kan användare begära att data raderas? Ingen data samlas in; lokala inställningar raderas när appen avinstalleras.
+- Annonser: **Nej**. Målgrupp: alla åldrar, men appen riktar sig inte särskilt till barn.
+- Appåtkomst: alla funktioner är tillgängliga utan inloggning.
+
+## English (en-GB)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (75 tecken)
+
+```
+Concerts at Europe's concert halls, jazz clubs and festivals – in one list.
+```
+
+**Fullständig beskrivning** (1464 tecken)
+
+```
+Find out what is on at Europe's concert halls, orchestras, jazz clubs and music festivals – all in one place, from today onwards.
+
+European Concert Halls gathers the programmes of concert halls and festivals all over Europe, from the Berliner Philharmoniker, the Elbphilharmonie and the Wigmore Hall to Vienna, Zurich, Amsterdam, Brussels, Paris, Lisbon, Stockholm and Oslo. The list is updated every day from the concert halls' own websites.
+
+• Choose a city – type Vienna, Wien or Вена, the app understands them all
+• Pick a start date and see what is on from then on
+• Filter by concert hall and by genre: orchestral, chamber music, recital, choral & vocal, opera in concert, jazz and family concerts
+• Search for a work, a performer or a concert hall
+• Tap a concert to read more on the concert hall's own page, or go straight to the ticket shop
+• Add a concert to your calendar with one tap
+• Times are always local; when a hall is in another time zone than your phone, the zone is shown
+• Sold-out and cancelled concerts are marked when the concert hall publishes it
+• Works offline with the most recently downloaded list
+• Available in 18 languages
+
+The app covers classical music and jazz at a selection of larger concert halls and festivals, not every stage in Europe, and some concert halls' calendars cannot be read automatically. Always check the time and venue with the concert hall before buying tickets.
+
+No advertising, no accounts and no tracking.
+```
+
+## Svenska (sv-SE)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (73 tecken)
+
+```
+Konserter på Europas konserthus, jazzklubbar och festivaler – i en lista.
+```
+
+**Fullständig beskrivning** (1414 tecken)
+
+```
+Se vad som spelas på Europas konserthus, hos orkestrarna, på jazzklubbarna och musikfestivalerna – samlat på ett ställe, från idag och framåt.
+
+European Concert Halls samlar programmen från konserthus och festivaler i hela Europa, från Berliner Philharmoniker, Elbphilharmonie och Wigmore Hall till Wien, Zürich, Amsterdam, Bryssel, Paris, Lissabon, Stockholm och Oslo. Listan uppdateras varje dag från konserthusens egna webbplatser.
+
+• Välj ort – skriv Wien, Vienna eller Вена, appen förstår alla
+• Välj ett startdatum och se vad som spelas från då
+• Filtrera på konserthus och genre: orkester, kammarmusik, recital, kör och sång, opera i konsertform, jazz och familjekonserter
+• Sök efter ett verk, en artist eller ett konserthus
+• Tryck på en konsert för att läsa mer på konserthusets egen sida, eller gå direkt till biljettköpet
+• Lägg in en konsert i kalendern med ett tryck
+• Tiderna är alltid lokala; ligger huset i en annan tidszon än telefonen visas tidszonen
+• Utsålda och inställda konserter markeras när konserthuset publicerar det
+• Fungerar utan nät med den senast hämtade listan
+• Finns på 18 språk
+
+Appen omfattar klassisk musik och jazz på ett urval större konserthus och festivaler, inte alla scener i Europa, och några konserthus kalendrar går inte att läsa in automatiskt. Kontrollera alltid tid och plats hos konserthuset innan du köper biljett.
+
+Ingen reklam, inga konton och ingen spårning.
+```
+
+## Dansk (da-DK)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (72 tecken)
+
+```
+Koncerter i Europas koncerthuse, jazzklubber og festivaler – i én liste.
+```
+
+**Fullständig beskrivning** (1395 tecken)
+
+```
+Se, hvad der spiller i Europas koncerthuse, hos orkestrene, på jazzklubberne og musikfestivalerne – samlet ét sted, fra i dag og frem.
+
+European Concert Halls samler programmerne fra koncerthuse og festivaler i hele Europa, fra Berliner Philharmoniker, Elbphilharmonie og Wigmore Hall til Wien, Zürich, Amsterdam, Bruxelles, Paris, Lissabon, Stockholm og Oslo. Listen opdateres hver dag fra koncerthusenes egne hjemmesider.
+
+• Vælg by – skriv Wien, Vienna eller Вена, appen forstår dem alle
+• Vælg en startdato og se, hvad der spiller fra da af
+• Filtrér efter koncerthus og genre: orkester, kammermusik, recital, kor og sang, opera i koncertform, jazz og familiekoncerter
+• Søg efter et værk, en kunstner eller et koncerthus
+• Tryk på en koncert for at læse mere på koncerthusets egen side, eller gå direkte til billetkøbet
+• Føj en koncert til kalenderen med ét tryk
+• Tiderne er altid lokale; ligger huset i en anden tidszone end telefonen, vises tidszonen
+• Udsolgte og aflyste koncerter markeres, når koncerthuset offentliggør det
+• Virker uden net med den senest hentede liste
+• Findes på 18 sprog
+
+Appen omfatter klassisk musik og jazz i et udvalg af større koncerthuse og festivaler, ikke alle scener i Europa, og nogle koncerthuses kalendere kan ikke indlæses automatisk. Kontrollér altid tid og sted hos koncerthuset, før du køber billet.
+
+Ingen reklamer, ingen konti og ingen sporing.
+```
+
+## Norsk (bokmål) (no-NO)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (71 tecken)
+
+```
+Konserter i Europas konserthus, jazzklubber og festivaler – i én liste.
+```
+
+**Fullständig beskrivning** (1378 tecken)
+
+```
+Se hva som spilles i Europas konserthus, hos orkestrene, på jazzklubbene og musikkfestivalene – samlet på ett sted, fra i dag og fremover.
+
+European Concert Halls samler programmene fra konserthus og festivaler i hele Europa, fra Berliner Philharmoniker, Elbphilharmonie og Wigmore Hall til Wien, Zürich, Amsterdam, Brussel, Paris, Lisboa, Stockholm og Oslo. Listen oppdateres hver dag fra konserthusenes egne nettsider.
+
+• Velg by – skriv Wien, Vienna eller Вена, appen forstår alle
+• Velg en startdato og se hva som spilles fra da av
+• Filtrer på konserthus og sjanger: orkester, kammermusikk, recital, kor og sang, opera i konsertform, jazz og familiekonserter
+• Søk etter et verk, en artist eller et konserthus
+• Trykk på en konsert for å lese mer på konserthusets egen side, eller gå rett til billettkjøpet
+• Legg en konsert i kalenderen med ett trykk
+• Tidene er alltid lokale; ligger huset i en annen tidssone enn telefonen, vises tidssonen
+• Utsolgte og avlyste konserter markeres når konserthuset publiserer det
+• Virker uten nett med den sist hentede listen
+• Finnes på 18 språk
+
+Appen omfatter klassisk musikk og jazz i et utvalg større konserthus og festivaler, ikke alle scener i Europa, og kalenderne til noen konserthus kan ikke leses inn automatisk. Sjekk alltid tid og sted hos konserthuset før du kjøper billett.
+
+Ingen reklame, ingen kontoer og ingen sporing.
+```
+
+## Suomi (fi-FI)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (80 tecken)
+
+```
+Konsertit Euroopan konserttitaloissa, jazzklubeilla ja festivaaleilla – yhdessä.
+```
+
+**Fullständig beskrivning** (1550 tecken)
+
+```
+Katso, mitä Euroopan konserttitaloissa, orkestereilla, jazzklubeilla ja musiikkifestivaaleilla on ohjelmassa – kaikki yhdessä paikassa tästä päivästä eteenpäin.
+
+European Concert Halls kokoaa konserttitalojen ja festivaalien ohjelmat koko Euroopasta: Berliner Philharmonikerista, Elbphilharmoniesta ja Wigmore Hallista Wieniin, Zürichiin, Amsterdamiin, Brysseliin, Pariisiin, Lissaboniin, Tukholmaan ja Osloon. Lista päivittyy joka päivä konserttitalojen omilta verkkosivuilta.
+
+• Valitse kaupunki – kirjoita Wien, Vienna tai Вена, sovellus ymmärtää ne kaikki
+• Valitse aloituspäivä ja näe, mitä siitä eteenpäin on ohjelmassa
+• Suodata konserttitalon ja lajityypin mukaan: orkesteri, kamarimusiikki, resitaali, kuoro ja laulu, konserttiooppera, jazz ja perhekonsertit
+• Hae teosta, esiintyjää tai konserttitaloa
+• Napauta konserttia lukeaksesi lisää konserttitalon omalta sivulta tai siirry suoraan lippukauppaan
+• Lisää konsertti kalenteriin yhdellä napautuksella
+• Ajat ovat aina paikallisia; jos talo on eri aikavyöhykkeellä kuin puhelin, aikavyöhyke näytetään
+• Loppuunmyydyt ja peruutetut konsertit merkitään, kun konserttitalo julkaisee tiedon
+• Toimii ilman verkkoa viimeksi ladatulla listalla
+• Saatavilla 18 kielellä
+
+Sovellus kattaa klassisen musiikin ja jazzin valikoiduissa suuremmissa konserttitaloissa ja festivaaleilla, ei kaikkia Euroopan näyttämöitä, eikä kaikkien konserttitalojen kalentereita voida lukea automaattisesti. Tarkista aina aika ja paikka konserttitalolta ennen lipun ostamista.
+
+Ei mainoksia, ei tilejä eikä seurantaa.
+```
+
+## Íslenska (is-IS)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (77 tecken)
+
+```
+Tónleikar í tónlistarhúsum, djassklúbbum og á hátíðum Evrópu – á einum lista.
+```
+
+**Fullständig beskrivning** (1427 tecken)
+
+```
+Sjáðu hvað er á dagskrá í tónlistarhúsum Evrópu, hjá hljómsveitum, á djassklúbbum og tónlistarhátíðum – allt á einum stað, frá deginum í dag og áfram.
+
+European Concert Halls safnar saman dagskrá tónlistarhúsa og hátíða um alla Evrópu, frá Berliner Philharmoniker, Elbphilharmonie og Wigmore Hall til Vínar, Zürich, Amsterdam, Brussel, Parísar, Lissabon, Stokkhólms og Óslóar. Listinn er uppfærður daglega af vefsíðum tónlistarhúsanna.
+
+• Veldu borg – skrifaðu Vín, Wien eða Вена, appið skilur það allt
+• Veldu upphafsdag og sjáðu hvað er á dagskrá frá þeim degi
+• Síaðu eftir tónlistarhúsi og tegund: hljómsveit, kammertónlist, einleikur, kór og söngur, ópera í tónleikaformi, djass og fjölskyldutónleikar
+• Leitaðu að verki, flytjanda eða tónlistarhúsi
+• Ýttu á tónleika til að lesa meira á síðu tónlistarhússins eða farðu beint í miðasöluna
+• Bættu tónleikum við dagatalið með einni snertingu
+• Tímar eru alltaf staðartímar; sé húsið á öðru tímabelti en síminn er tímabeltið sýnt
+• Uppseldir og aflýstir tónleikar eru merktir þegar tónlistarhúsið birtir það
+• Virkar án nettengingar með síðast sótta listanum
+• Fáanlegt á 18 tungumálum
+
+Appið nær yfir klassíska tónlist og djass í úrvali stærri tónlistarhúsa og hátíða, ekki öll svið í Evrópu, og ekki er hægt að lesa dagatöl sumra húsa sjálfkrafa. Athugaðu alltaf tíma og stað hjá tónlistarhúsinu áður en þú kaupir miða.
+
+Engar auglýsingar, engir aðgangar og engin rakning.
+```
+
+## Deutsch (de-DE)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (77 tecken)
+
+```
+Konzerte in Europas Konzerthäusern, Jazzclubs und Festivals – in einer Liste.
+```
+
+**Fullständig beskrivning** (1537 tecken)
+
+```
+Sehen Sie, was in Europas Konzerthäusern, bei den Orchestern, in Jazzclubs und bei Musikfestivals auf dem Programm steht – an einem Ort, ab heute.
+
+European Concert Halls bündelt die Programme von Konzerthäusern und Festivals in ganz Europa, von den Berliner Philharmonikern, der Elbphilharmonie und der Wigmore Hall bis Wien, Zürich, Amsterdam, Brüssel, Paris, Lissabon, Stockholm und Oslo. Die Liste wird täglich von den Websites der Konzerthäuser aktualisiert.
+
+• Stadt wählen – Wien, Vienna oder Вена, die App versteht alles
+• Startdatum wählen und sehen, was ab dann gespielt wird
+• Nach Konzerthaus und Genre filtern: Orchester, Kammermusik, Recital, Chor und Gesang, konzertante Oper, Jazz und Familienkonzerte
+• Nach Werk, Interpret oder Konzerthaus suchen
+• Auf ein Konzert tippen, um auf der Seite des Konzerthauses mehr zu lesen, oder direkt zum Kartenkauf
+• Ein Konzert mit einem Tipp in den Kalender übernehmen
+• Uhrzeiten sind immer Ortszeit; liegt ein Haus in einer anderen Zeitzone als das Telefon, wird die Zeitzone angezeigt
+• Ausverkaufte und abgesagte Konzerte werden markiert, wenn das Konzerthaus es veröffentlicht
+• Funktioniert offline mit der zuletzt geladenen Liste
+• In 18 Sprachen verfügbar
+
+Die App umfasst klassische Musik und Jazz in einer Auswahl größerer Konzerthäuser und Festivals, nicht jede Bühne Europas, und die Spielpläne mancher Häuser lassen sich nicht automatisch einlesen. Prüfen Sie Zeit und Ort immer beim Konzerthaus, bevor Sie Karten kaufen.
+
+Keine Werbung, keine Konten und kein Tracking.
+```
+
+## Français (fr-FR)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (76 tecken)
+
+```
+Les concerts des salles, clubs de jazz et festivals d'Europe – en une liste.
+```
+
+**Fullständig beskrivning** (1645 tecken)
+
+```
+Découvrez l'affiche des salles de concert, des orchestres, des clubs de jazz et des festivals de musique d'Europe – réunie en un seul endroit, à partir d'aujourd'hui.
+
+European Concert Halls rassemble les programmes de salles de concert et de festivals de toute l'Europe, du Berliner Philharmoniker, de l'Elbphilharmonie et du Wigmore Hall à Vienne, Zurich, Amsterdam, Bruxelles, Paris, Lisbonne, Stockholm et Oslo. La liste est mise à jour chaque jour à partir des sites des salles.
+
+• Choisissez une ville – tapez Vienne, Wien ou Вена, l'application les comprend toutes
+• Choisissez une date de début et voyez ce qui se joue à partir de ce jour
+• Filtrez par salle et par genre : orchestre, musique de chambre, récital, chœur et voix, opéra en version de concert, jazz et concerts en famille
+• Recherchez une œuvre, un interprète ou une salle
+• Touchez un concert pour en savoir plus sur le site de la salle, ou allez directement à la billetterie
+• Ajoutez un concert à votre agenda d'un seul geste
+• Les horaires sont toujours en heure locale ; si la salle est dans un autre fuseau que votre téléphone, le fuseau est indiqué
+• Les concerts complets et annulés sont signalés lorsque la salle le publie
+• Fonctionne hors ligne avec la dernière liste téléchargée
+• Disponible en 18 langues
+
+L'application couvre la musique classique et le jazz dans une sélection de grandes salles et de festivals, pas toutes les scènes d'Europe, et les programmes de certaines salles ne peuvent pas être lus automatiquement. Vérifiez toujours l'heure et le lieu auprès de la salle avant d'acheter des billets.
+
+Pas de publicité, pas de compte et pas de pistage.
+```
+
+## Italiano (it-IT)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (70 tecken)
+
+```
+I concerti di sale, jazz club e festival d'Europa – in un'unica lista.
+```
+
+**Fullständig beskrivning** (1514 tecken)
+
+```
+Scopri il cartellone delle sale da concerto, delle orchestre, dei jazz club e dei festival musicali d'Europa – tutto in un unico posto, da oggi in poi.
+
+European Concert Halls riunisce i programmi di sale da concerto e festival di tutta Europa, dai Berliner Philharmoniker, dall'Elbphilharmonie e dalla Wigmore Hall a Vienna, Zurigo, Amsterdam, Bruxelles, Parigi, Lisbona, Stoccolma e Oslo. La lista viene aggiornata ogni giorno dai siti delle sale.
+
+• Scegli una città – scrivi Vienna, Wien o Вена, l'app le capisce tutte
+• Scegli una data di inizio e guarda cosa c'è in programma da quel giorno
+• Filtra per sala e per genere: orchestra, musica da camera, recital, coro e voce, opera in forma di concerto, jazz e concerti per famiglie
+• Cerca un'opera, un interprete o una sala
+• Tocca un concerto per saperne di più sul sito della sala o vai direttamente alla biglietteria
+• Aggiungi un concerto al calendario con un tocco
+• Gli orari sono sempre locali; se la sala è in un altro fuso orario rispetto al telefono, il fuso viene indicato
+• I concerti esauriti e annullati sono segnalati quando la sala lo pubblica
+• Funziona offline con l'ultima lista scaricata
+• Disponibile in 18 lingue
+
+L'app comprende musica classica e jazz in una selezione di grandi sale e festival, non tutti i palcoscenici d'Europa, e i calendari di alcune sale non possono essere letti automaticamente. Verifica sempre orario e luogo con la sala prima di acquistare i biglietti.
+
+Niente pubblicità, niente account e nessun tracciamento.
+```
+
+## Español (es-ES)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (73 tecken)
+
+```
+Conciertos en salas, clubes de jazz y festivales de Europa, en una lista.
+```
+
+**Fullständig beskrivning** (1538 tecken)
+
+```
+Descubre qué hay en cartel en las salas de conciertos, orquestas, clubes de jazz y festivales de música de Europa, todo en un mismo lugar, a partir de hoy.
+
+European Concert Halls reúne la programación de salas de conciertos y festivales de toda Europa, desde la Filarmónica de Berlín, la Elbphilharmonie y el Wigmore Hall hasta Viena, Zúrich, Ámsterdam, Bruselas, París, Lisboa, Madrid, Estocolmo y Oslo. La lista se actualiza cada día a partir de los sitios web de las salas.
+
+• Elige una ciudad: escribe Viena, Wien o Вена, la aplicación las entiende todas
+• Elige una fecha de inicio y mira qué hay en cartel desde ese día
+• Filtra por sala y por género: orquesta, música de cámara, recital, coro y voz, ópera en versión de concierto, jazz y conciertos en familia
+• Busca una obra, un intérprete o una sala
+• Toca un concierto para leer más en la página de la sala o ve directamente a la venta de entradas
+• Añade un concierto al calendario con un toque
+• Las horas son siempre locales; si la sala está en otra zona horaria que tu teléfono, se indica la zona
+• Los conciertos agotados y cancelados se marcan cuando la sala lo publica
+• Funciona sin conexión con la última lista descargada
+• Disponible en 18 idiomas
+
+La aplicación cubre música clásica y jazz en una selección de grandes salas y festivales, no todos los escenarios de Europa, y la programación de algunas salas no se puede leer automáticamente. Comprueba siempre la hora y el lugar con la sala antes de comprar entradas.
+
+Sin publicidad, sin cuentas y sin seguimiento.
+```
+
+## Português (pt-PT)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (73 tecken)
+
+```
+Concertos em salas, clubes de jazz e festivais da Europa – numa só lista.
+```
+
+**Fullständig beskrivning** (1488 tecken)
+
+```
+Veja o que está em cartaz nas salas de concertos, orquestras, clubes de jazz e festivais de música da Europa – tudo num só lugar, a partir de hoje.
+
+European Concert Halls reúne a programação de salas de concertos e festivais de toda a Europa, da Filarmónica de Berlim, da Elbphilharmonie e do Wigmore Hall a Viena, Zurique, Amesterdão, Bruxelas, Paris, Lisboa, Estocolmo e Oslo. A lista é atualizada todos os dias a partir dos sites das salas.
+
+• Escolha uma cidade – escreva Viena, Wien ou Вена, a aplicação percebe todas
+• Escolha uma data de início e veja o que está em cartaz a partir desse dia
+• Filtre por sala e por género: orquestra, música de câmara, recital, coro e voz, ópera em versão de concerto, jazz e concertos para famílias
+• Pesquise uma obra, um intérprete ou uma sala
+• Toque num concerto para saber mais na página da sala ou vá diretamente à bilheteira
+• Adicione um concerto ao calendário com um toque
+• As horas são sempre locais; se a sala estiver noutro fuso horário que o telemóvel, o fuso é indicado
+• Concertos esgotados e cancelados são assinalados quando a sala o publica
+• Funciona sem ligação com a última lista transferida
+• Disponível em 18 idiomas
+
+A aplicação abrange música clássica e jazz numa seleção de grandes salas e festivais, não todos os palcos da Europa, e a programação de algumas salas não pode ser lida automaticamente. Confirme sempre a hora e o local junto da sala antes de comprar bilhetes.
+
+Sem publicidade, sem contas e sem rastreio.
+```
+
+## Nederlands (nl-NL)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (74 tecken)
+
+```
+Concerten in Europese concertzalen, jazzclubs en festivals – in één lijst.
+```
+
+**Fullständig beskrivning** (1492 tecken)
+
+```
+Zie wat er speelt in de concertzalen, bij de orkesten, in jazzclubs en op muziekfestivals van Europa – op één plek, vanaf vandaag.
+
+European Concert Halls bundelt de programma's van concertzalen en festivals in heel Europa, van de Berliner Philharmoniker, de Elbphilharmonie en de Wigmore Hall tot Wenen, Zürich, Amsterdam, Utrecht, Brussel, Brugge, Parijs, Lissabon, Stockholm en Oslo. De lijst wordt elke dag bijgewerkt vanaf de websites van de concertzalen.
+
+• Kies een stad – typ Wenen, Wien of Вена, de app begrijpt ze allemaal
+• Kies een begindatum en zie wat er vanaf dan speelt
+• Filter op concertzaal en genre: orkest, kamermuziek, recital, koor en zang, opera in concertvorm, jazz en familieconcerten
+• Zoek op werk, uitvoerende of concertzaal
+• Tik op een concert om meer te lezen op de pagina van de concertzaal, of ga direct naar de kaartverkoop
+• Zet een concert met één tik in je agenda
+• Tijden zijn altijd lokaal; ligt een zaal in een andere tijdzone dan je telefoon, dan staat de tijdzone erbij
+• Uitverkochte en geannuleerde concerten worden gemarkeerd als de zaal dat publiceert
+• Werkt offline met de laatst opgehaalde lijst
+• Beschikbaar in 18 talen
+
+De app omvat klassieke muziek en jazz in een selectie grotere concertzalen en festivals, niet elk podium in Europa, en de agenda's van sommige zalen kunnen niet automatisch worden gelezen. Controleer altijd tijd en plaats bij de concertzaal voordat je kaartjes koopt.
+
+Geen advertenties, geen accounts en geen tracking.
+```
+
+## Polski (pl-PL)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (80 tecken)
+
+```
+Koncerty w salach, klubach jazzowych i na festiwalach Europy – na jednej liście.
+```
+
+**Fullständig beskrivning** (1429 tecken)
+
+```
+Sprawdź, co grają europejskie sale koncertowe, orkiestry, kluby jazzowe i festiwale muzyczne – wszystko w jednym miejscu, od dziś.
+
+European Concert Halls zbiera programy sal koncertowych i festiwali z całej Europy: od Berliner Philharmoniker, Elbphilharmonie i Wigmore Hall po Wiedeń, Zurych, Amsterdam, Brukselę, Paryż, Lizbonę, Sztokholm, Oslo i Filharmonię Narodową w Warszawie. Lista jest codziennie aktualizowana na podstawie stron sal.
+
+• Wybierz miasto – wpisz Wiedeń, Wien lub Вена, aplikacja rozumie wszystkie
+• Wybierz datę początkową i zobacz, co jest grane od tego dnia
+• Filtruj według sali i gatunku: orkiestra, muzyka kameralna, recital, chór i głos, opera w wersji koncertowej, jazz i koncerty rodzinne
+• Szukaj utworu, wykonawcy lub sali
+• Dotknij koncertu, aby przeczytać więcej na stronie sali, lub przejdź od razu do kasy biletowej
+• Dodaj koncert do kalendarza jednym dotknięciem
+• Godziny są zawsze lokalne; gdy sala leży w innej strefie czasowej niż telefon, strefa jest pokazywana
+• Koncerty wyprzedane i odwołane są oznaczane, gdy sala to opublikuje
+• Działa offline z ostatnio pobraną listą
+• Dostępna w 18 językach
+
+Aplikacja obejmuje muzykę klasyczną i jazz w wybranych większych salach i na festiwalach, nie wszystkie sceny w Europie, a kalendarzy niektórych sal nie da się odczytać automatycznie. Zawsze sprawdź godzinę i miejsce w sali przed zakupem biletów.
+
+Bez reklam, bez kont i bez śledzenia.
+```
+
+## Čeština (cs-CZ)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (76 tecken)
+
+```
+Koncerty v evropských sálech, jazzových klubech a na festivalech – v jednom.
+```
+
+**Fullständig beskrivning** (1382 tecken)
+
+```
+Podívejte se, co hrají evropské koncertní sály, orchestry, jazzové kluby a hudební festivaly – vše na jednom místě, ode dneška.
+
+European Concert Halls shromažďuje programy koncertních sálů a festivalů z celé Evropy, od Berliner Philharmoniker, Elbphilharmonie a Wigmore Hall po Vídeň, Curych, Amsterdam, Brusel, Paříž, Lisabon, Stockholm, Oslo a Českou filharmonii v Praze. Seznam se každý den aktualizuje z webů sálů.
+
+• Vyberte město – napište Vídeň, Wien nebo Вена, aplikace rozumí všem
+• Vyberte počáteční datum a podívejte se, co se hraje od toho dne
+• Filtrujte podle sálu a žánru: orchestr, komorní hudba, recitál, sbor a zpěv, opera v koncertním provedení, jazz a rodinné koncerty
+• Hledejte dílo, interpreta nebo sál
+• Klepněte na koncert a přečtěte si víc na stránce sálu, nebo přejděte rovnou k nákupu vstupenek
+• Přidejte koncert do kalendáře jedním klepnutím
+• Časy jsou vždy místní; leží-li sál v jiném časovém pásmu než telefon, pásmo se zobrazí
+• Vyprodané a zrušené koncerty jsou označeny, když je sál zveřejní
+• Funguje bez připojení s naposledy staženým seznamem
+• K dispozici v 18 jazycích
+
+Aplikace zahrnuje klasickou hudbu a jazz ve výběru větších koncertních sálů a festivalů, ne všechna pódia v Evropě, a programy některých sálů nelze načíst automaticky. Před nákupem vstupenek si vždy ověřte čas a místo u pořadatele.
+
+Bez reklam, bez účtů a bez sledování.
+```
+
+## Magyar (hu-HU)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (79 tecken)
+
+```
+Európa koncerttermeinek, jazzklubjainak, fesztiváljainak koncertjei egy listán.
+```
+
+**Fullständig beskrivning** (1553 tecken)
+
+```
+Nézze meg, mit játszanak Európa koncerttermeiben, zenekarainál, jazzklubjaiban és zenei fesztiváljain – egy helyen, mától kezdve.
+
+A European Concert Halls összegyűjti a koncerttermek és fesztiválok műsorát egész Európából, a Berliner Philharmonikertől, az Elbphilharmonie-tól és a Wigmore Halltól Bécsig, Zürichig, Amszterdamig, Brüsszelig, Párizsig, Lisszabonig, Stockholmig és Oslóig. A lista naponta frissül a koncerttermek saját honlapjairól.
+
+• Válasszon várost – írja be: Bécs, Wien vagy Вена, az alkalmazás mindet érti
+• Válasszon kezdő dátumot, és nézze meg, mi szerepel onnantól a műsoron
+• Szűrjön koncertterem és műfaj szerint: zenekari, kamarazene, szólóest, kórus és ének, koncertszerű opera, jazz és családi koncertek
+• Keressen műre, előadóra vagy koncertteremre
+• Koppintson egy koncertre, hogy többet olvasson a koncertterem oldalán, vagy lépjen egyenesen a jegyvásárláshoz
+• Egy koppintással felveheti a koncertet a naptárába
+• Az időpontok mindig helyi idő szerint értendők; ha a terem más időzónában van, mint a telefon, az időzóna is látszik
+• A teltházas és elmaradó koncertek jelölve vannak, ha a koncertterem közzéteszi
+• Kapcsolat nélkül is működik a legutóbb letöltött listával
+• 18 nyelven érhető el
+
+Az alkalmazás nagyobb koncerttermek és fesztiválok válogatásának klasszikus és jazzkoncertjeit tartalmazza, nem Európa összes színpadát, és néhány terem műsora nem olvasható be automatikusan. Jegyvásárlás előtt mindig ellenőrizze az időpontot és a helyszínt a koncertteremnél.
+
+Nincs reklám, nincs fiók és nincs nyomkövetés.
+```
+
+## Русский (ru-RU)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (80 tecken)
+
+```
+Концерты в концертных залах, джаз-клубах и на фестивалях Европы – одним списком.
+```
+
+**Fullständig beskrivning** (1453 tecken)
+
+```
+Узнайте, что идёт в концертных залах, у оркестров, в джаз-клубах и на музыкальных фестивалях Европы – всё в одном месте, начиная с сегодняшнего дня.
+
+European Concert Halls собирает программы концертных залов и фестивалей со всей Европы: от Берлинского филармонического оркестра, Эльбской филармонии и Уигмор-холла до Вены, Цюриха, Амстердама, Брюсселя, Парижа, Лиссабона, Стокгольма и Осло. Список ежедневно обновляется по сайтам залов.
+
+• Выберите город – введите Вена, Wien или Vienna, приложение понимает все варианты
+• Выберите начальную дату и посмотрите, что идёт с этого дня
+• Фильтруйте по залу и жанру: оркестр, камерная музыка, сольный концерт, хор и вокал, опера в концертном исполнении, джаз и семейные концерты
+• Ищите произведение, исполнителя или зал
+• Нажмите на концерт, чтобы узнать больше на сайте зала, или сразу перейдите к покупке билетов
+• Добавьте концерт в календарь одним нажатием
+• Время всегда местное; если зал находится в другом часовом поясе, чем телефон, пояс указывается
+• Распроданные и отменённые концерты отмечаются, когда зал об этом сообщает
+• Работает без сети с последним загруженным списком
+• Доступно на 18 языках
+
+Приложение охватывает классическую музыку и джаз в подборке крупных концертных залов и фестивалей, а не все сцены Европы, и афиши некоторых залов невозможно считать автоматически. Перед покупкой билетов всегда уточняйте время и место в зале.
+
+Без рекламы, без учётных записей и без отслеживания.
+```
+
+## Türkçe (tr-TR)
+
+**Appnamn** (22 tecken)
+
+```
+European Concert Halls
+```
+
+**Kort beskrivning** (74 tecken)
+
+```
+Avrupa'nın konser salonları, caz kulüpleri ve festivallerindeki konserler.
+```
+
+**Fullständig beskrivning** (1480 tecken)
+
+```
+Avrupa'nın konser salonlarında, orkestralarında, caz kulüplerinde ve müzik festivallerinde neler olduğunu görün – bugünden itibaren tek bir yerde.
+
+European Concert Halls, Avrupa'nın dört bir yanındaki konser salonlarının ve festivallerin programlarını bir araya getirir: Berliner Philharmoniker, Elbphilharmonie ve Wigmore Hall'dan Viyana, Zürih, Amsterdam, Brüksel, Paris, Lizbon, Stockholm ve Oslo'ya. Liste her gün salonların kendi web sitelerinden güncellenir.
+
+• Bir şehir seçin – Viyana, Wien ya da Вена yazın, uygulama hepsini anlar
+• Bir başlangıç tarihi seçin ve o günden itibaren neler olduğunu görün
+• Salona ve türe göre filtreleyin: orkestra, oda müziği, resital, koro ve vokal, konser formunda opera, caz ve aile konserleri
+• Bir eser, sanatçı ya da salon arayın
+• Salonun kendi sayfasında daha fazlasını okumak için bir konsere dokunun ya da doğrudan bilet satışına gidin
+• Bir konseri tek dokunuşla takviminize ekleyin
+• Saatler her zaman yereldir; salon telefonunuzdan farklı bir saat dilimindeyse saat dilimi gösterilir
+• Tükenen ve iptal edilen konserler, salon yayımladığında işaretlenir
+• En son indirilen listeyle çevrimdışı çalışır
+• 18 dilde kullanılabilir
+
+Uygulama, Avrupa'daki her sahneyi değil, daha büyük konser salonları ve festivallerden bir seçkideki klasik müzik ve caz konserlerini kapsar; bazı salonların takvimleri otomatik olarak okunamamaktadır. Bilet almadan önce saati ve yeri her zaman salondan kontrol edin.
+
+Reklam, hesap ve izleme yok.
+```

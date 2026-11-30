@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">European Concert Halls</string>
+    <string name="cd_search_open">Søg koncert</string>
+    <string name="cd_search_close">Luk søgning</string>
+    <string name="cd_about">Om appen</string>
+    <string name="no_performances">Ingen koncerter.</string>
+    <string name="retry">Prøv igen</string>
+    <string name="city_placeholder">By</string>
+    <string name="cd_all_cities">Alle byer</string>
+    <string name="from_today">Fra i dag</string>
+    <string name="from_date">Fra %1$s</string>
+    <string name="date_show">Vis</string>
+    <string name="date_title">Vis koncerter fra</string>
+    <string name="search_placeholder">Søg koncert eller koncerthus</string>
+    <string name="cd_clear_search">Ryd søgning</string>
+    <string name="all_houses">Alle koncerthuse</string>
+    <string name="nothing_matches">Ingen koncerter matcher.</string>
+    <string name="show_all">Vis alt</string>
+    <string name="today">I dag</string>
+    <string name="tomorrow">I morgen</string>
+    <string name="status_sold_out">Udsolgt</string>
+    <string name="status_cancelled">Aflyst</string>
+    <string name="status_few_left">Få billetter tilbage</string>
+    <string name="footer">Opdateret %1$s. Koncerterne hentes én gang i døgnet fra koncerthusenes hjemmesider – tjek altid tid og sted hos koncerthuset, før du køber billet.</string>
+    <string name="unknown">ukendt</string>
+    <string name="choose_houses">Vælg koncerthuse</string>
+    <string name="none_selected_hint">Intet valgt = alle koncerthuse vises.</string>
+    <string name="season_summer">festival</string>
+    <string name="season_project">frit operakompagni</string>
+    <string name="season_district">regionalt operakompagni</string>
+    <string name="none_right_now">ingen lige nu</string>
+    <string name="close">Luk</string>
+    <string name="about_title">Om European Concert Halls</string>
+    <string name="about_text">Koncerter i koncerthuse, hos orkestre, på jazzklubber og musikfestivaler i hele Europa – orkestermusik, kammermusik, recitals, kormusik, opera i koncertform og jazz – samlet ét sted, fra i dag og frem. Tryk på en koncert for at læse mere på koncerthusets egen side.</string>
+    <string name="updated">Opdateret %1$s</string>
+    <string name="error_no_data">Kunne ikke hente koncerterne. Tjek internetforbindelsen, og prøv igen.</string>
+    <string name="error_offline">Ingen forbindelse – viser senest hentede koncerter.</string>
+    <string name="note_premiere">Premiere</string>
+    <string name="note_period">Spilles %1$s</string>
+    <string name="note_other_organizer">Anden arrangør</string>
+    <string name="tap_for_info">Tryk for mere information</string>
+    <string name="tickets">Billetter</string>
+    <string name="country_ru">Den Russiske Føderation</string>
+    <string name="coverage_note">Omfatter et udvalg af større koncerthuse og festivaler – ikke alle scener i Europa. Flere kommer til efterhånden.</string>
+    <string name="unreachable_note">Nogle koncerthuses kalendere kan i øjeblikket ikke indlæses automatisk, så deres koncerter mangler i appen.</string>
+    <string name="add_to_calendar">Føj til kalenderen</string>
+    <string name="no_calendar_app">Der blev ikke fundet nogen kalenderapp på telefonen.</string>
+    <string name="genre_orchestra">Orkester</string>
+    <string name="genre_chamber">Kammermusik</string>
+    <string name="genre_recital">Recital</string>
+    <string name="genre_choral">Kor &amp; sang</string>
+    <string name="genre_opera">Opera</string>
+    <string name="genre_jazz">Jazz</string>
+    <string name="genre_family">Familie</string>
+    <string name="genre_other">Andet</string>
+    <string name="fmt_day">EEEE d. MMMM</string>
+    <string name="fmt_day_year">EEEE d. MMMM yyyy</string>
+    <string name="fmt_short">d. MMM</string>
+    <string name="fmt_short_year">d. MMM yyyy</string>
+    <plurals name="n_houses">
+        <item quantity="one">%d koncerthus</item>
+        <item quantity="other">%d koncerthuse</item>
+    </plurals>
+    <plurals name="n_selected">
+        <item quantity="one">%d valgt</item>
+        <item quantity="other">%d valgt</item>
+    </plurals>
+    <plurals name="n_performances">
+        <item quantity="one">%d koncert</item>
+        <item quantity="other">%d koncerter</item>
+    </plurals>
+    <plurals name="n_countries">
+        <item quantity="one">%d land</item>
+        <item quantity="other">%d lande</item>
+    </plurals>
+</resources>

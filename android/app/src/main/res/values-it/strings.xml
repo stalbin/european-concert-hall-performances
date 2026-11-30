@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">European Concert Halls</string>
+    <string name="cd_search_open">Cerca concerti</string>
+    <string name="cd_search_close">Chiudi ricerca</string>
+    <string name="cd_about">Informazioni sull\'app</string>
+    <string name="no_performances">Nessun concerto.</string>
+    <string name="retry">Riprova</string>
+    <string name="city_placeholder">Città</string>
+    <string name="cd_all_cities">Tutte le città</string>
+    <string name="from_today">Da oggi</string>
+    <string name="from_date">Dal %1$s</string>
+    <string name="date_show">Mostra</string>
+    <string name="date_title">Mostra concerti dal</string>
+    <string name="search_placeholder">Cerca concerto o sala</string>
+    <string name="cd_clear_search">Cancella ricerca</string>
+    <string name="all_houses">Tutte le sale da concerto</string>
+    <string name="nothing_matches">Nessun concerto corrispondente.</string>
+    <string name="show_all">Mostra tutto</string>
+    <string name="today">Oggi</string>
+    <string name="tomorrow">Domani</string>
+    <string name="status_sold_out">Esaurito</string>
+    <string name="status_cancelled">Annullato</string>
+    <string name="status_few_left">Ultimi biglietti</string>
+    <string name="footer">Aggiornato %1$s. I concerti vengono recuperati una volta al giorno dai siti delle sale da concerto – verifica sempre orario e luogo con la sala prima di acquistare i biglietti.</string>
+    <string name="unknown">sconosciuto</string>
+    <string name="choose_houses">Scegli le sale da concerto</string>
+    <string name="none_selected_hint">Nessuna selezione = vengono mostrate tutte le sale.</string>
+    <string name="season_summer">festival</string>
+    <string name="season_project">compagnia indipendente</string>
+    <string name="season_district">opera regionale</string>
+    <string name="none_right_now">nessuno al momento</string>
+    <string name="close">Chiudi</string>
+    <string name="about_title">Informazioni su European Concert Halls</string>
+    <string name="about_text">I concerti delle sale da concerto, delle orchestre, dei jazz club e dei festival musicali di tutta Europa – musica sinfonica, musica da camera, recital, musica corale, opera in forma di concerto e jazz – riuniti in un unico posto, da oggi in poi. Tocca un concerto per saperne di più sul sito della sala.</string>
+    <string name="updated">Aggiornato %1$s</string>
+    <string name="error_no_data">Impossibile recuperare i concerti. Controlla la connessione a Internet e riprova.</string>
+    <string name="error_offline">Nessuna connessione – vengono mostrati gli ultimi concerti recuperati.</string>
+    <string name="note_premiere">Prima</string>
+    <string name="note_period">In scena %1$s</string>
+    <string name="note_other_organizer">Altro organizzatore</string>
+    <string name="tap_for_info">Tocca per maggiori informazioni</string>
+    <string name="tickets">Biglietti</string>
+    <string name="country_ru">Federazione Russa</string>
+    <string name="coverage_note">Comprende una selezione di grandi sale da concerto e festival – non tutti i palcoscenici d\'Europa. Altri vengono aggiunti nel tempo.</string>
+    <string name="unreachable_note">I calendari di alcune sale non possono essere letti automaticamente al momento, quindi i loro concerti mancano nell\'app.</string>
+    <string name="add_to_calendar">Aggiungi al calendario</string>
+    <string name="no_calendar_app">Nessuna app di calendario trovata sul telefono.</string>
+    <string name="genre_orchestra">Orchestra</string>
+    <string name="genre_chamber">Musica da camera</string>
+    <string name="genre_recital">Recital</string>
+    <string name="genre_choral">Coro &amp; voce</string>
+    <string name="genre_opera">Opera</string>
+    <string name="genre_jazz">Jazz</string>
+    <string name="genre_family">Famiglie</string>
+    <string name="genre_other">Altro</string>
+    <string name="fmt_day">EEEE d MMMM</string>
+    <string name="fmt_day_year">EEEE d MMMM yyyy</string>
+    <string name="fmt_short">d MMM</string>
+    <string name="fmt_short_year">d MMM yyyy</string>
+    <plurals name="n_houses">
+        <item quantity="one">%d sala da concerto</item>
+        <item quantity="other">%d sale da concerto</item>
+    </plurals>
+    <plurals name="n_selected">
+        <item quantity="one">%d selezionato</item>
+        <item quantity="other">%d selezionati</item>
+    </plurals>
+    <plurals name="n_performances">
+        <item quantity="one">%d concerto</item>
+        <item quantity="other">%d concerti</item>
+    </plurals>
+    <plurals name="n_countries">
+        <item quantity="one">%d paese</item>
+        <item quantity="other">%d paesi</item>
+    </plurals>
+</resources>
