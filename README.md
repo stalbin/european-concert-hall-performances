@@ -84,7 +84,7 @@ Strängarna genereras med `python3 gen_strings.py android/app/src/main/res`.
 Butikstexterna (17 Play-språk) skrivs med `python3 play-store/listing.py` till `play-store/LISTING.md`.
 Skriv inte "gratis"/"free" i texterna: appen kan bli betald.
 
-Ikonen är en egen förenklad teckning av en konsertorgel över ett podium, ritad i `gen_icon/draw.py`
+Ikonen är en egen förenklad teckning av ett modernt konserthus (inget särskilt hus) i mörkgrönt på vitt, ritad i `gen_icon/draw.py`
 (`python3 gen_icon/play_graphics.py` gör Play-ikonen och funktionsbilden i `play-store/`).
 
 ## Kom igång
