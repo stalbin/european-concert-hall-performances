@@ -1,6 +1,6 @@
 """Grafik för Google Play: appikon 512×512 och funktionsbild 1024×500.
 
-Bygger på samma teckning (konsertorgel över ett podium) som appens ikon (draw.py).
+Bygger på samma teckning (ett modernt konserthus) som appens ikon (draw.py).
 Kör från projektroten:  python3 gen_icon/play_graphics.py
 Skriver SVG-filer i play-store/ och gör PNG av dem med Firefox (huvudlöst) och ImageMagick.
 """
@@ -14,8 +14,8 @@ sys.path.insert(0, HERE)
 import draw  # noqa: E402  (fyller draw.S med teckningens former)
 
 OUT = os.path.join(os.path.dirname(HERE), "play-store")
-PURPLE = "#1F3A5F"  # konsertblå (namnet kvar från operaappen)
-DEEP = "#0F2038"
+PURPLE = "#1B4D3E"  # mörkgrön (namnet kvar från operaappen)
+DEEP = "#0E2B22"
 GOLD = "#E6C989"
 CREAM = "#FBF6EC"
 
@@ -42,7 +42,7 @@ def placed(color: str, box_x: float, box_y: float, box_w: float, box_h: float) -
 
 
 def icon_svg() -> str:
-    # Samma uttryck som appikonen på telefonen: blå teckning på vitt. Play rundar själv hörnen.
+    # Samma uttryck som appikonen på telefonen: mörkgrön teckning på vitt. Play rundar själv hörnen.
     size, pad = 512, 0.14
     inner = size * (1 - 2 * pad)
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 {size} {size}">'
@@ -59,7 +59,7 @@ def feature_svg() -> str:
         '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">'
         f'<stop offset="0" stop-color="{PURPLE}"/><stop offset="1" stop-color="{DEEP}"/></linearGradient></defs>'
         f'<rect width="{W}" height="{H}" fill="url(#g)"/>'
-        # ljus scen bakom orgeln
+        # ljus bakom huset
         f'<ellipse cx="270" cy="260" rx="230" ry="190" fill="{GOLD}" opacity="0.10"/>'
         + placed(CREAM, 60, 70, 420, 360)
         # text till höger, kort och språkneutral (appens namn)
