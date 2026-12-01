@@ -54,6 +54,20 @@
     <string name="genre_jazz">Djass</string>
     <string name="genre_family">Fjölskylda</string>
     <string name="genre_other">Annað</string>
+    <string name="trial_title">Prufutími</string>
+    <string name="buy_text">Opnaðu European Concert Halls til frambúðar með stakri greiðslu.</string>
+    <string name="buy_button">Kaupa</string>
+    <string name="buy_button_price">Kaupa fyrir %1$s</string>
+    <string name="later">Síðar</string>
+    <string name="locked_title">Prufutímanum er lokið</string>
+    <string name="locked_text">Keyptu appið til að halda áfram að sjá tónleikana. Kaupin eru stök greiðsla, gilda til frambúðar og fylgja Google-reikningnum þínum.</string>
+    <string name="check_purchase">Þegar keypt? Athugaðu aftur</string>
+    <string name="purchase_thanks">Takk fyrir kaupin!</string>
+    <string name="purchase_pending">Kaupin bíða staðfestingar á greiðslu. Appið opnast um leið og henni er lokið.</string>
+    <string name="billing_unavailable">Kaup eru ekki í boði núna. Athugaðu að Google Play sé uppsett og að nettenging sé virk, og reyndu aftur.</string>
+    <string name="welcome_title">Velkomin!</string>
+    <string name="welcome_text">Þú getur prófað European Concert Halls í tvær vikur. Eftir það er hægt að opna appið varanlega með stakri greiðslu í Google Play. Þú færð áminningu viku áður en prufutímabilinu lýkur.</string>
+    <string name="welcome_ok">Í lagi</string>
     <string name="fmt_day">EEEE d. MMMM</string>
     <string name="fmt_day_year">EEEE d. MMMM yyyy</string>
     <string name="fmt_short">d. MMM</string>
@@ -73,5 +87,13 @@
     <plurals name="n_countries">
         <item quantity="one">%d land</item>
         <item quantity="other">%d lönd</item>
+    </plurals>
+    <plurals name="n_trial_days_left">
+        <item quantity="one">Prufutímanum lýkur eftir %d dag.</item>
+        <item quantity="other">Prufutímanum lýkur eftir %d daga.</item>
+    </plurals>
+    <plurals name="n_days_until_lock">
+        <item quantity="one">Prufutímanum er lokið. Án kaupa hættir appið að virka eftir %d dag.</item>
+        <item quantity="other">Prufutímanum er lokið. Án kaupa hættir appið að virka eftir %d daga.</item>
     </plurals>
 </resources>

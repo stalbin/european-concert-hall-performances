@@ -54,6 +54,20 @@
     <string name="genre_jazz">Jazz</string>
     <string name="genre_family">Familie</string>
     <string name="genre_other">Annet</string>
+    <string name="trial_title">Prøveperiode</string>
+    <string name="buy_text">Lås opp European Concert Halls for godt med et engangskjøp.</string>
+    <string name="buy_button">Kjøp</string>
+    <string name="buy_button_price">Kjøp for %1$s</string>
+    <string name="later">Senere</string>
+    <string name="locked_title">Prøveperioden er over</string>
+    <string name="locked_text">Kjøp appen for å fortsette å se konsertene. Kjøpet er en engangsbetaling, gjelder for alltid og følger Google-kontoen din.</string>
+    <string name="check_purchase">Allerede kjøpt? Sjekk igjen</string>
+    <string name="purchase_thanks">Takk for kjøpet!</string>
+    <string name="purchase_pending">Kjøpet venter på at betalingen bekreftes. Appen låses opp så snart den er fullført.</string>
+    <string name="billing_unavailable">Kjøp er ikke tilgjengelig akkurat nå. Sjekk at Google Play er installert og at du er på nett, og prøv igjen.</string>
+    <string name="welcome_title">Velkommen!</string>
+    <string name="welcome_text">Du kan prøve European Concert Halls i to uker. Deretter kan appen låses opp for godt med et engangskjøp i Google Play. Du får en påminnelse en uke før prøveperioden er over.</string>
+    <string name="welcome_ok">OK</string>
     <string name="fmt_day">EEEE d. MMMM</string>
     <string name="fmt_day_year">EEEE d. MMMM yyyy</string>
     <string name="fmt_short">d. MMM</string>
@@ -73,5 +87,13 @@
     <plurals name="n_countries">
         <item quantity="one">%d land</item>
         <item quantity="other">%d land</item>
+    </plurals>
+    <plurals name="n_trial_days_left">
+        <item quantity="one">Prøveperioden slutter om %d dag.</item>
+        <item quantity="other">Prøveperioden slutter om %d dager.</item>
+    </plurals>
+    <plurals name="n_days_until_lock">
+        <item quantity="one">Prøveperioden er over. Uten kjøp slutter appen å virke om %d dag.</item>
+        <item quantity="other">Prøveperioden er over. Uten kjøp slutter appen å virke om %d dager.</item>
     </plurals>
 </resources>

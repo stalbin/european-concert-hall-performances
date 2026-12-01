@@ -54,6 +54,20 @@
     <string name="genre_jazz">Джаз</string>
     <string name="genre_family">Для всей семьи</string>
     <string name="genre_other">Другое</string>
+    <string name="trial_title">Пробный период</string>
+    <string name="buy_text">Разблокируйте European Concert Halls навсегда разовой покупкой.</string>
+    <string name="buy_button">Купить</string>
+    <string name="buy_button_price">Купить за %1$s</string>
+    <string name="later">Позже</string>
+    <string name="locked_title">Пробный период закончился</string>
+    <string name="locked_text">Купите приложение, чтобы и дальше видеть концерты. Это разовая оплата, покупка действует навсегда и привязана к вашему аккаунту Google.</string>
+    <string name="check_purchase">Уже купили? Проверить снова</string>
+    <string name="purchase_thanks">Спасибо за покупку!</string>
+    <string name="purchase_pending">Покупка ожидает подтверждения оплаты. Приложение разблокируется, как только она завершится.</string>
+    <string name="billing_unavailable">Покупки сейчас недоступны. Проверьте, что Google Play установлен и есть подключение к интернету, и повторите попытку.</string>
+    <string name="welcome_title">Добро пожаловать!</string>
+    <string name="welcome_text">Вы можете пользоваться European Concert Halls две недели в пробном режиме. После этого приложение можно разблокировать навсегда разовой покупкой в Google Play. За неделю до конца пробного периода вы получите напоминание.</string>
+    <string name="welcome_ok">OK</string>
     <string name="fmt_day">EEEE, d MMMM</string>
     <string name="fmt_day_year">EEEE, d MMMM yyyy</string>
     <string name="fmt_short">d MMM</string>
@@ -81,5 +95,17 @@
         <item quantity="few">%d страны</item>
         <item quantity="many">%d стран</item>
         <item quantity="other">%d страны</item>
+    </plurals>
+    <plurals name="n_trial_days_left">
+        <item quantity="one">Пробный период закончится через %d день.</item>
+        <item quantity="few">Пробный период закончится через %d дня.</item>
+        <item quantity="many">Пробный период закончится через %d дней.</item>
+        <item quantity="other">Пробный период закончится через %d дня.</item>
+    </plurals>
+    <plurals name="n_days_until_lock">
+        <item quantity="one">Пробный период закончился. Без покупки приложение перестанет работать через %d день.</item>
+        <item quantity="few">Пробный период закончился. Без покупки приложение перестанет работать через %d дня.</item>
+        <item quantity="many">Пробный период закончился. Без покупки приложение перестанет работать через %d дней.</item>
+        <item quantity="other">Пробный период закончился. Без покупки приложение перестанет работать через %d дня.</item>
     </plurals>
 </resources>

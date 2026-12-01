@@ -54,6 +54,20 @@
     <string name="genre_jazz">Jazz</string>
     <string name="genre_family">Familj</string>
     <string name="genre_other">Övrigt</string>
+    <string name="trial_title">Provperiod</string>
+    <string name="buy_text">Lås upp European Concert Halls för alltid med ett engångsköp.</string>
+    <string name="buy_button">Köp</string>
+    <string name="buy_button_price">Köp för %1$s</string>
+    <string name="later">Senare</string>
+    <string name="locked_title">Provperioden är slut</string>
+    <string name="locked_text">Köp appen för att fortsätta se konserterna. Köpet är en engångsbetalning, gäller för alltid och följer ditt Google-konto.</string>
+    <string name="check_purchase">Redan köpt? Kontrollera igen</string>
+    <string name="purchase_thanks">Tack för köpet!</string>
+    <string name="purchase_pending">Köpet väntar på att betalningen bekräftas. Appen låses upp så snart den är klar.</string>
+    <string name="billing_unavailable">Köp är inte tillgängligt just nu. Kontrollera att Google Play finns och att du är uppkopplad, och försök igen.</string>
+    <string name="welcome_title">Välkommen!</string>
+    <string name="welcome_text">Du kan prova European Concert Halls i två veckor. Därefter kan appen låsas upp för alltid med ett engångsköp i Google Play. Du får en påminnelse en vecka innan provperioden slutar.</string>
+    <string name="welcome_ok">OK</string>
     <string name="fmt_day">EEEE d MMMM</string>
     <string name="fmt_day_year">EEEE d MMMM yyyy</string>
     <string name="fmt_short">d MMM</string>
@@ -73,5 +87,13 @@
     <plurals name="n_countries">
         <item quantity="one">%d land</item>
         <item quantity="other">%d länder</item>
+    </plurals>
+    <plurals name="n_trial_days_left">
+        <item quantity="one">Provperioden slutar om %d dag.</item>
+        <item quantity="other">Provperioden slutar om %d dagar.</item>
+    </plurals>
+    <plurals name="n_days_until_lock">
+        <item quantity="one">Provperioden är slut. Utan köp slutar appen fungera om %d dag.</item>
+        <item quantity="other">Provperioden är slut. Utan köp slutar appen fungera om %d dagar.</item>
     </plurals>
 </resources>

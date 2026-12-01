@@ -84,8 +84,38 @@ Strängarna genereras med `python3 gen_strings.py android/app/src/main/res`.
 Butikstexterna (17 Play-språk) skrivs med `python3 play-store/listing.py` till `play-store/LISTING.md`.
 Skriv inte "gratis"/"free" i texterna: appen kan bli betald.
 
-Ikonen är en egen förenklad teckning av en konsertorgel över ett podium, ritad i `gen_icon/draw.py`
+Ikonen är en egen förenklad teckning av ett modernt konserthus (inget särskilt hus) i mörkgrönt på vitt, ritad i `gen_icon/draw.py`
 (`python3 gen_icon/play_graphics.py` gör Play-ikonen och funktionsbilden i `play-store/`).
+
+## Provperiod och köp
+
+Appen fungerar i två veckor från första gången den öppnas. Därefter låses den upp med ett **engångsköp i Google Play**
+(Play Billing Library 8, `data/Billing.kt`; tidslinjen i `data/Trial.kt`, skärmarna i `ui/Paywall.kt`):
+
+| Dag | Vad som händer |
+|---|---|
+| 0 | välkomstruta första gången appen öppnas: två veckors provperiod, därefter engångsköp (visas en gång) |
+| 0–6 | appen fungerar som vanligt |
+| 7–13 | påminnelse när appen öppnas: "Provperioden slutar om X dagar" (Köp / Senare) |
+| 14–27 | provperioden är slut; påminnelse när appen öppnas: "appen slutar fungera om X dagar" |
+| från 28 | bara låssidan med köpknappen och "Redan köpt? Kontrollera igen" |
+
+Påminnelsen visas inte igen om den visats för mindre än en halvtimme sedan (byte av app, vriden skärm). Datumet för
+första öppningen följer med Androids säkerhetskopiering, och klockan räknas aldrig bakåt. Köpet sitter på
+Google-kontot och kontrolleras vid varje start; ett återbetalt köp låser appen igen. Köp bekräftas (acknowledge)
+direkt, annars betalar Google tillbaka dem efter tre dygn.
+
+**I Play Console:**
+1. *Tjäna pengar → Produkter → Produkter i appen → Skapa produkt*: produkt-id **`unlock_app`** (måste stämma med
+   `Billing.PRODUCT_ID`), namn t.ex. "European Concert Halls", engångsköp. Aktivera produkten.
+2. Priset: i EU visar Google Play priset **inklusive moms** och betalar in momsen själv. För €1 plus moms anger du
+   priset per land med momsen påslagen (t.ex. €1,25 i Sverige), eller ett standardpris som Play räknar om per land.
+3. Köp kan bara provas med en version som laddats upp till Play (t.ex. *Testa → Intern testning*). Lägg in ditt
+   Google-konto under *Inställningar → Licenstestning*, så görs testköp utan att kortet debiteras.
+   Debug-APK:n från Actions kan inte göra köp; där visar köpknappen bara att köp inte är tillgängligt.
+
+Butikstexten (`play-store/listing.py`) och integritetspolicyn (`PRIVACY.md`) beskriver villkoren.
+Enhetstester för tidslinjen: `cd android && ./gradlew testDebugUnitTest`.
 
 ## Kom igång
 

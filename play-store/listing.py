@@ -348,6 +348,27 @@ Uygulama, Avrupa'daki her sahneyi değil, daha büyük konser salonları ve fest
 Reklam, hesap ve izleme yok."""),
 }
 
+# Villkoren (Google kräver att de framgår): två veckors provperiod, sedan ett engångsköp i Google Play.
+TRIAL = {
+ "en-GB": "Try the app for two weeks. After that it is unlocked for good with a one-time purchase in Google Play; without a purchase it stops working two weeks after the trial period ends.",
+ "sv-SE": "Prova appen i två veckor. Sedan låses den upp för alltid med ett engångsköp i Google Play; utan köp slutar den fungera två veckor efter att provperioden tagit slut.",
+ "da-DK": "Prøv appen i to uger. Derefter låses den op for altid med et engangskøb i Google Play; uden køb holder den op med at virke to uger efter, at prøveperioden er slut.",
+ "no-NO": "Prøv appen i to uker. Deretter låses den opp for godt med et engangskjøp i Google Play; uten kjøp slutter den å virke to uker etter at prøveperioden er over.",
+ "fi-FI": "Kokeile sovellusta kaksi viikkoa. Sen jälkeen se avataan pysyvästi kertaostolla Google Playssa; ilman ostoa se lakkaa toimimasta kaksi viikkoa kokeilujakson päättymisen jälkeen.",
+ "is-IS": "Prófaðu appið í tvær vikur. Eftir það er það opnað til frambúðar með stakri greiðslu í Google Play; án kaupa hættir það að virka tveimur vikum eftir að prufutímanum lýkur.",
+ "de-DE": "Teste die App zwei Wochen lang. Danach wird sie mit einem einmaligen Kauf in Google Play dauerhaft freigeschaltet; ohne Kauf funktioniert sie zwei Wochen nach Ende des Testzeitraums nicht mehr.",
+ "fr-FR": "Essayez l'application pendant deux semaines. Elle se débloque ensuite pour de bon avec un achat unique dans Google Play ; sans achat, elle cesse de fonctionner deux semaines après la fin de la période d'essai.",
+ "it-IT": "Prova l'app per due settimane. Poi si sblocca per sempre con un acquisto unico su Google Play; senza acquisto smette di funzionare due settimane dopo la fine del periodo di prova.",
+ "es-ES": "Prueba la app durante dos semanas. Después se desbloquea para siempre con una compra única en Google Play; sin compra, deja de funcionar dos semanas después de que termine el periodo de prueba.",
+ "pt-PT": "Experimente a app durante duas semanas. Depois é desbloqueada para sempre com uma compra única no Google Play; sem compra, deixa de funcionar duas semanas após o fim do período de teste.",
+ "nl-NL": "Probeer de app twee weken. Daarna ontgrendel je hem voorgoed met een eenmalige aankoop in Google Play; zonder aankoop werkt hij twee weken na het einde van de proefperiode niet meer.",
+ "pl-PL": "Wypróbuj aplikację przez dwa tygodnie. Potem odblokujesz ją na stałe jednorazowym zakupem w Google Play; bez zakupu przestanie działać dwa tygodnie po zakończeniu okresu próbnego.",
+ "cs-CZ": "Vyzkoušejte aplikaci dva týdny. Poté ji natrvalo odemknete jednorázovým nákupem v Google Play; bez nákupu přestane fungovat dva týdny po skončení zkušebního období.",
+ "hu-HU": "Próbáld ki az alkalmazást két hétig. Utána egyszeri vásárlással véglegesen feloldható a Google Playen; vásárlás nélkül a próbaidőszak vége után két héttel leáll.",
+ "ru-RU": "Попробуйте приложение в течение двух недель. После этого оно разблокируется навсегда разовой покупкой в Google Play; без покупки оно перестанет работать через две недели после окончания пробного периода.",
+ "tr-TR": "Uygulamayı iki hafta deneyin. Ardından Google Play'de tek seferlik bir satın alma ile kalıcı olarak kilidi açılır; satın alınmazsa deneme süresinin bitiminden iki hafta sonra çalışmayı durdurur.",
+}
+
 LIMITS = {"title": 30, "short": 80, "full": 4000}
 
 
@@ -366,8 +387,10 @@ def main():
            "- Krypteras data under överföring? **Ja** (https till raw.githubusercontent.com).",
            "- Kan användare begära att data raderas? Ingen data samlas in; lokala inställningar raderas när appen avinstalleras.",
            "- Annonser: **Nej**. Målgrupp: alla åldrar, men appen riktar sig inte särskilt till barn.",
-           "- Appåtkomst: alla funktioner är tillgängliga utan inloggning.", ""]
+           "- Appåtkomst: alla funktioner är tillgängliga utan inloggning.",
+           "- Köp i appen: ett engångsköp (produkt-id `unlock_app`) efter två veckors provperiod; betalningen sköts av Google Play.", ""]
     for code, (lang, short, full) in L.items():
+        full = full.rstrip() + "\n\n" + TRIAL[code]
         for key, text in (("title", TITLE), ("short", short), ("full", full)):
             if len(text) > LIMITS[key]:
                 problems.append(f"{code} {key}: {len(text)} > {LIMITS[key]}")

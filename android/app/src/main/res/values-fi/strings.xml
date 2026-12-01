@@ -54,6 +54,20 @@
     <string name="genre_jazz">Jazz</string>
     <string name="genre_family">Perhe</string>
     <string name="genre_other">Muut</string>
+    <string name="trial_title">Kokeilujakso</string>
+    <string name="buy_text">Avaa European Concert Halls pysyvästi kertaostolla.</string>
+    <string name="buy_button">Osta</string>
+    <string name="buy_button_price">Osta hintaan %1$s</string>
+    <string name="later">Myöhemmin</string>
+    <string name="locked_title">Kokeilujakso on päättynyt</string>
+    <string name="locked_text">Osta sovellus, niin näet konsertit jatkossakin. Ostos on kertamaksu, se on voimassa pysyvästi ja kulkee Google-tilisi mukana.</string>
+    <string name="check_purchase">Jo ostettu? Tarkista uudelleen</string>
+    <string name="purchase_thanks">Kiitos ostoksesta!</string>
+    <string name="purchase_pending">Ostos odottaa maksun vahvistusta. Sovellus avautuu heti, kun maksu on valmis.</string>
+    <string name="billing_unavailable">Ostaminen ei ole nyt mahdollista. Tarkista, että Google Play on asennettu ja että olet verkossa, ja yritä uudelleen.</string>
+    <string name="welcome_title">Tervetuloa!</string>
+    <string name="welcome_text">Voit kokeilla European Concert Hallsia kahden viikon ajan. Sen jälkeen sovelluksen voi avata pysyvästi kertaostolla Google Playssa. Saat muistutuksen viikkoa ennen kokeilujakson päättymistä.</string>
+    <string name="welcome_ok">OK</string>
     <string name="fmt_day">cccc d. MMMM</string>
     <string name="fmt_day_year">cccc d. MMMM yyyy</string>
     <string name="fmt_short">d. MMM</string>
@@ -73,5 +87,13 @@
     <plurals name="n_countries">
         <item quantity="one">%d maa</item>
         <item quantity="other">%d maata</item>
+    </plurals>
+    <plurals name="n_trial_days_left">
+        <item quantity="one">Kokeilujakso päättyy %d päivän kuluttua.</item>
+        <item quantity="other">Kokeilujakso päättyy %d päivän kuluttua.</item>
+    </plurals>
+    <plurals name="n_days_until_lock">
+        <item quantity="one">Kokeilujakso on päättynyt. Ilman ostoa sovellus lakkaa toimimasta %d päivän kuluttua.</item>
+        <item quantity="other">Kokeilujakso on päättynyt. Ilman ostoa sovellus lakkaa toimimasta %d päivän kuluttua.</item>
     </plurals>
 </resources>

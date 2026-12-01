@@ -54,6 +54,20 @@
     <string name="genre_jazz">Jazz</string>
     <string name="genre_family">Famiglie</string>
     <string name="genre_other">Altro</string>
+    <string name="trial_title">Periodo di prova</string>
+    <string name="buy_text">Sblocca European Concert Halls per sempre con un acquisto unico.</string>
+    <string name="buy_button">Acquista</string>
+    <string name="buy_button_price">Acquista a %1$s</string>
+    <string name="later">Più tardi</string>
+    <string name="locked_title">Il periodo di prova è terminato</string>
+    <string name="locked_text">Acquista l\'app per continuare a vedere i concerti. L\'acquisto è un pagamento unico, vale per sempre ed è legato al tuo account Google.</string>
+    <string name="check_purchase">Già acquistata? Controlla di nuovo</string>
+    <string name="purchase_thanks">Grazie per l\'acquisto!</string>
+    <string name="purchase_pending">L\'acquisto è in attesa della conferma del pagamento. L\'app verrà sbloccata non appena sarà completato.</string>
+    <string name="billing_unavailable">Gli acquisti non sono disponibili al momento. Verifica che Google Play sia installato e che la connessione a Internet funzioni, poi riprova.</string>
+    <string name="welcome_title">Benvenuto!</string>
+    <string name="welcome_text">Puoi provare European Concert Halls per due settimane. Poi l\'app si può sbloccare per sempre con un acquisto unico su Google Play. Riceverai un promemoria una settimana prima della fine del periodo di prova.</string>
+    <string name="welcome_ok">OK</string>
     <string name="fmt_day">EEEE d MMMM</string>
     <string name="fmt_day_year">EEEE d MMMM yyyy</string>
     <string name="fmt_short">d MMM</string>
@@ -73,5 +87,13 @@
     <plurals name="n_countries">
         <item quantity="one">%d paese</item>
         <item quantity="other">%d paesi</item>
+    </plurals>
+    <plurals name="n_trial_days_left">
+        <item quantity="one">Il periodo di prova termina tra %d giorno.</item>
+        <item quantity="other">Il periodo di prova termina tra %d giorni.</item>
+    </plurals>
+    <plurals name="n_days_until_lock">
+        <item quantity="one">Il periodo di prova è terminato. Senza acquisto l\'app smetterà di funzionare tra %d giorno.</item>
+        <item quantity="other">Il periodo di prova è terminato. Senza acquisto l\'app smetterà di funzionare tra %d giorni.</item>
     </plurals>
 </resources>

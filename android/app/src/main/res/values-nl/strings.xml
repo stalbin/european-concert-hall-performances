@@ -54,6 +54,20 @@
     <string name="genre_jazz">Jazz</string>
     <string name="genre_family">Familie</string>
     <string name="genre_other">Overig</string>
+    <string name="trial_title">Proefperiode</string>
+    <string name="buy_text">Ontgrendel European Concert Halls voorgoed met een eenmalige aankoop.</string>
+    <string name="buy_button">Kopen</string>
+    <string name="buy_button_price">Kopen voor %1$s</string>
+    <string name="later">Later</string>
+    <string name="locked_title">De proefperiode is voorbij</string>
+    <string name="locked_text">Koop de app om de concerten te blijven zien. De aankoop is een eenmalige betaling, geldt voorgoed en is gekoppeld aan je Google-account.</string>
+    <string name="check_purchase">Al gekocht? Opnieuw controleren</string>
+    <string name="purchase_thanks">Bedankt voor je aankoop!</string>
+    <string name="purchase_pending">Je aankoop wacht op bevestiging van de betaling. De app wordt ontgrendeld zodra die is afgerond.</string>
+    <string name="billing_unavailable">Aankopen zijn nu niet beschikbaar. Controleer of Google Play is geïnstalleerd en of je online bent, en probeer het opnieuw.</string>
+    <string name="welcome_title">Welkom!</string>
+    <string name="welcome_text">Je kunt European Concert Halls twee weken uitproberen. Daarna kun je de app voorgoed ontgrendelen met een eenmalige aankoop in Google Play. Een week voordat de proefperiode afloopt, krijg je een herinnering.</string>
+    <string name="welcome_ok">OK</string>
     <string name="fmt_day">EEEE d MMMM</string>
     <string name="fmt_day_year">EEEE d MMMM yyyy</string>
     <string name="fmt_short">d MMM</string>
@@ -73,5 +87,13 @@
     <plurals name="n_countries">
         <item quantity="one">%d land</item>
         <item quantity="other">%d landen</item>
+    </plurals>
+    <plurals name="n_trial_days_left">
+        <item quantity="one">De proefperiode eindigt over %d dag.</item>
+        <item quantity="other">De proefperiode eindigt over %d dagen.</item>
+    </plurals>
+    <plurals name="n_days_until_lock">
+        <item quantity="one">De proefperiode is voorbij. Zonder aankoop werkt de app over %d dag niet meer.</item>
+        <item quantity="other">De proefperiode is voorbij. Zonder aankoop werkt de app over %d dagen niet meer.</item>
     </plurals>
 </resources>

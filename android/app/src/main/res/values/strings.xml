@@ -54,6 +54,20 @@
     <string name="genre_jazz">Jazz</string>
     <string name="genre_family">Family</string>
     <string name="genre_other">Other</string>
+    <string name="trial_title">Trial period</string>
+    <string name="buy_text">Unlock European Concert Halls for good with a one-time purchase.</string>
+    <string name="buy_button">Buy</string>
+    <string name="buy_button_price">Buy for %1$s</string>
+    <string name="later">Later</string>
+    <string name="locked_title">The trial period has ended</string>
+    <string name="locked_text">Buy the app to keep seeing the concerts. The purchase is a one-time payment, lasts for good and follows your Google account.</string>
+    <string name="check_purchase">Already bought? Check again</string>
+    <string name="purchase_thanks">Thank you for your purchase!</string>
+    <string name="purchase_pending">Your purchase is waiting for payment confirmation. The app unlocks as soon as it is completed.</string>
+    <string name="billing_unavailable">Purchases are not available right now. Check that Google Play is installed and that you are online, then try again.</string>
+    <string name="welcome_title">Welcome!</string>
+    <string name="welcome_text">You can try European Concert Halls for two weeks. After that the app can be unlocked for good with a one-time purchase in Google Play. You will get a reminder a week before the trial period ends.</string>
+    <string name="welcome_ok">OK</string>
     <string name="fmt_day">EEEE d MMMM</string>
     <string name="fmt_day_year">EEEE d MMMM yyyy</string>
     <string name="fmt_short">d MMM</string>
@@ -73,5 +87,13 @@
     <plurals name="n_countries">
         <item quantity="one">%d country</item>
         <item quantity="other">%d countries</item>
+    </plurals>
+    <plurals name="n_trial_days_left">
+        <item quantity="one">The trial period ends in %d day.</item>
+        <item quantity="other">The trial period ends in %d days.</item>
+    </plurals>
+    <plurals name="n_days_until_lock">
+        <item quantity="one">The trial period has ended. Without a purchase the app stops working in %d day.</item>
+        <item quantity="other">The trial period has ended. Without a purchase the app stops working in %d days.</item>
     </plurals>
 </resources>

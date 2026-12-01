@@ -85,4 +85,8 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.9.1")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.9.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+    // Engångsköpet (Google Play kräver version 8 eller senare)
+    implementation("com.android.billingclient:billing:8.0.0")
+
+    testImplementation("junit:junit:4.13.2")
 }
