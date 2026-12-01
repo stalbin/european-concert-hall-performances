@@ -23,6 +23,7 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.DialogProperties
 import se.operaappen.app.R
 import se.operaappen.app.data.TrialPolicy
 
@@ -30,11 +31,15 @@ import se.operaappen.app.data.TrialPolicy
 private fun buyLabel(price: String?): String =
     if (price != null) stringResource(R.string.buy_button_price, price) else stringResource(R.string.buy_button)
 
-/** Visas första gången appen öppnas: att det är en provperiod på två veckor. */
+/**
+ * Visas första gången appen öppnas: att det är en provperiod på två veckor. Stängs bara med OK-knappen, så att ett
+ * oavsiktligt tryck utanför rutan eller på bakåtknappen inte gömmer den innan den lästs.
+ */
 @Composable
 fun WelcomeDialog(onDismiss: () -> Unit) {
     AlertDialog(
-        onDismissRequest = onDismiss,
+        onDismissRequest = {},
+        properties = DialogProperties(dismissOnBackPress = false, dismissOnClickOutside = false),
         title = { Text(stringResource(R.string.welcome_title)) },
         text = { Text(stringResource(R.string.welcome_text)) },
         confirmButton = { Button(onClick = onDismiss) { Text(stringResource(R.string.welcome_ok)) } },
