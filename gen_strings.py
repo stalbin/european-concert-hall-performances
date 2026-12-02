@@ -878,6 +878,16 @@ for _l, _v in WELCOME.items():
     assert not any(w in " ".join(_v).lower() for w in ("gratis", " free", "kostenlos", "ücretsiz", "бесплатн")), _l
 
 # Datummönster (java.time) per språk: veckodag + dag + månad, med och utan år; kort form
+
+# Priset i välkomstrutan: det riktiga priset från Google Play, annars ett ungefärligt pris.
+WELCOME_PRICE = {'en': 'The low one-time price is %1$s.', 'sv': 'Det låga engångspriset är %1$s.', 'da': 'Den lave engangspris er %1$s.', 'nb': 'Den lave engangsprisen er %1$s.', 'nn': 'Den låge eingongsprisen er %1$s.', 'fi': 'Edullinen kertahinta on %1$s.', 'is': 'Lága eingreiðsluverðið er %1$s.', 'de': 'Der niedrige Einmalpreis beträgt %1$s.', 'fr': 'Le prix unique est de seulement %1$s.', 'it': 'Il prezzo unico è di soli %1$s.', 'es': 'El precio único es de solo %1$s.', 'pt': 'O preço único é de apenas %1$s.', 'nl': 'De lage eenmalige prijs is %1$s.', 'pl': 'Niska jednorazowa cena to %1$s.', 'cs': 'Nízká jednorázová cena je %1$s.', 'hu': 'Az alacsony egyszeri ár %1$s.', 'ru': 'Низкая разовая цена – %1$s.', 'tr': 'Düşük tek seferlik fiyat: %1$s.'}
+WELCOME_PRICE_APPROX = {'en': 'The low one-time price is about €1 plus VAT, in your local currency.', 'sv': 'Det låga engångspriset är cirka 1 € plus moms, i din lokala valuta.', 'da': 'Den lave engangspris er ca. 1 € plus moms, i din lokale valuta.', 'nb': 'Den lave engangsprisen er ca. 1 € pluss mva., i din lokale valuta.', 'nn': 'Den låge eingongsprisen er ca. 1 € pluss mva., i den lokale valutaen din.', 'fi': 'Edullinen kertahinta on noin 1 € + arvonlisävero paikallisessa valuutassasi.', 'is': 'Lága eingreiðsluverðið er um 1 € auk virðisaukaskatts, í þínum gjaldmiðli.', 'de': 'Der niedrige Einmalpreis beträgt etwa 1 € zuzüglich Mehrwertsteuer, in deiner Landeswährung.', 'fr': 'Le prix unique est de seulement 1 € HT environ, dans votre monnaie locale.', 'it': 'Il prezzo unico è di soli 1 € circa più IVA, nella tua valuta locale.', 'es': 'El precio único es de solo 1 € aproximadamente más IVA, en tu moneda local.', 'pt': 'O preço único é de apenas cerca de 1 € mais IVA, na sua moeda local.', 'nl': 'De lage eenmalige prijs is ongeveer € 1 exclusief btw, in je eigen valuta.', 'pl': 'Niska jednorazowa cena to około 1 € plus VAT, w Twojej walucie.', 'cs': 'Nízká jednorázová cena je přibližně 1 € bez DPH, v místní měně.', 'hu': 'Az alacsony egyszeri ár körülbelül 1 € + áfa, a helyi pénznemben.', 'ru': 'Низкая разовая цена – около 1 € плюс НДС, в вашей местной валюте.', 'tr': 'Düşük tek seferlik fiyat: yaklaşık 1 € + KDV, yerel para biriminizde.'}
+KEYS = KEYS + ["welcome_price", "welcome_price_approx"]
+for _l in WELCOME_PRICE_APPROX:
+    T[_l]["welcome_price"] = WELCOME_PRICE[_l]
+    T[_l]["welcome_price_approx"] = WELCOME_PRICE_APPROX[_l]
+
+
 FMTS = {
     "en": ("EEEE d MMMM", "EEEE d MMMM yyyy", "d MMM", "d MMM yyyy"),
     "sv": ("EEEE d MMMM", "EEEE d MMMM yyyy", "d MMM", "d MMM yyyy"),
