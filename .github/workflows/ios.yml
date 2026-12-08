@@ -1,0 +1,82 @@
+name: Bygg iPhone-appen
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["ios/**", "android/app/src/main/res/values*/**", "android/app/src/main/java/**/ui/CityNames.kt", ".github/workflows/ios.yml"]
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: ios
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Installera XcodeGen
+        run: brew install xcodegen
+
+      - name: Skapa Xcode-projektet
+        run: |
+          python3 gen_ios.py --repo "${{ github.repository }}" --build "${{ github.run_number }}"
+          xcodegen generate
+
+      - name: Välj iPhone-simulator
+        id: sim
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, re, sys
+          d = json.load(sys.stdin)["devices"]
+          def ver(k):
+              return [int(x) for x in re.findall(r"\d+", k.split("iOS")[-1])] if "iOS" in k else []
+          best = sorted((ver(k), x["name"], x["udid"]) for k, v in d.items() if "iOS" in k for x in v if x["name"].startswith("iPhone"))
+          print(best[-1][2])')
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+          xcrun simctl list devices | grep "$UDID"
+
+      - name: Bygg och kör testerna
+        run: |
+          set -o pipefail
+          xcodebuild test -project App.xcodeproj -scheme App -destination "id=${{ steps.sim.outputs.udid }}" \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO 2>&1 | tee xcodebuild.log | grep -E "error:|warning:|Test Case|Executed|\*\*" || exit 1
+
+      - name: Visa felen
+        if: failure()
+        run: python3 ci_errors.py xcodebuild.log
+
+      - name: Skärmbilder från simulatorn
+        if: success()
+        run: |
+          UDID=${{ steps.sim.outputs.udid }}
+          APP=$(ls -d build/Build/Products/Debug-iphonesimulator/App.app)
+          BUNDLE=$(/usr/libexec/PlistBuddy -c "Print CFBundleIdentifier" "$APP/Info.plist")
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" "$APP"
+          mkdir -p screenshots
+          for L in sv en de; do
+            xcrun simctl terminate "$UDID" "$BUNDLE" || true
+            xcrun simctl launch "$UDID" "$BUNDLE" -screenshots -AppleLanguages "($L)" -AppleLocale "$L"
+            sleep 25
+            xcrun simctl io "$UDID" screenshot "screenshots/$L.png"
+          done
+          xcrun simctl ui "$UDID" appearance dark
+          xcrun simctl terminate "$UDID" "$BUNDLE" || true
+          xcrun simctl launch "$UDID" "$BUNDLE" -screenshots -AppleLanguages "(sv)" -AppleLocale "sv"
+          sleep 15
+          xcrun simctl io "$UDID" screenshot "screenshots/sv-mork.png"
+
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: iphone-skarmbilder
+          path: ios/screenshots/*.png
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: xcodebuild-logg
+          path: ios/xcodebuild.log
