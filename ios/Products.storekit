@@ -1,0 +1,31 @@
+{
+  "identifier" : "4B8C1F1E",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "1.25",
+      "familyShareable" : false,
+      "internalID" : "6739000001",
+      "localizations" : [
+        { "description" : "Unlocks the app for good.", "displayName" : "Unlock the app", "locale" : "en_US" }
+      ],
+      "productID" : "unlock_app",
+      "referenceName" : "Unlock the app",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "0.0",
+      "familyShareable" : false,
+      "internalID" : "6739000002",
+      "localizations" : [
+        { "description" : "Two weeks to try the app before buying it.", "displayName" : "14-day Trial", "locale" : "en_US" }
+      ],
+      "productID" : "trial_14_days",
+      "referenceName" : "14-day Trial",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : { "_failTransactionsEnabled" : false, "_storeKitErrors" : [] },
+  "subscriptionGroups" : [],
+  "version" : { "major" : 3, "minor" : 0 }
+}

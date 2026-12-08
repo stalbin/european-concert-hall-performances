@@ -1,0 +1,106 @@
+import Foundation
+import Observation
+import StoreKit
+
+/// Engångsköpet via App Store (StoreKit 2). Produkterna skapas i App Store Connect under appen → Köp inom appen:
+///  - `unlock_app`: icke förbrukningsbar, priset sätts där (ca 1 € plus moms)
+///  - `trial_14_days`: icke förbrukningsbar med priset 0, namn "14-day Trial". Så vill Apple att en tidsbegränsad
+///    provperiod för en app med engångsköp ska se ut (App Review Guidelines 3.1.1). Appen fungerar även utan den.
+@MainActor
+@Observable
+final class Shop {
+    static let unlockID = "unlock_app"
+    static let trialID = "trial_14_days"
+
+    enum Message { case thanks, pending, unavailable, nothingToRestore }
+
+    private(set) var purchased: Bool
+    private(set) var price: String?
+    private(set) var trialAvailable = false
+    var message: Message?
+
+    private let store: TrialStore
+    @ObservationIgnored private var unlock: Product?
+    @ObservationIgnored private var trial: Product?
+    @ObservationIgnored private var updates: Task<Void, Never>?
+
+    init(store: TrialStore) {
+        self.store = store
+        purchased = store.purchased
+        updates = Task { [weak self] in
+            for await result in Transaction.updates {
+                await self?.handle(result, fromPurchase: false)
+            }
+        }
+    }
+
+    /// Läs pris och tidigare köp. Anropas när appen kommer fram.
+    func refresh() async {
+        if let products = try? await Product.products(for: [Shop.unlockID, Shop.trialID]) {
+            unlock = products.first { $0.id == Shop.unlockID }
+            trial = products.first { $0.id == Shop.trialID }
+            price = unlock?.displayPrice
+            trialAvailable = trial != nil
+        }
+        var owned = false
+        for await result in Transaction.currentEntitlements {
+            guard case .verified(let t) = result, t.revocationDate == nil else { continue }
+            if t.productID == Shop.unlockID { owned = true }
+            if t.productID == Shop.trialID { store.adoptStart(Int64(t.originalPurchaseDate.timeIntervalSince1970 * 1000)) }
+        }
+        // Inget giltigt köp hos App Store (t.ex. återbetalt): appen räknas som oköpt igen.
+        setPurchased(owned)
+    }
+
+    func buy() async {
+        guard let unlock else {
+            message = .unavailable
+            await refresh()
+            return
+        }
+        do {
+            switch try await unlock.purchase() {
+            case .success(let result): await handle(result, fromPurchase: true)
+            case .pending: message = .pending
+            case .userCancelled: break
+            @unknown default: break
+            }
+        } catch {
+            message = .unavailable
+        }
+    }
+
+    /// Startar provperioden hos App Store (produkten med priset 0). Avbryter användaren gäller ändå provperioden
+    /// som räknas från första öppningen.
+    func startTrial() async {
+        guard let trial else { return }
+        if case .success(let result)? = try? await trial.purchase() { await handle(result, fromPurchase: false) }
+    }
+
+    /// "Återställ köp" – krävs av Apple; hämtar köp gjorda med samma Apple-ID på andra enheter.
+    func restore() async {
+        try? await AppStore.sync()
+        await refresh()
+        if !purchased { message = .nothingToRestore }
+    }
+
+    private func handle(_ result: VerificationResult<Transaction>, fromPurchase: Bool) async {
+        guard case .verified(let t) = result else { return }
+        if t.productID == Shop.unlockID {
+            if t.revocationDate == nil {
+                if fromPurchase && !purchased { message = .thanks }
+                setPurchased(true)
+            } else {
+                setPurchased(false)
+            }
+        } else if t.productID == Shop.trialID {
+            store.adoptStart(Int64(t.originalPurchaseDate.timeIntervalSince1970 * 1000))
+        }
+        await t.finish()
+    }
+
+    private func setPurchased(_ v: Bool) {
+        store.purchased = v
+        purchased = v
+    }
+}
