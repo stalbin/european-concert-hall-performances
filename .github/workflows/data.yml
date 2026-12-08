@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # för att kunna ta bort gamla körningar
 
 concurrency:
   group: update-data
@@ -44,4 +45,16 @@ jobs:
           else
             git commit -m "Uppdatera konserter $(date -u +%F)"
             git push
+          fi
+
+      - name: Behåll bara de tre senaste körningarna
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run list --repo "$GITHUB_REPOSITORY" --workflow data.yml --limit 200 \
+            --json databaseId --jq '.[3:][].databaseId' |
+          while read -r id; do
+            gh run delete "$id" --repo "$GITHUB_REPOSITORY" || true
+          done
           fi
