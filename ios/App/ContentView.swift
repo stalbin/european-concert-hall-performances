@@ -10,6 +10,9 @@ struct ContentView: View {
     @State private var showDate = false
     @State private var calendarFor: Performance?
     @FocusState private var focused: Bool
+    /// Byggflödets skärmbilder till App Store: `-screenshots -shot houses` öppnar husvalet.
+    private let shotHouses = ProcessInfo.processInfo.arguments.contains("-screenshots")
+        && UserDefaults.standard.string(forKey: "shot") == "houses"
 
     var body: some View {
         NavigationStack {
@@ -52,6 +55,9 @@ struct ContentView: View {
         .sheet(item: $calendarFor) { p in
             CalendarSheet(performance: p, house: model.schedule?.houseById[p.houseId]) { calendarFor = nil }
                 .ignoresSafeArea()
+        }
+        .task(id: model.schedule != nil) {
+            if shotHouses && model.schedule != nil { showHouses = true }
         }
     }
 

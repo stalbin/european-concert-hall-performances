@@ -9,7 +9,7 @@
       "localizations" : [
         { "description" : "Unlocks the app for good.", "displayName" : "Unlock the app", "locale" : "en_US" }
       ],
-      "productID" : "unlock_app",
+      "productID" : "eu_concerts_unlock_app",
       "referenceName" : "Unlock the app",
       "type" : "NonConsumable"
     },
@@ -20,7 +20,7 @@
       "localizations" : [
         { "description" : "Two weeks to try the app before buying it.", "displayName" : "14-day Trial", "locale" : "en_US" }
       ],
-      "productID" : "trial_14_days",
+      "productID" : "eu_concerts_trial_14_days",
       "referenceName" : "14-day Trial",
       "type" : "NonConsumable"
     }

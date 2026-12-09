@@ -14,7 +14,7 @@ struct LockedView: View {
                 Text(L("locked_title")).font(.title2.weight(.semibold)).multilineTextAlignment(.center)
                 Text(L("locked_text")).multilineTextAlignment(.center)
                 Button { Task { await shop.buy() } } label: {
-                    Text(buyLabel(shop.price)).frame(maxWidth: .infinity).padding(.vertical, 6)
+                    Text(buyLabel(shop.shownPrice)).frame(maxWidth: .infinity).padding(.vertical, 6)
                 }
                 .buttonStyle(.borderedProminent)
                 .padding(.top, 12)
@@ -40,17 +40,19 @@ struct RootView: View {
 
     /// Byggflödet tar skärmbilder med -screenshots; då visas inga rutor om provperioden.
     private let screenshots = ProcessInfo.processInfo.arguments.contains("-screenshots")
+    /// Skärmbilder för App Store-granskningen av köpen: `-shot locked` visar låssidan, `-shot welcome` välkomstrutan.
+    private var shot: String? { screenshots ? UserDefaults.standard.string(forKey: "shot") : nil }
 
     var body: some View {
         ZStack {
-            if phase == .locked {
+            if phase == .locked || shot == "locked" {
                 LockedView()
             } else {
                 ContentView()
             }
         }
         .alert(L("welcome_title"), isPresented: $showWelcome) {
-            if shop.trialAvailable {
+            if shop.trialAvailable || shot == "welcome" {
                 Button(L("start_trial")) {
                     store.welcomeShown = true
                     Task {
@@ -62,11 +64,11 @@ struct RootView: View {
                 Button(L("welcome_ok")) { store.welcomeShown = true }
             }
         } message: {
-            Text(L("welcome_text") + "\n\n" + (shop.price.map { L("welcome_price", $0) } ?? L("welcome_price_approx")))
+            Text(L("welcome_text") + "\n\n" + (shop.shownPrice.map { L("welcome_price", $0) } ?? L("welcome_price_approx")))
         }
         .background {
             Color.clear.alert(L("trial_title"), isPresented: $showReminder) {
-                Button(buyLabel(shop.price)) { Task { await shop.buy() } }
+                Button(buyLabel(shop.shownPrice)) { Task { await shop.buy() } }
                 Button(L("later"), role: .cancel) {}
             } message: {
                 Text(reminderText + "\n\n" + L("buy_text"))
@@ -124,7 +126,10 @@ struct RootView: View {
         phase = store.phase()
         await shop.refresh()
         phase = store.phase()
-        if screenshots { return }
+        if screenshots {
+            if shot == "welcome" { showWelcome = true }
+            return
+        }
         if !store.welcomeShown && phase != .unlocked {
             showWelcome = true
             return

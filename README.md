@@ -145,8 +145,8 @@ börjar inte om om appen installeras om. "Återställ köp" finns på låssidan 
 
 **Lägga ut i App Store** (kräver Apple Developer Program, 99 USD/år):
 1. Skapa appen i App Store Connect med bundle-id:t ovan.
-2. Under *Köp inom appen* skapa två icke förbrukningsbara produkter: `unlock_app` (priset, ca 1 € plus moms) och
-   `trial_14_days` med priset 0 och namnet "14-day Trial". Den senare är hur Apple vill att en tidsbegränsad
+2. Under *Köp inom appen* skapa två icke förbrukningsbara produkter: `eu_concerts_unlock_app` (priset, ca 1 € plus moms) och
+   `eu_concerts_trial_14_days` med priset 0 och namnet "14-day Trial". Den senare är hur Apple vill att en tidsbegränsad
    provperiod före ett engångsköp ska se ut (App Review Guidelines 3.1.1); välkomstrutan startar den.
 3. Signering och uppladdning till TestFlight läggs till i byggflödet när kontot finns.
 

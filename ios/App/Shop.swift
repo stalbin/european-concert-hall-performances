@@ -3,19 +3,25 @@ import Observation
 import StoreKit
 
 /// Engångsköpet via App Store (StoreKit 2). Produkterna skapas i App Store Connect under appen → Köp inom appen:
-///  - `unlock_app`: icke förbrukningsbar, priset sätts där (ca 1 € plus moms)
-///  - `trial_14_days`: icke förbrukningsbar med priset 0, namn "14-day Trial". Så vill Apple att en tidsbegränsad
+///  - `eu_concerts_unlock_app`: icke förbrukningsbar, priset sätts där (ca 1 € plus moms)
+///  - `eu_concerts_trial_14_days`: icke förbrukningsbar med priset 0, namn "14-day Trial". Så vill Apple att en tidsbegränsad
 ///    provperiod för en app med engångsköp ska se ut (App Review Guidelines 3.1.1). Appen fungerar även utan den.
 @MainActor
 @Observable
 final class Shop {
-    static let unlockID = "unlock_app"
-    static let trialID = "trial_14_days"
+    // Produkt-id:n är unika för hela utvecklarkontot i App Store, därför prefixet (eu_concerts_): unlock_app används av Arena.
+    static let unlockID = "eu_concerts_unlock_app"
+    static let trialID = "eu_concerts_trial_14_days"
 
     enum Message { case thanks, pending, unavailable, nothingToRestore }
 
     private(set) var purchased: Bool
     private(set) var price: String?
+    /// Priset som visas: från App Store, eller i byggflödets skärmbilder ett exempelpris (`-screenshots -shotPrice "$0.99"`),
+    /// eftersom simulatorn inte har några produkter.
+    var shownPrice: String? {
+        price ?? (ProcessInfo.processInfo.arguments.contains("-screenshots") ? UserDefaults.standard.string(forKey: "shotPrice") : nil)
+    }
     private(set) var trialAvailable = false
     var message: Message?
 
