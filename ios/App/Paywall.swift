@@ -35,8 +35,12 @@ struct RootView: View {
 
     @State private var phase: TrialPolicy.Phase = .quiet
     @State private var showWelcome = false
+    /// Om välkomstrutan erbjuder gratis provperiod; bestäms när rutan öppnas så att knappen inte byts medan den visas.
+    @State private var welcomeHasTrial = false
     @State private var showReminder = false
     @State private var banner: String?
+    /// becameActive() körs en i taget (scenePhase kan växla flera gånger medan App Store svarar).
+    @State private var checking = false
 
     /// Byggflödet tar skärmbilder med -screenshots; då visas inga rutor om provperioden.
     private let screenshots = ProcessInfo.processInfo.arguments.contains("-screenshots")
@@ -52,16 +56,15 @@ struct RootView: View {
             }
         }
         .alert(L("welcome_title"), isPresented: $showWelcome) {
-            if shop.trialAvailable || shot == "welcome" {
+            if welcomeHasTrial {
                 Button(L("start_trial")) {
-                    store.welcomeShown = true
                     Task {
                         await shop.startTrial()
                         phase = store.phase()
                     }
                 }
             } else {
-                Button(L("welcome_ok")) { store.welcomeShown = true }
+                Button(L("welcome_ok"), role: .cancel) {}
             }
         } message: {
             Text(L("welcome_text") + "\n\n" + (shop.shownPrice.map { L("welcome_price", $0) } ?? L("welcome_price_approx")))
@@ -123,14 +126,22 @@ struct RootView: View {
 
     /// Fasen räknas om varje gång appen kommer fram (dagarna går även när appen ligger i bakgrunden).
     private func becameActive() async {
+        guard !checking else { return }
+        checking = true
+        defer { checking = false }
         phase = store.phase()
         await shop.refresh()
         phase = store.phase()
+        // En ruta som redan visas öppnas inte igen (då skulle den ritas om och inte svara på trycket).
+        guard !showWelcome && !showReminder else { return }
         if screenshots {
-            if shot == "welcome" { showWelcome = true }
+            if shot == "welcome" { welcomeHasTrial = true; showWelcome = true }
             return
         }
         if !store.welcomeShown && phase != .unlocked {
+            // Räknas som visad redan nu, så att den bara kommer en gång även om appen avslutas medan den visas.
+            store.welcomeShown = true
+            welcomeHasTrial = shop.trialAvailable
             showWelcome = true
             return
         }
