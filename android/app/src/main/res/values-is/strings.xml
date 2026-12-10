@@ -66,7 +66,7 @@
     <string name="purchase_pending">Kaupin bíða staðfestingar á greiðslu. Appið opnast um leið og henni er lokið.</string>
     <string name="billing_unavailable">Kaup eru ekki í boði núna. Athugaðu að Google Play sé uppsett og að nettenging sé virk, og reyndu aftur.</string>
     <string name="welcome_title">Velkomin!</string>
-    <string name="welcome_text">Þú getur prófað European Concert Halls í tvær vikur. Eftir það er hægt að opna appið varanlega með stakri greiðslu í Google Play. Þú færð áminningu viku áður en prufutímabilinu lýkur.</string>
+    <string name="welcome_text">Þú getur prófað European Concert Halls í þrjá daga. Eftir það er hægt að opna appið til frambúðar með einum kaupum í Google Play. Þú færð áminningu daginn áður en prufutímabilinu lýkur.</string>
     <string name="welcome_ok">Í lagi</string>
     <string name="welcome_price">Lága eingreiðsluverðið er %1$s.</string>
     <string name="welcome_price_approx">Lága eingreiðsluverðið er um 1 € auk virðisaukaskatts, í þínum gjaldmiðli.</string>

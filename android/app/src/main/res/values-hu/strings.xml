@@ -66,7 +66,7 @@
     <string name="purchase_pending">A vásárlás a fizetés megerősítésére vár. Az alkalmazás feloldódik, amint ez megtörténik.</string>
     <string name="billing_unavailable">A vásárlás most nem érhető el. Ellenőrizd, hogy a Google Play telepítve van-e, és van-e internetkapcsolatod, majd próbáld újra.</string>
     <string name="welcome_title">Üdvözöljük!</string>
-    <string name="welcome_text">Az European Concert Halls két hétig kipróbálható. Utána az alkalmazás egyszeri vásárlással véglegesen feloldható a Google Playen. A próbaidőszak vége előtt egy héttel emlékeztetőt kap.</string>
+    <string name="welcome_text">A(z) European Concert Halls alkalmazást három napig kipróbálhatja. Ezután az alkalmazás egyszeri vásárlással véglegesen feloldható a Google Playen. A próbaidőszak vége előtti napon emlékeztetőt kap.</string>
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Az alacsony egyszeri ár %1$s.</string>
     <string name="welcome_price_approx">Az alacsony egyszeri ár körülbelül 1 € + áfa, a helyi pénznemben.</string>

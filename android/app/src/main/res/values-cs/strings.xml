@@ -66,7 +66,7 @@
     <string name="purchase_pending">Nákup čeká na potvrzení platby. Aplikace se odemkne, jakmile bude dokončena.</string>
     <string name="billing_unavailable">Nákupy teď nejsou k dispozici. Zkontrolujte, zda je nainstalován Google Play a zda jste online, a zkuste to znovu.</string>
     <string name="welcome_title">Vítejte!</string>
-    <string name="welcome_text">European Concert Halls můžete dva týdny zkoušet. Poté lze aplikaci natrvalo odemknout jednorázovým nákupem v Google Play. Týden před koncem zkušební doby dostanete připomínku.</string>
+    <string name="welcome_text">European Concert Halls můžete vyzkoušet tři dny. Poté lze aplikaci natrvalo odemknout jednorázovým nákupem v Google Play. Den před koncem zkušební doby dostanete připomenutí.</string>
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Nízká jednorázová cena je %1$s.</string>
     <string name="welcome_price_approx">Nízká jednorázová cena je přibližně 1 € bez DPH, v místní měně.</string>

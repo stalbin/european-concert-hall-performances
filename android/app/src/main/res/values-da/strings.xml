@@ -66,7 +66,7 @@
     <string name="purchase_pending">Købet venter på, at betalingen bliver bekræftet. Appen låses op, så snart den er gennemført.</string>
     <string name="billing_unavailable">Køb er ikke tilgængeligt lige nu. Tjek, at Google Play er installeret, og at du er online, og prøv igen.</string>
     <string name="welcome_title">Velkommen!</string>
-    <string name="welcome_text">Du kan prøve European Concert Halls i to uger. Derefter kan appen låses op for altid med et engangskøb i Google Play. Du får en påmindelse en uge før prøveperioden slutter.</string>
+    <string name="welcome_text">Du kan prøve European Concert Halls i tre dage. Derefter kan appen låses op for altid med et engangskøb i Google Play. Du får en påmindelse dagen før prøveperioden slutter.</string>
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Den lave engangspris er %1$s.</string>
     <string name="welcome_price_approx">Den lave engangspris er ca. 1 € plus moms, i din lokale valuta.</string>

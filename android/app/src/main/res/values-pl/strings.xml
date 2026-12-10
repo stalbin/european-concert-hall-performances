@@ -66,7 +66,7 @@
     <string name="purchase_pending">Zakup czeka na potwierdzenie płatności. Aplikacja zostanie odblokowana, gdy tylko płatność zostanie zakończona.</string>
     <string name="billing_unavailable">Zakupy są teraz niedostępne. Sprawdź, czy Google Play jest zainstalowany i czy masz połączenie z internetem, a następnie spróbuj ponownie.</string>
     <string name="welcome_title">Witamy!</string>
-    <string name="welcome_text">Możesz wypróbować European Concert Halls przez dwa tygodnie. Potem aplikację można odblokować na zawsze jednorazowym zakupem w Google Play. Tydzień przed końcem okresu próbnego otrzymasz przypomnienie.</string>
+    <string name="welcome_text">Możesz wypróbować European Concert Halls przez trzy dni. Potem aplikację można odblokować na stałe jednorazowym zakupem w Google Play. Dzień przed końcem okresu próbnego otrzymasz przypomnienie.</string>
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Niska jednorazowa cena to %1$s.</string>
     <string name="welcome_price_approx">Niska jednorazowa cena to około 1 € plus VAT, w Twojej walucie.</string>

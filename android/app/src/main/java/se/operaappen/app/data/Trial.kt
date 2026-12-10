@@ -5,17 +5,16 @@ import android.content.Context
 /**
  * Provperiod och engångsköp.
  *
- * Räknat från första gången appen öppnas:
- *  - dag 0–6: appen fungerar som vanligt
- *  - dag 7–13: påminnelse när appen öppnas ("provperioden slutar om X dagar")
- *  - dag 14–27: provperioden är slut; påminnelse när appen öppnas ("appen slutar fungera om X dagar")
- *  - från dag 28: bara låssidan med köpknappen
+ * Tre dygn, som på iPhone. Räknat från första gången appen öppnas:
+ *  - dag 0–1: appen fungerar som vanligt
+ *  - dag 2: påminnelse när appen öppnas ("provperioden slutar om 1 dag")
+ *  - från dag 3: bara låssidan med köpknappen (ingen respit, LOCK_DAY = TRIAL_DAYS)
  * Ett köp (Google Play, engångsköp) låser upp appen för alltid.
  */
 object TrialPolicy {
-    const val REMIND_FROM_DAY = 7
-    const val TRIAL_DAYS = 14
-    const val LOCK_DAY = 28
+    const val REMIND_FROM_DAY = 2
+    const val TRIAL_DAYS = 3
+    const val LOCK_DAY = 3
     private const val DAY_MS = 24L * 60 * 60 * 1000
 
     sealed interface Phase {

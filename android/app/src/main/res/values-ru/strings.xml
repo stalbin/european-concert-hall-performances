@@ -66,7 +66,7 @@
     <string name="purchase_pending">Покупка ожидает подтверждения оплаты. Приложение разблокируется, как только она завершится.</string>
     <string name="billing_unavailable">Покупки сейчас недоступны. Проверьте, что Google Play установлен и есть подключение к интернету, и повторите попытку.</string>
     <string name="welcome_title">Добро пожаловать!</string>
-    <string name="welcome_text">Вы можете пользоваться European Concert Halls две недели в пробном режиме. После этого приложение можно разблокировать навсегда разовой покупкой в Google Play. За неделю до конца пробного периода вы получите напоминание.</string>
+    <string name="welcome_text">Вы можете пробовать European Concert Halls в течение трёх дней. После этого приложение можно разблокировать навсегда разовой покупкой в Google Play. За день до окончания пробного периода вы получите напоминание.</string>
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Низкая разовая цена – %1$s.</string>
     <string name="welcome_price_approx">Низкая разовая цена – около 1 € плюс НДС, в вашей местной валюте.</string>

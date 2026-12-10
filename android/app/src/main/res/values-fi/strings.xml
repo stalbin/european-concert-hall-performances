@@ -66,7 +66,7 @@
     <string name="purchase_pending">Ostos odottaa maksun vahvistusta. Sovellus avautuu heti, kun maksu on valmis.</string>
     <string name="billing_unavailable">Ostaminen ei ole nyt mahdollista. Tarkista, että Google Play on asennettu ja että olet verkossa, ja yritä uudelleen.</string>
     <string name="welcome_title">Tervetuloa!</string>
-    <string name="welcome_text">Voit kokeilla European Concert Hallsia kahden viikon ajan. Sen jälkeen sovelluksen voi avata pysyvästi kertaostolla Google Playssa. Saat muistutuksen viikkoa ennen kokeilujakson päättymistä.</string>
+    <string name="welcome_text">Voit kokeilla sovellusta European Concert Halls kolmen päivän ajan. Sen jälkeen sovelluksen voi avata pysyvästi kertaostolla Google Playssa. Saat muistutuksen päivää ennen kokeilujakson päättymistä.</string>
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Edullinen kertahinta on %1$s.</string>
     <string name="welcome_price_approx">Edullinen kertahinta on noin 1 € + arvonlisävero paikallisessa valuutassasi.</string>

@@ -66,7 +66,7 @@
     <string name="purchase_pending">Je aankoop wacht op bevestiging van de betaling. De app wordt ontgrendeld zodra die is afgerond.</string>
     <string name="billing_unavailable">Aankopen zijn nu niet beschikbaar. Controleer of Google Play is geïnstalleerd en of je online bent, en probeer het opnieuw.</string>
     <string name="welcome_title">Welkom!</string>
-    <string name="welcome_text">Je kunt European Concert Halls twee weken uitproberen. Daarna kun je de app voorgoed ontgrendelen met een eenmalige aankoop in Google Play. Een week voordat de proefperiode afloopt, krijg je een herinnering.</string>
+    <string name="welcome_text">Je kunt European Concert Halls drie dagen uitproberen. Daarna kun je de app voorgoed ontgrendelen met een eenmalige aankoop in Google Play. Je krijgt een herinnering de dag voordat de proefperiode afloopt.</string>
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">De lage eenmalige prijs is %1$s.</string>
     <string name="welcome_price_approx">De lage eenmalige prijs is ongeveer € 1 exclusief btw, in je eigen valuta.</string>

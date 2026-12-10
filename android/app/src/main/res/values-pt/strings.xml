@@ -66,7 +66,7 @@
     <string name="purchase_pending">A sua compra aguarda a confirmação do pagamento. A app será desbloqueada assim que estiver concluída.</string>
     <string name="billing_unavailable">As compras não estão disponíveis neste momento. Verifique se o Google Play está instalado e se tem ligação à Internet, e tente novamente.</string>
     <string name="welcome_title">Bem-vindo!</string>
-    <string name="welcome_text">Pode experimentar a European Concert Halls durante duas semanas. Depois, a aplicação pode ser desbloqueada para sempre com uma compra única no Google Play. Receberá um lembrete uma semana antes de o período experimental terminar.</string>
+    <string name="welcome_text">Pode experimentar European Concert Halls durante três dias. Depois, a app pode ser desbloqueada para sempre com uma compra única no Google Play. Receberá um lembrete no dia anterior ao fim do período de teste.</string>
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">O preço único é de apenas %1$s.</string>
     <string name="welcome_price_approx">O preço único é de apenas cerca de 1 € mais IVA, na sua moeda local.</string>

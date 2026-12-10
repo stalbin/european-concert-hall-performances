@@ -66,7 +66,7 @@
     <string name="purchase_pending">Your purchase is waiting for payment confirmation. The app unlocks as soon as it is completed.</string>
     <string name="billing_unavailable">Purchases are not available right now. Check that Google Play is installed and that you are online, then try again.</string>
     <string name="welcome_title">Welcome!</string>
-    <string name="welcome_text">You can try European Concert Halls for two weeks. After that the app can be unlocked for good with a one-time purchase in Google Play. You will get a reminder a week before the trial period ends.</string>
+    <string name="welcome_text">You can try European Concert Halls for three days. After that the app can be unlocked for good with a one-time purchase in Google Play. You will get a reminder the day before the trial period ends.</string>
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">The low one-time price is %1$s.</string>
     <string name="welcome_price_approx">The low one-time price is about €1 plus VAT, in your local currency.</string>

@@ -32,7 +32,7 @@ private fun buyLabel(price: String?): String =
     if (price != null) stringResource(R.string.buy_button_price, price) else stringResource(R.string.buy_button)
 
 /**
- * Visas första gången appen öppnas: att det är en provperiod på två veckor. Stängs bara med OK-knappen, så att ett
+ * Visas första gången appen öppnas: att det är en provperiod på tre dygn. Stängs bara med OK-knappen, så att ett
  * oavsiktligt tryck utanför rutan eller på bakåtknappen inte gömmer den innan den lästs.
  */
 @Composable
@@ -56,7 +56,7 @@ fun WelcomeDialog(price: String?, onDismiss: () -> Unit) {
     )
 }
 
-/** Påminnelsen under provperioden och de två veckorna efter. */
+/** Påminnelsen sista dygnet av provperioden. */
 @Composable
 fun TrialReminderDialog(phase: TrialPolicy.Phase, price: String?, onBuy: () -> Unit, onLater: () -> Unit) {
     val text = when (phase) {
@@ -81,7 +81,7 @@ fun TrialReminderDialog(phase: TrialPolicy.Phase, price: String?, onBuy: () -> U
     )
 }
 
-/** Låssidan när provperioden och de två veckorna efter har gått ut. */
+/** Låssidan när provperioden har gått ut. */
 @Composable
 fun LockedScreen(price: String?, onBuy: () -> Unit, onCheckAgain: () -> Unit) {
     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {

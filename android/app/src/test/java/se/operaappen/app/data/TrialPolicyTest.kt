@@ -10,23 +10,18 @@ class TrialPolicyTest {
     private fun at(days: Double, purchased: Boolean = false) =
         TrialPolicy.phase(purchased, start, start + (days * day).toLong())
 
-    @Test fun firstWeekIsQuiet() {
+    @Test fun firstTwoDaysAreQuiet() {
         assertEquals(Phase.Quiet, at(0.0))
-        assertEquals(Phase.Quiet, at(6.99))
+        assertEquals(Phase.Quiet, at(1.99))
     }
 
-    @Test fun secondWeekReminds() {
-        assertEquals(Phase.Reminder(7), at(7.0))
-        assertEquals(Phase.Reminder(1), at(13.5))
+    @Test fun thirdDayReminds() {
+        assertEquals(Phase.Reminder(1), at(2.0))
+        assertEquals(Phase.Reminder(1), at(2.9))
     }
 
-    @Test fun twoWeeksAfterTrialAreGrace() {
-        assertEquals(Phase.Grace(14), at(14.0))
-        assertEquals(Phase.Grace(1), at(27.9))
-    }
-
-    @Test fun locksAfterFourWeeks() {
-        assertEquals(Phase.Locked, at(28.0))
+    @Test fun locksFromFourthDayWithoutGrace() {
+        assertEquals(Phase.Locked, at(3.0))
         assertEquals(Phase.Locked, at(400.0))
     }
 
