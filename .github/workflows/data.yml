@@ -35,11 +35,17 @@ jobs:
       - name: Hämta från konserthusen
         run: python scraper/run.py
 
+      - name: Hämta korta beskrivningar till "Läs mer"
+        continue-on-error: true
+        timeout-minutes: 25
+        run: python scraper/descriptions.py data/forestallningar.json
+
       - name: Spara om något ändrats
         run: |
           git config user.name "concert-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/forestallningar.json
+          git add data/beskrivningar.json data/beskrivningar-cache.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Inga ändringar."
           else
