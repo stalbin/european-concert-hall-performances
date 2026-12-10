@@ -63,28 +63,28 @@ for _l, _v in IOS.items():
     assert len(_v) == len(IOS_KEYS), _l
     assert not any(w in " ".join(_v).lower() for w in ("gratis", " free", "kostenlos", "ücretsiz", "бесплатн")), _l
 
-# iPhone: provperioden är två dygn (Android har kvar två veckor tills vidare). Knappen och välkomsttexten
+# iPhone: provperioden är tre dygn (Android har kvar två veckor tills vidare). Knappen och välkomsttexten
 # skrivs över här; {app} ersätts med appens namn. Skriv inte "gratis"/"free".
-_TWO_DAY = {'en': 'Start the two-day trial', 'sv': 'Starta provperioden på två dygn', 'da': 'Start prøveperioden på to dage', 'nb': 'Start prøveperioden på to dager', 'nn': 'Start prøveperioden på to dagar', 'fi': 'Aloita kahden päivän kokeilujakso', 'is': 'Hefja tveggja daga prufutímabil', 'de': 'Zweitägigen Testzeitraum starten', 'fr': "Commencer l'essai de deux jours", 'es': 'Empezar la prueba de dos días', 'pt': 'Começar o período de teste de dois dias', 'it': 'Inizia la prova di due giorni', 'nl': 'Start de proefperiode van twee dagen', 'pl': 'Rozpocznij dwudniowy okres próbny', 'cs': 'Spustit dvoudenní zkušební dobu', 'hu': 'Kétnapos próbaidőszak indítása', 'tr': 'İki günlük deneme süresini başlat', 'ru': 'Начать двухдневный пробный период'}
+_TWO_DAY = {'en': 'Start the three-day trial', 'sv': 'Starta provperioden på tre dygn', 'da': 'Start prøveperioden på tre dage', 'nb': 'Start prøveperioden på tre dager', 'nn': 'Start prøveperioden på tre dagar', 'fi': 'Aloita kolmen päivän kokeilujakso', 'is': 'Hefja þriggja daga prufutímabil', 'de': 'Dreitägigen Testzeitraum starten', 'fr': "Commencer l'essai de trois jours", 'es': 'Empezar la prueba de tres días', 'pt': 'Começar o período de teste de três dias', 'it': 'Inizia la prova di tre giorni', 'nl': 'Start de proefperiode van drie dagen', 'pl': 'Rozpocznij trzydniowy okres próbny', 'cs': 'Spustit třídenní zkušební dobu', 'hu': 'Háromnapos próbaidőszak indítása', 'tr': 'Üç günlük deneme süresini başlat', 'ru': 'Начать трёхдневный пробный период'}
 IOS = {l: (v[0], v[1], _TWO_DAY.get(l, v[2]), v[3], v[4]) for l, v in IOS.items()}
 
 IOS_WELCOME = {
-    "en": "You can try {app} for two days. After that the app can be unlocked for good with a one-time purchase in the App Store. You will get a reminder the day before the trial period ends.",
-    "sv": "Du kan prova {app} i två dygn. Därefter kan appen låsas upp för alltid med ett engångsköp i App Store. Du får en påminnelse dagen innan provperioden slutar.",
-    "da": "Du kan prøve {app} i to dage. Derefter kan appen låses op for altid med et engangskøb i App Store. Du får en påmindelse dagen før prøveperioden slutter.",
-    "nb": "Du kan prøve {app} i to dager. Deretter kan appen låses opp for godt med et engangskjøp i App Store. Du får en påminnelse dagen før prøveperioden slutter.",
-    "nn": "Du kan prøve {app} i to dagar. Deretter kan appen låsast opp for godt med eit eingongskjøp i App Store. Du får ei påminning dagen før prøveperioden sluttar.",
-    "fi": "Voit kokeilla sovellusta {app} kahden päivän ajan. Sen jälkeen sovelluksen voi avata pysyvästi kertaostolla App Storessa. Saat muistutuksen päivää ennen kokeilujakson päättymistä.",
-    "is": "Þú getur prófað {app} í tvo daga. Eftir það er hægt að opna appið til frambúðar með einum kaupum í App Store. Þú færð áminningu daginn áður en prufutímabilinu lýkur.",
-    "de": "Sie können {app} zwei Tage lang testen. Danach lässt sich die App mit einem einmaligen Kauf im App Store dauerhaft freischalten. Am Tag vor dem Ende des Testzeitraums erhalten Sie eine Erinnerung.",
-    "fr": "Vous pouvez essayer {app} pendant deux jours. Ensuite, l'app peut être débloquée définitivement par un achat unique sur l'App Store. Vous recevrez un rappel la veille de la fin de la période d'essai.",
-    "es": "Puedes probar {app} durante dos días. Después, la app se puede desbloquear para siempre con una compra única en el App Store. Recibirás un recordatorio el día antes de que termine el periodo de prueba.",
-    "pt": "Pode experimentar {app} durante dois dias. Depois, a app pode ser desbloqueada para sempre com uma compra única na App Store. Receberá um lembrete no dia anterior ao fim do período de teste.",
-    "it": "Puoi provare {app} per due giorni. In seguito l'app può essere sbloccata per sempre con un acquisto unico sull'App Store. Riceverai un promemoria il giorno prima della fine del periodo di prova.",
-    "nl": "Je kunt {app} twee dagen uitproberen. Daarna kun je de app voorgoed ontgrendelen met een eenmalige aankoop in de App Store. Je krijgt een herinnering de dag voordat de proefperiode afloopt.",
-    "pl": "Możesz wypróbować {app} przez dwa dni. Potem aplikację można odblokować na stałe jednorazowym zakupem w App Store. Dzień przed końcem okresu próbnego otrzymasz przypomnienie.",
-    "cs": "{app} můžete vyzkoušet dva dny. Poté lze aplikaci natrvalo odemknout jednorázovým nákupem v App Storu. Den před koncem zkušební doby dostanete připomenutí.",
-    "hu": "A(z) {app} alkalmazást két napig kipróbálhatja. Ezután az alkalmazás egyszeri vásárlással véglegesen feloldható az App Store-ban. A próbaidőszak vége előtti napon emlékeztetőt kap.",
-    "tr": "{app} uygulamasını iki gün boyunca deneyebilirsiniz. Ardından uygulamanın kilidi App Store'da tek seferlik bir satın alımla kalıcı olarak açılabilir. Deneme süresi bitmeden bir gün önce bir hatırlatma alırsınız.",
-    "ru": "Вы можете пробовать {app} в течение двух дней. После этого приложение можно разблокировать навсегда разовой покупкой в App Store. За день до окончания пробного периода вы получите напоминание.",
+    "en": "You can try {app} for three days. After that the app can be unlocked for good with a one-time purchase in the App Store. You will get a reminder the day before the trial period ends.",
+    "sv": "Du kan prova {app} i tre dygn. Därefter kan appen låsas upp för alltid med ett engångsköp i App Store. Du får en påminnelse dagen innan provperioden slutar.",
+    "da": "Du kan prøve {app} i tre dage. Derefter kan appen låses op for altid med et engangskøb i App Store. Du får en påmindelse dagen før prøveperioden slutter.",
+    "nb": "Du kan prøve {app} i tre dager. Deretter kan appen låses opp for godt med et engangskjøp i App Store. Du får en påminnelse dagen før prøveperioden slutter.",
+    "nn": "Du kan prøve {app} i tre dagar. Deretter kan appen låsast opp for godt med eit eingongskjøp i App Store. Du får ei påminning dagen før prøveperioden sluttar.",
+    "fi": "Voit kokeilla sovellusta {app} kolmen päivän ajan. Sen jälkeen sovelluksen voi avata pysyvästi kertaostolla App Storessa. Saat muistutuksen päivää ennen kokeilujakson päättymistä.",
+    "is": "Þú getur prófað {app} í þrjá daga. Eftir það er hægt að opna appið til frambúðar með einum kaupum í App Store. Þú færð áminningu daginn áður en prufutímabilinu lýkur.",
+    "de": "Sie können {app} drei Tage lang testen. Danach lässt sich die App mit einem einmaligen Kauf im App Store dauerhaft freischalten. Am Tag vor dem Ende des Testzeitraums erhalten Sie eine Erinnerung.",
+    "fr": "Vous pouvez essayer {app} pendant trois jours. Ensuite, l'app peut être débloquée définitivement par un achat unique sur l'App Store. Vous recevrez un rappel la veille de la fin de la période d'essai.",
+    "es": "Puedes probar {app} durante tres días. Después, la app se puede desbloquear para siempre con una compra única en el App Store. Recibirás un recordatorio el día antes de que termine el periodo de prueba.",
+    "pt": "Pode experimentar {app} durante três dias. Depois, a app pode ser desbloqueada para sempre com uma compra única na App Store. Receberá um lembrete no dia anterior ao fim do período de teste.",
+    "it": "Puoi provare {app} per tre giorni. In seguito l'app può essere sbloccata per sempre con un acquisto unico sull'App Store. Riceverai un promemoria il giorno prima della fine del periodo di prova.",
+    "nl": "Je kunt {app} drie dagen uitproberen. Daarna kun je de app voorgoed ontgrendelen met een eenmalige aankoop in de App Store. Je krijgt een herinnering de dag voordat de proefperiode afloopt.",
+    "pl": "Możesz wypróbować {app} przez trzy dni. Potem aplikację można odblokować na stałe jednorazowym zakupem w App Store. Dzień przed końcem okresu próbnego otrzymasz przypomnienie.",
+    "cs": "{app} můžete vyzkoušet tři dny. Poté lze aplikaci natrvalo odemknout jednorázovým nákupem v App Storu. Den před koncem zkušební doby dostanete připomenutí.",
+    "hu": "A(z) {app} alkalmazást három napig kipróbálhatja. Ezután az alkalmazás egyszeri vásárlással véglegesen feloldható az App Store-ban. A próbaidőszak vége előtti napon emlékeztetőt kap.",
+    "tr": "{app} uygulamasını üç gün boyunca deneyebilirsiniz. Ardından uygulamanın kilidi App Store'da tek seferlik bir satın alımla kalıcı olarak açılabilir. Deneme süresi bitmeden bir gün önce bir hatırlatma alırsınız.",
+    "ru": "Вы можете пробовать {app} в течение трёх дней. После этого приложение можно разблокировать навсегда разовой покупкой в App Store. За день до окончания пробного периода вы получите напоминание.",
 }
