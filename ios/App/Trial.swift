@@ -1,16 +1,16 @@
 import Foundation
 import Security
 
-/// Provperiod och engångsköp, samma tidslinje som i Android-appen. Räknat från första gången appen öppnas:
-///  - dag 0–6: appen fungerar som vanligt
-///  - dag 7–13: påminnelse när appen öppnas ("provperioden slutar om X dagar")
-///  - dag 14–27: provperioden är slut; påminnelse när appen öppnas ("appen slutar fungera om X dagar")
-///  - från dag 28: bara låssidan med köpknappen
+/// Provperiod och engångsköp på iPhone (två dygn, som Kyrkokonserter och Arena; Android har kvar två veckor tills vidare).
+/// Räknat från första gången appen öppnas:
+///  - första dygnet: appen fungerar som vanligt (välkomstrutan visas första gången)
+///  - andra dygnet: påminnelse när appen öppnas ("provperioden slutar om 1 dag")
+///  - från och med tredje dygnet: bara låssidan med köpknappen (ingen respit, lockDay = trialDays)
 /// Ett köp (App Store, engångsköp) låser upp appen för alltid.
 enum TrialPolicy {
-    static let remindFromDay = 7
-    static let trialDays = 14
-    static let lockDay = 28
+    static let remindFromDay = 1
+    static let trialDays = 2
+    static let lockDay = 2
     private static let dayMs: Int64 = 24 * 60 * 60 * 1000
 
     enum Phase: Equatable {

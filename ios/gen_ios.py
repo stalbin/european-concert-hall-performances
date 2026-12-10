@@ -26,7 +26,7 @@ KT = os.path.join(ROOT, "android", "app", "src", "main", "java", "se", "operaapp
 OUT = os.path.join(HERE, "Generated")
 
 sys.path.insert(0, HERE)
-from ios_strings import IOS, IOS_KEYS  # noqa: E402
+from ios_strings import IOS, IOS_KEYS, IOS_WELCOME  # noqa: E402
 
 # Android-mapp → iOS-språk. values-no är en kopia av bokmål och behövs inte (iOS använder nb).
 FOLDERS = {"values": "en"}
@@ -107,6 +107,9 @@ def gen_strings():
         strings, plurals = read_strings(path)
         if "welcome_text" in strings:
             strings["welcome_text"] = ios_welcome(strings["welcome_text"], lang)
+            # Två dygns provperiod på iPhone (se ios_strings.py)
+            if lang in IOS_WELCOME:
+                strings["welcome_text"] = IOS_WELCOME[lang].format(app=strings["app_name"])
         extra = IOS.get(lang) or IOS["en"]
         strings.update(zip(IOS_KEYS, extra))
         for k, v in strings.items():

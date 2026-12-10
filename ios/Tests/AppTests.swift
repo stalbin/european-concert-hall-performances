@@ -8,23 +8,18 @@ final class TrialPolicyTests: XCTestCase {
         TrialPolicy.phase(purchased: purchased, firstOpenMs: start, nowMs: start + Int64(days * day))
     }
 
-    func testFirstWeekIsQuiet() {
+    func testFirstDayIsQuiet() {
         XCTAssertEqual(at(0), .quiet)
-        XCTAssertEqual(at(6.99), .quiet)
+        XCTAssertEqual(at(0.99), .quiet)
     }
 
-    func testSecondWeekReminds() {
-        XCTAssertEqual(at(7), .reminder(trialDaysLeft: 7))
-        XCTAssertEqual(at(13.5), .reminder(trialDaysLeft: 1))
+    func testSecondDayReminds() {
+        XCTAssertEqual(at(1), .reminder(trialDaysLeft: 1))
+        XCTAssertEqual(at(1.9), .reminder(trialDaysLeft: 1))
     }
 
-    func testTwoWeeksAfterTrialAreGrace() {
-        XCTAssertEqual(at(14), .grace(daysUntilLock: 14))
-        XCTAssertEqual(at(27.9), .grace(daysUntilLock: 1))
-    }
-
-    func testLocksAfterFourWeeks() {
-        XCTAssertEqual(at(28), .locked)
+    func testLocksFromThirdDayWithoutGrace() {
+        XCTAssertEqual(at(2), .locked)
         XCTAssertEqual(at(400), .locked)
     }
 
@@ -42,11 +37,11 @@ final class TrialPolicyTests: XCTestCase {
         let store = TrialStore(defaults: defaults, useKeychain: false)
         let first = store.firstOpen()
         XCTAssertEqual(store.firstOpen(), first)
-        store.adoptStart(first - 10 * Int64(day))
-        XCTAssertEqual(store.firstOpen(), first - 10 * Int64(day))
+        store.adoptStart(first - Int64(day))
+        XCTAssertEqual(store.firstOpen(), first - Int64(day))
         store.adoptStart(first)  // senare start ignoreras
-        XCTAssertEqual(store.firstOpen(), first - 10 * Int64(day))
-        XCTAssertEqual(store.phase(), .reminder(trialDaysLeft: 4))
+        XCTAssertEqual(store.firstOpen(), first - Int64(day))
+        XCTAssertEqual(store.phase(), .reminder(trialDaysLeft: 1))
     }
 }
 
