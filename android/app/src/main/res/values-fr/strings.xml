@@ -98,4 +98,7 @@
         <item quantity="one">La période d\'essai est terminée. Sans achat, l\'application cessera de fonctionner dans %d jour.</item>
         <item quantity="other">La période d\'essai est terminée. Sans achat, l\'application cessera de fonctionner dans %d jours.</item>
     </plurals>
+    <string name="read_more">Lire la suite</string>
+    <string name="show_less">Réduire</string>
+    <string name="website">Site web</string>
 </resources>

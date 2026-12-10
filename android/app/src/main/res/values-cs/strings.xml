@@ -110,4 +110,7 @@
         <item quantity="many">Zkušební období skončilo. Bez nákupu aplikace přestane fungovat za %d dne.</item>
         <item quantity="other">Zkušební období skončilo. Bez nákupu aplikace přestane fungovat za %d dní.</item>
     </plurals>
+    <string name="read_more">Číst více</string>
+    <string name="show_less">Zobrazit méně</string>
+    <string name="website">Web</string>
 </resources>

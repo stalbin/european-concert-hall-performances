@@ -110,4 +110,7 @@
         <item quantity="many">Okres próbny dobiegł końca. Bez zakupu aplikacja przestanie działać za %d dni.</item>
         <item quantity="other">Okres próbny dobiegł końca. Bez zakupu aplikacja przestanie działać za %d dnia.</item>
     </plurals>
+    <string name="read_more">Czytaj więcej</string>
+    <string name="show_less">Zwiń</string>
+    <string name="website">Strona</string>
 </resources>

@@ -98,4 +98,7 @@
         <item quantity="one">Kokeilujakso on päättynyt. Ilman ostoa sovellus lakkaa toimimasta %d päivän kuluttua.</item>
         <item quantity="other">Kokeilujakso on päättynyt. Ilman ostoa sovellus lakkaa toimimasta %d päivän kuluttua.</item>
     </plurals>
+    <string name="read_more">Lue lisää</string>
+    <string name="show_less">Näytä vähemmän</string>
+    <string name="website">Verkkosivu</string>
 </resources>

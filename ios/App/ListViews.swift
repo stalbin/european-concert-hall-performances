@@ -23,6 +23,7 @@ struct PerformanceList: View {
                     Section {
                         ForEach(g.items) { p in
                             PerformanceCard(p: p, house: schedule.houseById[p.houseId],
+                                            text: model.texts[p.url] ?? model.texts[p.url(for: appLang)],
                                             onOpen: { onOpen(p, $0) }, onCalendar: { addToCalendar(p) })
                                 .id(p.id)
                                 .listRowInsets(EdgeInsets(top: 4, leading: 12, bottom: 4, trailing: 12))
@@ -75,8 +76,11 @@ struct DayHeader: View {
 struct PerformanceCard: View {
     let p: Performance
     let house: House?
+    /// Sidans korta beskrivning, som "Läs mer" fäller ut i kortet. "Hemsida" öppnar sidan.
+    let text: String?
     let onOpen: (Bool) -> Void
     let onCalendar: () -> Void
+    @State private var expanded = false
 
     var body: some View {
         let cancelled = p.status == "installt"
@@ -120,10 +124,19 @@ struct PerformanceCard: View {
                     default: EmptyView()
                     }
                 }
+                if let text, expanded {
+                    Text(text)
+                        .font(.subheadline)
+                        .foregroundStyle(Color.primary)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.top, 4)
+                }
                 HStack(spacing: 14) {
-                    Text(L("tap_for_info") + " ›")
-                        .font(.caption.weight(.medium))
-                        .foregroundStyle(Color.appPrimary)
+                    if text != nil {
+                        Button(L(expanded ? "show_less" : "read_more")) { expanded.toggle() }
+                            .buttonStyle(.borderless)
+                            .font(.subheadline.weight(.semibold))
+                    }
                     Spacer(minLength: 0)
                     if !cancelled {
                         Button(action: onCalendar) {
@@ -137,7 +150,12 @@ struct PerformanceCard: View {
                             .buttonStyle(.borderless)
                             .font(.subheadline.weight(.semibold))
                     }
+                    Button(L("website")) { onOpen(false) }
+                        .buttonStyle(.borderless)
+                        .font(.subheadline.weight(.semibold))
                 }
+                .lineLimit(1)
+                .minimumScaleFactor(0.75)
                 .padding(.top, 2)
             }
         }
@@ -146,7 +164,7 @@ struct PerformanceCard: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(RoundedRectangle(cornerRadius: 12).fill(Color.appSurfaceContainer))
         .contentShape(Rectangle())
-        .onTapGesture { onOpen(false) }
+        .onTapGesture { if text != nil { expanded.toggle() } else { onOpen(false) } }
     }
 
     private func whereText(venue: String) -> String {

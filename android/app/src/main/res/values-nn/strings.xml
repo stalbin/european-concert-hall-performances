@@ -98,4 +98,7 @@
         <item quantity="one">Prøveperioden er over. Utan kjøp sluttar appen å verke om %d dag.</item>
         <item quantity="other">Prøveperioden er over. Utan kjøp sluttar appen å verke om %d dagar.</item>
     </plurals>
+    <string name="read_more">Les meir</string>
+    <string name="show_less">Vis mindre</string>
+    <string name="website">Nettstad</string>
 </resources>

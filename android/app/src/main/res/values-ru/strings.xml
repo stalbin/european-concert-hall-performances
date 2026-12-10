@@ -110,4 +110,7 @@
         <item quantity="many">Пробный период закончился. Без покупки приложение перестанет работать через %d дней.</item>
         <item quantity="other">Пробный период закончился. Без покупки приложение перестанет работать через %d дня.</item>
     </plurals>
+    <string name="read_more">Подробнее</string>
+    <string name="show_less">Свернуть</string>
+    <string name="website">Сайт</string>
 </resources>

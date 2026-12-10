@@ -23,6 +23,8 @@ enum class LoadError { NO_DATA, OFFLINE }
 
 data class UiState(
     val schedule: Schedule? = null,
+    /** Korta beskrivningar till "Läs mer": föreställningens länk -> text. */
+    val texts: Map<String, String> = emptyMap(),
     val loading: Boolean = true,
     val refreshing: Boolean = false,
     val error: LoadError? = null,
@@ -200,7 +202,7 @@ class OperaViewModel(app: Application) : AndroidViewModel(app) {
     init {
         viewModelScope.launch {
             val cached = repo.cached()
-            _state.update { it.copy(schedule = cached, loading = cached == null) }
+            _state.update { it.copy(schedule = cached, loading = cached == null, texts = repo.cachedTexts()) }
             recompute()
             refresh(showSpinner = false)
         }
@@ -211,6 +213,7 @@ class OperaViewModel(app: Application) : AndroidViewModel(app) {
             if (showSpinner) _state.update { it.copy(refreshing = true) }
             try {
                 val fresh = repo.refresh()
+                launch { runCatching { repo.refreshTexts() }.onSuccess { t -> _state.update { it.copy(texts = t) } } }
                 _state.update { it.copy(schedule = fresh, error = null) }
                 recompute()
             } catch (e: Exception) {

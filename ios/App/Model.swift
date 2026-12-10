@@ -147,6 +147,39 @@ struct Repository {
         return dir.appendingPathComponent("forestallningar.json")
     }
 
+    /// Korta beskrivningar till "Läs mer" ligger i en egen fil bredvid schemat.
+    private var textsURL: URL? {
+        url.flatMap { URL(string: $0.absoluteString.replacingOccurrences(of: "forestallningar.json", with: "beskrivningar.json")) }
+    }
+
+    private var textsCacheURL: URL { cacheURL.deletingLastPathComponent().appendingPathComponent("beskrivningar.json") }
+
+    private static func parseTexts(_ data: Data) -> [String: String]? {
+        guard let root = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+              let texts = root["texts"] as? [String: String] else { return nil }
+        return texts.filter { !$0.value.isEmpty }
+    }
+
+    func cachedTexts() async -> [String: String] {
+        let file = textsCacheURL
+        return await Task.detached(priority: .utility) {
+            (try? Data(contentsOf: file)).flatMap(Repository.parseTexts) ?? [:]
+        }.value
+    }
+
+    func refreshTexts() async throws -> [String: String] {
+        guard let textsURL else { throw URLError(.badURL) }
+        let req = URLRequest(url: textsURL, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 30)
+        let (data, resp) = try await URLSession.shared.data(for: req)
+        guard (resp as? HTTPURLResponse)?.statusCode == 200,
+              let texts = await Task.detached(priority: .utility, operation: { Repository.parseTexts(data) }).value
+        else { throw URLError(.badServerResponse) }
+        let file = textsCacheURL
+        try? FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
+        try? data.write(to: file, options: .atomic)
+        return texts
+    }
+
     func cached() async -> Schedule? {
         let file = cacheURL
         return await Task.detached(priority: .userInitiated) {

@@ -88,6 +88,8 @@ final class SearchIndex: @unchecked Sendable {
 @Observable
 final class AppModel {
     private(set) var schedule: Schedule?
+    /// Korta beskrivningar till "Läs mer": föreställningens länk -> text.
+    private(set) var texts: [String: String] = [:]
     private(set) var loading = true
     private(set) var refreshing = false
     var error: LoadError?
@@ -126,6 +128,7 @@ final class AppModel {
     private func start() async {
         let cached = await repo.cached()
         schedule = cached
+        texts = await repo.cachedTexts()
         loading = cached == nil
         recompute()
         await refresh(showSpinner: false)
@@ -136,6 +139,7 @@ final class AppModel {
         do {
             let fresh = try await repo.refresh()
             schedule = fresh
+            Task { if let t = try? await repo.refreshTexts() { texts = t } }
             error = nil
             recompute()
         } catch {

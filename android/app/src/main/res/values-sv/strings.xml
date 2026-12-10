@@ -98,4 +98,7 @@
         <item quantity="one">Provperioden är slut. Utan köp slutar appen fungera om %d dag.</item>
         <item quantity="other">Provperioden är slut. Utan köp slutar appen fungera om %d dagar.</item>
     </plurals>
+    <string name="read_more">Läs mer</string>
+    <string name="show_less">Visa mindre</string>
+    <string name="website">Hemsida</string>
 </resources>

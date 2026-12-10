@@ -98,4 +98,7 @@
         <item quantity="one">De proefperiode is voorbij. Zonder aankoop werkt de app over %d dag niet meer.</item>
         <item quantity="other">De proefperiode is voorbij. Zonder aankoop werkt de app over %d dagen niet meer.</item>
     </plurals>
+    <string name="read_more">Lees meer</string>
+    <string name="show_less">Minder</string>
+    <string name="website">Website</string>
 </resources>

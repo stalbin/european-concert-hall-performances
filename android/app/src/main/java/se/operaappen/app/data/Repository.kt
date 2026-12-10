@@ -14,10 +14,42 @@ import java.net.URL
  */
 class Repository(context: Context) {
     private val cacheFile = File(context.filesDir, "forestallningar.json")
+    private val textsFile = File(context.filesDir, "beskrivningar.json")
 
     suspend fun cached(): Schedule? = withContext(Dispatchers.IO) {
         if (!cacheFile.exists()) return@withContext null
         runCatching { Schedule.parse(cacheFile.readText()) }.getOrNull()
+    }
+
+    /** Korta beskrivningar till "Läs mer": föreställningens länk -> text. */
+    suspend fun cachedTexts(): Map<String, String> = withContext(Dispatchers.IO) {
+        runCatching { parseTexts(textsFile.readText()) }.getOrDefault(emptyMap())
+    }
+
+    /** Hämtar beskrivningarna (en egen fil bredvid schemat). Kastar fel om det inte går. */
+    suspend fun refreshTexts(): Map<String, String> = withContext(Dispatchers.IO) {
+        val url = BuildConfig.DATA_URL.replace("forestallningar.json", "beskrivningar.json")
+        val conn = (URL(url).openConnection() as HttpURLConnection).apply {
+            connectTimeout = 15_000
+            readTimeout = 30_000
+            useCaches = false
+        }
+        try {
+            if (conn.responseCode != 200) error("Servern svarade ${conn.responseCode}")
+            val text = conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
+            val texts = parseTexts(text)
+            val tmp = File(textsFile.parentFile, textsFile.name + ".tmp")
+            tmp.writeText(text)
+            tmp.renameTo(textsFile)
+            texts
+        } finally {
+            conn.disconnect()
+        }
+    }
+
+    private fun parseTexts(json: String): Map<String, String> {
+        val o = org.json.JSONObject(json).optJSONObject("texts") ?: return emptyMap()
+        return o.keys().asSequence().associateWith { o.optString(it) }.filterValues { it.isNotBlank() }
     }
 
     /** Hämtar ny data. Kastar fel om nätet inte fungerar; cachen lämnas då orörd. */

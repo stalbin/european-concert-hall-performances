@@ -98,4 +98,7 @@
         <item quantity="one">Deneme süresi sona erdi. Satın alınmazsa uygulama %d gün sonra çalışmayı durduracak.</item>
         <item quantity="other">Deneme süresi sona erdi. Satın alınmazsa uygulama %d gün sonra çalışmayı durduracak.</item>
     </plurals>
+    <string name="read_more">Devamını oku</string>
+    <string name="show_less">Daha az</string>
+    <string name="website">Web sitesi</string>
 </resources>

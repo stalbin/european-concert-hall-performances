@@ -196,6 +196,7 @@ fun OperaScreen(vm: OperaViewModel) {
                     ) {
                         PerformanceList(
                             schedule = schedule,
+                            texts = state.texts,
                             perfs = state.visible,
                             listStateKey = listOf(state.selectedHouses, state.selectedGenres, state.city, state.fromDate),
                             listState = listState,
@@ -411,6 +412,7 @@ private fun FilterRow(
 @Composable
 private fun PerformanceList(
     schedule: Schedule,
+    texts: Map<String, String>,
     perfs: List<Performance>,
     listStateKey: Any,
     listState: androidx.compose.foundation.lazy.LazyListState,
@@ -435,7 +437,7 @@ private fun PerformanceList(
         byDay.forEach { (day, list) ->
             stickyHeader(key = "h$day") { DayHeader(day, today) }
             items(list, key = { it.id }) { p ->
-                PerformanceCard(p, schedule.houseById[p.houseId], lang, onOpen)
+                PerformanceCard(p, schedule.houseById[p.houseId], lang, texts[p.url] ?: texts[p.urlFor(lang)], onOpen)
             }
         }
         item { Footer(schedule) }
@@ -461,16 +463,19 @@ private fun DayHeader(day: LocalDate, today: LocalDate) {
     }
 }
 
+@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable
-private fun PerformanceCard(p: Performance, house: House?, lang: String, onOpen: (Performance, Boolean) -> Unit) {
+private fun PerformanceCard(p: Performance, house: House?, lang: String, text: String?, onOpen: (Performance, Boolean) -> Unit) {
     val dimmed = p.status == "installt"
+    // "Läs mer" fäller ut sidans korta beskrivning i kortet; "Hemsida" öppnar föreställningens sida
+    var expanded by rememberSaveable(p.id) { mutableStateOf(false) }
     val title = p.titleFor(lang)
     val venue = p.venueFor(lang)
     ElevatedCard(
         modifier = Modifier
             .fillMaxWidth()
             .padding(horizontal = 12.dp, vertical = 4.dp)
-            .clickable { onOpen(p, false) },
+            .clickable { if (text != null) expanded = !expanded else onOpen(p, false) },
     ) {
         Row(Modifier.padding(horizontal = 14.dp, vertical = 10.dp), verticalAlignment = Alignment.Top) {
             // Klockslaget i husets lokala tid. Ligger huset i en annan tidszon än telefonen står tidszonen under
@@ -517,15 +522,18 @@ private fun PerformanceCard(p: Performance, house: House?, lang: String, onOpen:
                         "fa-biljetter" -> Tag(stringResource(R.string.status_few_left), MaterialTheme.colorScheme.tertiaryContainer, MaterialTheme.colorScheme.onTertiaryContainer)
                     }
                 }
-                Spacer(Modifier.height(4.dp))
-                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                    Text(
-                        stringResource(R.string.tap_for_info) + " ›",
-                        modifier = Modifier.weight(1f),
-                        style = MaterialTheme.typography.labelMedium,
-                        color = MaterialTheme.colorScheme.primary,
-                    )
-                    val info = p.urlFor(lang)
+                if (text != null && expanded) {
+                    Spacer(Modifier.height(6.dp))
+                    Text(text, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurface)
+                }
+                Spacer(Modifier.height(2.dp))
+                val info = p.urlFor(lang)
+                androidx.compose.foundation.layout.FlowRow(Modifier.fillMaxWidth()) {
+                    if (text != null) {
+                        TextButton(onClick = { expanded = !expanded }) {
+                            Text(stringResource(if (expanded) R.string.show_less else R.string.read_more))
+                        }
+                    }
                     // Lägg till i kalendern (öppnar t.ex. Google Kalender med en ifylld händelse)
                     if (p.status != "installt") {
                         val context = LocalContext.current
@@ -537,6 +545,7 @@ private fun PerformanceCard(p: Performance, house: House?, lang: String, onOpen:
                     if (p.ticketUrl.isNotBlank() && p.ticketUrl != info && p.status != "installt" && p.status != "utsalt") {
                         TextButton(onClick = { onOpen(p, true) }) { Text(stringResource(R.string.tickets)) }
                     }
+                    TextButton(onClick = { onOpen(p, false) }) { Text(stringResource(R.string.website)) }
                 }
             }
         }

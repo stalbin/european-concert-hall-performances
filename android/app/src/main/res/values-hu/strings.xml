@@ -98,4 +98,7 @@
         <item quantity="one">A próbaidőszak lejárt. Vásárlás nélkül az alkalmazás %d nap múlva leáll.</item>
         <item quantity="other">A próbaidőszak lejárt. Vásárlás nélkül az alkalmazás %d nap múlva leáll.</item>
     </plurals>
+    <string name="read_more">Tovább</string>
+    <string name="show_less">Kevesebb</string>
+    <string name="website">Weboldal</string>
 </resources>

@@ -98,4 +98,7 @@
         <item quantity="one">Der Testzeitraum ist abgelaufen. Ohne Kauf funktioniert die App in %d Tag nicht mehr.</item>
         <item quantity="other">Der Testzeitraum ist abgelaufen. Ohne Kauf funktioniert die App in %d Tagen nicht mehr.</item>
     </plurals>
+    <string name="read_more">Mehr lesen</string>
+    <string name="show_less">Weniger</string>
+    <string name="website">Website</string>
 </resources>

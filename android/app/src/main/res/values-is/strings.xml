@@ -98,4 +98,7 @@
         <item quantity="one">Prufutímanum er lokið. Án kaupa hættir appið að virka eftir %d dag.</item>
         <item quantity="other">Prufutímanum er lokið. Án kaupa hættir appið að virka eftir %d daga.</item>
     </plurals>
+    <string name="read_more">Lesa meira</string>
+    <string name="show_less">Sýna minna</string>
+    <string name="website">Vefsíða</string>
 </resources>

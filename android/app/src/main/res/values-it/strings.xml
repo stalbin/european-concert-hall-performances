@@ -98,4 +98,7 @@
         <item quantity="one">Il periodo di prova è terminato. Senza acquisto l\'app smetterà di funzionare tra %d giorno.</item>
         <item quantity="other">Il periodo di prova è terminato. Senza acquisto l\'app smetterà di funzionare tra %d giorni.</item>
     </plurals>
+    <string name="read_more">Leggi di più</string>
+    <string name="show_less">Mostra meno</string>
+    <string name="website">Sito web</string>
 </resources>

@@ -98,4 +98,7 @@
         <item quantity="one">The trial period has ended. Without a purchase the app stops working in %d day.</item>
         <item quantity="other">The trial period has ended. Without a purchase the app stops working in %d days.</item>
     </plurals>
+    <string name="read_more">Read more</string>
+    <string name="show_less">Show less</string>
+    <string name="website">Website</string>
 </resources>
