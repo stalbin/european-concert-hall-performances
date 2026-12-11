@@ -20,7 +20,7 @@ final class Shop {
     /// Priset som visas: från App Store, eller i byggflödets skärmbilder ett exempelpris (`-screenshots -shotPrice "$0.99"`),
     /// eftersom simulatorn inte har några produkter.
     var shownPrice: String? {
-        price ?? (ProcessInfo.processInfo.arguments.contains("-screenshots") ? UserDefaults.standard.string(forKey: "shotPrice") : nil)
+        price ?? (screenshotMode ? screenshotSetting("shotPrice") : nil)
     }
     private(set) var trialAvailable = false
     var message: Message?
@@ -110,3 +110,15 @@ final class Shop {
         purchased = v
     }
 }
+
+
+// MARK: - Skärmbildsläget för App Store-bilderna
+// Byggflödet tar butiksbilderna med testbygget (Debug) och startar appen med -screenshots.
+// I App Store-versionen (Release) finns läget inte alls: det är alltid av och läser inga inställningar.
+#if DEBUG
+let screenshotMode = ProcessInfo.processInfo.arguments.contains("-screenshots")
+func screenshotSetting(_ key: String) -> String? { screenshotMode ? UserDefaults.standard.string(forKey: key) : nil }
+#else
+let screenshotMode = false
+func screenshotSetting(_ key: String) -> String? { nil }
+#endif

@@ -11,8 +11,8 @@ struct ContentView: View {
     @State private var calendarFor: Performance?
     @FocusState private var focused: Bool
     /// Byggflödets skärmbilder till App Store: `-screenshots -shot houses` öppnar husvalet.
-    private let shotHouses = ProcessInfo.processInfo.arguments.contains("-screenshots")
-        && UserDefaults.standard.string(forKey: "shot") == "houses"
+    private let shotHouses = screenshotMode
+        && screenshotSetting("shot") == "houses"
 
     var body: some View {
         NavigationStack {

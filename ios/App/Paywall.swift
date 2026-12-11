@@ -43,9 +43,9 @@ struct RootView: View {
     @State private var checking = false
 
     /// Byggflödet tar skärmbilder med -screenshots; då visas inga rutor om provperioden.
-    private let screenshots = ProcessInfo.processInfo.arguments.contains("-screenshots")
+    private let screenshots = screenshotMode
     /// Skärmbilder för App Store-granskningen av köpen: `-shot locked` visar låssidan, `-shot welcome` välkomstrutan.
-    private var shot: String? { screenshots ? UserDefaults.standard.string(forKey: "shot") : nil }
+    private var shot: String? { screenshots ? screenshotSetting("shot") : nil }
 
     var body: some View {
         ZStack {
