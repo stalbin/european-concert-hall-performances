@@ -16,7 +16,7 @@ gjorda av `gen_icon/play_graphics.py`. Skärmbilder från telefonen (minst 2) la
 - Kan användare begära att data raderas? Ingen data samlas in; lokala inställningar raderas när appen avinstalleras.
 - Annonser: **Nej**. Målgrupp: alla åldrar, men appen riktar sig inte särskilt till barn.
 - Appåtkomst: alla funktioner är tillgängliga utan inloggning.
-- Köp i appen: ett engångsköp (produkt-id `unlock_app`) efter två veckors provperiod; betalningen sköts av Google Play.
+- Köp i appen: ett engångsköp (produkt-id `unlock_app`) efter tre dygns provperiod; betalningen sköts av Google Play.
 
 ## English (en-GB)
 
@@ -32,7 +32,7 @@ European Concert Halls
 Concerts at Europe's concert halls, jazz clubs and festivals – in one list.
 ```
 
-**Fullständig beskrivning** (1640 tecken)
+**Fullständig beskrivning** (1630 tecken)
 
 ```
 Find out what is on at Europe's concert halls, orchestras, jazz clubs and music festivals – all in one place, from today onwards.
@@ -54,7 +54,7 @@ The app covers classical music and jazz at a selection of larger concert halls a
 
 No advertising, no accounts and no tracking.
 
-Try the app for two weeks. After that it is unlocked for good with a one-time purchase in Google Play; without a purchase it stops working two weeks after the trial period ends.
+Try the app for three days. After that it is unlocked for good with a one-time purchase in Google Play; without a purchase it stops working when the trial period ends.
 ```
 
 ## Svenska (sv-SE)
@@ -71,7 +71,7 @@ European Concert Halls
 Konserter på Europas konserthus, jazzklubbar och festivaler – i en lista.
 ```
 
-**Fullständig beskrivning** (1575 tecken)
+**Fullständig beskrivning** (1553 tecken)
 
 ```
 Se vad som spelas på Europas konserthus, hos orkestrarna, på jazzklubbarna och musikfestivalerna – samlat på ett ställe, från idag och framåt.
@@ -93,7 +93,7 @@ Appen omfattar klassisk musik och jazz på ett urval större konserthus och fest
 
 Ingen reklam, inga konton och ingen spårning.
 
-Prova appen i två veckor. Sedan låses den upp för alltid med ett engångsköp i Google Play; utan köp slutar den fungera två veckor efter att provperioden tagit slut.
+Prova appen i tre dygn. Sedan låses den upp för alltid med ett engångsköp i Google Play; utan köp slutar den fungera när provperioden är slut.
 ```
 
 ## Dansk (da-DK)
@@ -110,7 +110,7 @@ European Concert Halls
 Koncerter i Europas koncerthuse, jazzklubber og festivaler – i én liste.
 ```
 
-**Fullständig beskrivning** (1554 tecken)
+**Fullständig beskrivning** (1542 tecken)
 
 ```
 Se, hvad der spiller i Europas koncerthuse, hos orkestrene, på jazzklubberne og musikfestivalerne – samlet ét sted, fra i dag og frem.
@@ -132,7 +132,7 @@ Appen omfatter klassisk musik og jazz i et udvalg af større koncerthuse og fest
 
 Ingen reklamer, ingen konti og ingen sporing.
 
-Prøv appen i to uger. Derefter låses den op for altid med et engangskøb i Google Play; uden køb holder den op med at virke to uger efter, at prøveperioden er slut.
+Prøv appen i tre døgn. Derefter låses den op for altid med et engangskøb i Google Play; uden køb holder den op med at virke, når prøveperioden er slut.
 ```
 
 ## Norsk (bokmål) (no-NO)
@@ -149,7 +149,7 @@ European Concert Halls
 Konserter i Europas konserthus, jazzklubber og festivaler – i én liste.
 ```
 
-**Fullständig beskrivning** (1532 tecken)
+**Fullständig beskrivning** (1520 tecken)
 
 ```
 Se hva som spilles i Europas konserthus, hos orkestrene, på jazzklubbene og musikkfestivalene – samlet på ett sted, fra i dag og fremover.
@@ -171,7 +171,7 @@ Appen omfatter klassisk musikk og jazz i et utvalg større konserthus og festiva
 
 Ingen reklame, ingen kontoer og ingen sporing.
 
-Prøv appen i to uker. Deretter låses den opp for godt med et engangskjøp i Google Play; uten kjøp slutter den å virke to uker etter at prøveperioden er over.
+Prøv appen i tre døgn. Deretter låses den opp for godt med et engangskjøp i Google Play; uten kjøp slutter den å virke når prøveperioden er over.
 ```
 
 ## Suomi (fi-FI)
@@ -188,7 +188,7 @@ European Concert Halls
 Konsertit Euroopan konserttitaloissa, jazzklubeilla ja festivaaleilla.
 ```
 
-**Fullständig beskrivning** (1746 tecken)
+**Fullständig beskrivning** (1723 tecken)
 
 ```
 Katso, mitä Euroopan konserttitaloissa, orkestereilla, jazzklubeilla ja musiikkifestivaaleilla on ohjelmassa – kaikki yhdessä paikassa tästä päivästä eteenpäin.
@@ -210,7 +210,7 @@ Sovellus kattaa klassisen musiikin ja jazzin valikoiduissa suuremmissa konsertti
 
 Ei mainoksia, ei tilejä eikä seurantaa.
 
-Kokeile sovellusta kaksi viikkoa. Sen jälkeen se avataan pysyvästi kertaostolla Google Playssa; ilman ostoa se lakkaa toimimasta kaksi viikkoa kokeilujakson päättymisen jälkeen.
+Kokeile sovellusta kolme päivää. Sen jälkeen se avataan pysyvästi kertaostolla Google Playssa; ilman ostoa se lakkaa toimimasta, kun kokeilujakso päättyy.
 ```
 
 ## Íslenska (is-IS)
@@ -227,7 +227,7 @@ European Concert Halls
 Tónleikar í tónlistarhúsum, djassklúbbum og á hátíðum Evrópu – á einum lista.
 ```
 
-**Fullständig beskrivning** (1607 tecken)
+**Fullständig beskrivning** (1589 tecken)
 
 ```
 Sjáðu hvað er á dagskrá í tónlistarhúsum Evrópu, hjá hljómsveitum, á djassklúbbum og tónlistarhátíðum – allt á einum stað, frá deginum í dag og áfram.
@@ -249,7 +249,7 @@ Appið nær yfir klassíska tónlist og djass í úrvali stærri tónlistarhúsa
 
 Engar auglýsingar, engir aðgangar og engin rakning.
 
-Prófaðu appið í tvær vikur. Eftir það er það opnað til frambúðar með stakri greiðslu í Google Play; án kaupa hættir það að virka tveimur vikum eftir að prufutímanum lýkur.
+Prófaðu appið í þrjá daga. Eftir það er það opnað til frambúðar með stakri greiðslu í Google Play; án kaupa hættir það að virka þegar prufutímanum lýkur.
 ```
 
 ## Deutsch (de-DE)
@@ -266,7 +266,7 @@ European Concert Halls
 Konzerte in Europas Konzerthäusern, Jazzclubs und Festivals – in einer Liste.
 ```
 
-**Fullständig beskrivning** (1734 tecken)
+**Fullständig beskrivning** (1720 tecken)
 
 ```
 Sehen Sie, was in Europas Konzerthäusern, bei den Orchestern, in Jazzclubs und bei Musikfestivals auf dem Programm steht – an einem Ort, ab heute.
@@ -288,7 +288,7 @@ Die App umfasst klassische Musik und Jazz in einer Auswahl größerer Konzerthä
 
 Keine Werbung, keine Konten und kein Tracking.
 
-Teste die App zwei Wochen lang. Danach wird sie mit einem einmaligen Kauf in Google Play dauerhaft freigeschaltet; ohne Kauf funktioniert sie zwei Wochen nach Ende des Testzeitraums nicht mehr.
+Teste die App drei Tage lang. Danach wird sie mit einem einmaligen Kauf in Google Play dauerhaft freigeschaltet; ohne Kauf funktioniert sie nach Ende des Testzeitraums nicht mehr.
 ```
 
 ## Français (fr-FR)
@@ -305,7 +305,7 @@ European Concert Halls
 Les concerts des salles, clubs de jazz et festivals d'Europe – en une liste.
 ```
 
-**Fullständig beskrivning** (1855 tecken)
+**Fullständig beskrivning** (1835 tecken)
 
 ```
 Découvrez l'affiche des salles de concert, des orchestres, des clubs de jazz et des festivals de musique d'Europe – réunie en un seul endroit, à partir d'aujourd'hui.
@@ -327,7 +327,7 @@ L'application couvre la musique classique et le jazz dans une sélection de gran
 
 Pas de publicité, pas de compte et pas de pistage.
 
-Essayez l'application pendant deux semaines. Elle se débloque ensuite pour de bon avec un achat unique dans Google Play ; sans achat, elle cesse de fonctionner deux semaines après la fin de la période d'essai.
+Essayez l'application pendant trois jours. Elle se débloque ensuite pour de bon avec un achat unique dans Google Play ; sans achat, elle cesse de fonctionner à la fin de la période d'essai.
 ```
 
 ## Italiano (it-IT)
@@ -344,7 +344,7 @@ European Concert Halls
 I concerti di sale, jazz club e festival d'Europa – in un'unica lista.
 ```
 
-**Fullständig beskrivning** (1698 tecken)
+**Fullständig beskrivning** (1678 tecken)
 
 ```
 Scopri il cartellone delle sale da concerto, delle orchestre, dei jazz club e dei festival musicali d'Europa – tutto in un unico posto, da oggi in poi.
@@ -366,7 +366,7 @@ L'app comprende musica classica e jazz in una selezione di grandi sale e festiva
 
 Niente pubblicità, niente account e nessun tracciamento.
 
-Prova l'app per due settimane. Poi si sblocca per sempre con un acquisto unico su Google Play; senza acquisto smette di funzionare due settimane dopo la fine del periodo di prova.
+Prova l'app per tre giorni. Poi si sblocca per sempre con un acquisto unico su Google Play; senza acquisto smette di funzionare alla fine del periodo di prova.
 ```
 
 ## Español (es-ES)
@@ -383,7 +383,7 @@ European Concert Halls
 Conciertos en salas, clubes de jazz y festivales de Europa, en una lista.
 ```
 
-**Fullständig beskrivning** (1738 tecken)
+**Fullständig beskrivning** (1716 tecken)
 
 ```
 Descubre qué hay en cartel en las salas de conciertos, orquestas, clubes de jazz y festivales de música de Europa, todo en un mismo lugar, a partir de hoy.
@@ -405,7 +405,7 @@ La aplicación cubre música clásica y jazz en una selección de grandes salas 
 
 Sin publicidad, sin cuentas y sin seguimiento.
 
-Prueba la app durante dos semanas. Después se desbloquea para siempre con una compra única en Google Play; sin compra, deja de funcionar dos semanas después de que termine el periodo de prueba.
+Prueba la app durante tres días. Después se desbloquea para siempre con una compra única en Google Play; sin compra, deja de funcionar cuando termina el periodo de prueba.
 ```
 
 ## Português (pt-PT)
@@ -422,7 +422,7 @@ European Concert Halls
 Concertos em salas, clubes de jazz e festivais da Europa – numa só lista.
 ```
 
-**Fullständig beskrivning** (1680 tecken)
+**Fullständig beskrivning** (1667 tecken)
 
 ```
 Veja o que está em cartaz nas salas de concertos, orquestras, clubes de jazz e festivais de música da Europa – tudo num só lugar, a partir de hoje.
@@ -444,7 +444,7 @@ A aplicação abrange música clássica e jazz numa seleção de grandes salas e
 
 Sem publicidade, sem contas e sem rastreio.
 
-Experimente a app durante duas semanas. Depois é desbloqueada para sempre com uma compra única no Google Play; sem compra, deixa de funcionar duas semanas após o fim do período de teste.
+Experimente a app durante três dias. Depois é desbloqueada para sempre com uma compra única no Google Play; sem compra, deixa de funcionar quando o período de teste termina.
 ```
 
 ## Nederlands (nl-NL)
@@ -461,7 +461,7 @@ European Concert Halls
 Concerten in Europese concertzalen, jazzclubs en festivals – in één lijst.
 ```
 
-**Fullständig beskrivning** (1679 tecken)
+**Fullständig beskrivning** (1668 tecken)
 
 ```
 Zie wat er speelt in de concertzalen, bij de orkesten, in jazzclubs en op muziekfestivals van Europa – op één plek, vanaf vandaag.
@@ -483,7 +483,7 @@ De app omvat klassieke muziek en jazz in een selectie grotere concertzalen en fe
 
 Geen advertenties, geen accounts en geen tracking.
 
-Probeer de app twee weken. Daarna ontgrendel je hem voorgoed met een eenmalige aankoop in Google Play; zonder aankoop werkt hij twee weken na het einde van de proefperiode niet meer.
+Probeer de app drie dagen. Daarna ontgrendel je hem voorgoed met een eenmalige aankoop in Google Play; zonder aankoop werkt hij niet meer zodra de proefperiode voorbij is.
 ```
 
 ## Polski (pl-PL)
@@ -500,7 +500,7 @@ European Concert Halls
 Koncerty w salach, klubach jazzowych i na festiwalach w całej Europie.
 ```
 
-**Fullständig beskrivning** (1623 tecken)
+**Fullständig beskrivning** (1606 tecken)
 
 ```
 Sprawdź, co grają europejskie sale koncertowe, orkiestry, kluby jazzowe i festiwale muzyczne – wszystko w jednym miejscu, od dziś.
@@ -522,7 +522,7 @@ Aplikacja obejmuje muzykę klasyczną i jazz w wybranych większych salach i na 
 
 Bez reklam, bez kont i bez śledzenia.
 
-Wypróbuj aplikację przez dwa tygodnie. Potem odblokujesz ją na stałe jednorazowym zakupem w Google Play; bez zakupu przestanie działać dwa tygodnie po zakończeniu okresu próbnego.
+Wypróbuj aplikację przez trzy dni. Potem odblokujesz ją na stałe jednorazowym zakupem w Google Play; bez zakupu przestanie działać po zakończeniu okresu próbnego.
 ```
 
 ## Čeština (cs-CZ)
@@ -539,7 +539,7 @@ European Concert Halls
 Koncerty v evropských sálech, jazzových klubech a na festivalech – v jednom.
 ```
 
-**Fullständig beskrivning** (1560 tecken)
+**Fullständig beskrivning** (1548 tecken)
 
 ```
 Podívejte se, co hrají evropské koncertní sály, orchestry, jazzové kluby a hudební festivaly – vše na jednom místě, ode dneška.
@@ -561,7 +561,7 @@ Aplikace zahrnuje klasickou hudbu a jazz ve výběru větších koncertních sá
 
 Bez reklam, bez účtů a bez sledování.
 
-Vyzkoušejte aplikaci dva týdny. Poté ji natrvalo odemknete jednorázovým nákupem v Google Play; bez nákupu přestane fungovat dva týdny po skončení zkušebního období.
+Vyzkoušejte aplikaci tři dny. Poté ji natrvalo odemknete jednorázovým nákupem v Google Play; bez nákupu přestane fungovat po skončení zkušebního období.
 ```
 
 ## Magyar (hu-HU)
@@ -578,7 +578,7 @@ European Concert Halls
 Koncertek Európa koncerttermeiben, jazzklubjaiban és fesztiváljain.
 ```
 
-**Fullständig beskrivning** (1733 tecken)
+**Fullständig beskrivning** (1720 tecken)
 
 ```
 Nézze meg, mit játszanak Európa koncerttermeiben, zenekarainál, jazzklubjaiban és zenei fesztiváljain – egy helyen, mától kezdve.
@@ -600,7 +600,7 @@ Az alkalmazás nagyobb koncerttermek és fesztiválok válogatásának klassziku
 
 Nincs reklám, nincs fiók és nincs nyomkövetés.
 
-Próbáld ki az alkalmazást két hétig. Utána egyszeri vásárlással véglegesen feloldható a Google Playen; vásárlás nélkül a próbaidőszak vége után két héttel leáll.
+Próbáld ki az alkalmazást három napig. Utána egyszeri vásárlással véglegesen feloldható a Google Playen; vásárlás nélkül a próbaidőszak végén leáll.
 ```
 
 ## Русский (ru-RU)
@@ -617,7 +617,7 @@ European Concert Halls
 Концерты в залах, джаз-клубах и на фестивалях Европы – одним списком.
 ```
 
-**Fullständig beskrivning** (1662 tecken)
+**Fullständig beskrivning** (1643 tecken)
 
 ```
 Узнайте, что идёт в концертных залах, у оркестров, в джаз-клубах и на музыкальных фестивалях Европы – всё в одном месте, начиная с сегодняшнего дня.
@@ -639,7 +639,7 @@ European Concert Halls собирает программы концертных 
 
 Без рекламы, без учётных записей и без отслеживания.
 
-Попробуйте приложение в течение двух недель. После этого оно разблокируется навсегда разовой покупкой в Google Play; без покупки оно перестанет работать через две недели после окончания пробного периода.
+Попробуйте приложение в течение трёх дней. После этого оно разблокируется навсегда разовой покупкой в Google Play; без покупки оно перестанет работать после окончания пробного периода.
 ```
 
 ## Türkçe (tr-TR)
@@ -656,7 +656,7 @@ European Concert Halls
 Avrupa'nın konser salonları, caz kulüpleri ve festivallerindeki konserler.
 ```
 
-**Fullständig beskrivning** (1684 tecken)
+**Fullständig beskrivning** (1659 tecken)
 
 ```
 Avrupa'nın konser salonlarında, orkestralarında, caz kulüplerinde ve müzik festivallerinde neler olduğunu görün – bugünden itibaren tek bir yerde.
@@ -678,5 +678,5 @@ Uygulama, Avrupa'daki her sahneyi değil, daha büyük konser salonları ve fest
 
 Reklam, hesap ve izleme yok.
 
-Uygulamayı iki hafta deneyin. Ardından Google Play'de tek seferlik bir satın alma ile kalıcı olarak kilidi açılır; satın alınmazsa deneme süresinin bitiminden iki hafta sonra çalışmayı durdurur.
+Uygulamayı üç gün deneyin. Ardından Google Play'de tek seferlik bir satın alma ile kalıcı olarak kilidi açılır; satın alınmazsa deneme süresi bitince çalışmayı durdurur.
 ```
