@@ -29,6 +29,8 @@ class MainActivity : ComponentActivity() {
     private val phase = mutableStateOf<TrialPolicy.Phase>(TrialPolicy.Phase.Quiet)
     private val showReminder = mutableStateOf(false)
     private val showWelcome = mutableStateOf(false)
+    /** Fliken som öppnas: "saved" när man trycker på en påminnelse */
+    private val tab = mutableStateOf("list")
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -38,6 +40,7 @@ class MainActivity : ComponentActivity() {
         // Första öppningen (även första gången efter en uppdatering från en version utan provperiod)
         showWelcome.value = !store.welcomeShown && phase.value !is TrialPolicy.Phase.Unlocked
         showReminder.value = savedInstanceState?.getBoolean("reminder") ?: false
+        if (savedInstanceState == null) intent?.getStringExtra("tab")?.let { tab.value = it }
         enableEdgeToEdge()
         setContent {
             OperaTheme {
@@ -59,7 +62,7 @@ class MainActivity : ComponentActivity() {
                 if (p is TrialPolicy.Phase.Locked) {
                     LockedScreen(price, onBuy = { billing.buy(this) }, onCheckAgain = { billing.refresh() })
                 } else {
-                    OperaScreen(viewModel)
+                    OperaScreen(viewModel, initialTab = tab.value)
                     if (showWelcome.value) {
                         WelcomeDialog(price, onDismiss = { store.welcomeShown = true; showWelcome.value = false })
                     } else if (showReminder.value && (p is TrialPolicy.Phase.Reminder || p is TrialPolicy.Phase.Grace)) {
@@ -88,6 +91,11 @@ class MainActivity : ComponentActivity() {
             store.lastReminderMs = now
             showReminder.value = true
         }
+    }
+
+    override fun onNewIntent(intent: android.content.Intent) {
+        super.onNewIntent(intent)
+        intent.getStringExtra("tab")?.let { tab.value = it }
     }
 
     override fun onSaveInstanceState(outState: Bundle) {

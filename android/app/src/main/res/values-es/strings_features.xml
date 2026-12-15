@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skapad av gen_strings_features.py; ändra där. -->
+<resources>
+    <string name="tab_list">Conciertos</string>
+    <string name="tab_map">Mapa</string>
+    <string name="tab_saved">Guardados</string>
+    <string name="near_me">Cerca de mí</string>
+    <string name="locating">Buscando ubicación …</string>
+    <string name="location_denied">La app no tiene acceso a tu ubicación. Puedes cambiarlo en los ajustes del teléfono.</string>
+    <string name="within_km">%1$s a menos de %2$d km</string>
+    <string name="save">Guardar y recordármelo</string>
+    <string name="unsave">Quitar de guardados</string>
+    <string name="saved_upcoming">Próximos</string>
+    <string name="saved_past">Anteriores</string>
+    <string name="saved_clear_past">Borrar</string>
+    <string name="saved_empty_title">No hay conciertos guardados</string>
+    <string name="saved_empty_text">Guarda con la estrella los conciertos que quieres escuchar. Se reúnen aquí y recibes un recordatorio antes de que empiecen.</string>
+    <string name="saved_help">Toca la estrella de un concierto para guardarlo. El recordatorio llega como notificación en el teléfono.</string>
+    <string name="reminder">Recordatorio</string>
+    <string name="reminder_off">Sin recordatorio</string>
+    <string name="reminder_evening">La tarde anterior (18:00)</string>
+    <string name="reminder_two_hours">Dos horas antes</string>
+    <string name="reminder_both">La tarde anterior y dos horas antes</string>
+    <string name="reminder_tomorrow">Mañana</string>
+    <string name="reminder_tomorrow_at">Mañana a las %1$s</string>
+    <string name="reminder_starts_at">Empieza a las %1$s · %2$s</string>
+    <string name="reminder_channel">Recordatorios</string>
+    <string name="notifications_off">Las notificaciones están desactivadas para la app. Abrir ajustes</string>
+    <string name="remove">Quitar</string>
+    <string name="map_none">No hay conciertos con lugar en el mapa</string>
+    <string name="map_houses">Salas de conciertos en el mapa: %1$d</string>
+    <string name="map_approx">La ubicación es aproximada (la ciudad de %1$s).</string>
+    <string name="about_features">Guarda conciertos con la estrella y recibes un recordatorio antes de que empiecen. El mapa muestra dónde están las salas de conciertos, y Cerca de mí muestra conciertos a menos de 50 km. Tu ubicación solo se usa en el teléfono y no se guarda ni se envía.</string>
+    <string name="about_osm">Datos del mapa: © colaboradores de OpenStreetMap (ODbL)</string>
+    <string name="widget_next">Próximos conciertos</string>
+    <string name="widget_saved">Conciertos guardados</string>
+    <string name="widget_none">No hay próximos conciertos</string>
+    <string name="widget_description">Los próximos conciertos en el país que elijas.</string>
+    <string name="widget_country">País</string>
+</resources>

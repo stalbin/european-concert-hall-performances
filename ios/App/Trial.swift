@@ -28,6 +28,11 @@ enum TrialPolicy {
         }
     }
 
+    /// Dygn kvar av provperioden (0 när den är slut).
+    static func daysLeft(firstOpenMs: Int64, nowMs: Int64) -> Int {
+        max(0, trialDays - Int(max(0, nowMs - firstOpenMs) / dayMs))
+    }
+
     static func phase(purchased: Bool, firstOpenMs: Int64, nowMs: Int64) -> Phase {
         if purchased { return .unlocked }
         let days = Int(max(0, nowMs - firstOpenMs) / dayMs)
@@ -100,6 +105,8 @@ final class TrialStore {
         get { Int64(defaults.integer(forKey: "licens.last_reminder")) }
         set { defaults.set(Int(newValue), forKey: "licens.last_reminder") }
     }
+
+    func daysLeft() -> Int { TrialPolicy.daysLeft(firstOpenMs: firstOpen(), nowMs: now()) }
 
     func phase() -> TrialPolicy.Phase { TrialPolicy.phase(purchased: purchased, firstOpenMs: firstOpen(), nowMs: now()) }
 

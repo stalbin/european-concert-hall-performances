@@ -1,4 +1,5 @@
 import SwiftUI
+import UserNotifications
 
 func buyLabel(_ price: String?) -> String { price.map { L("buy_button_price", $0) } ?? L("buy_button") }
 
@@ -23,6 +24,75 @@ struct LockedView: View {
             .padding(.horizontal, 32)
         }
         .background(Color.appBackground.ignoresSafeArea())
+    }
+}
+
+/// Lås upp appen: provperiodens status, vad som händer när den slutar, priset, köp och återställ köp.
+/// Nås hela tiden (raden överst i listan och Om appen), inte bara när provperioden är slut, så att köpet syns.
+struct UnlockSheet: View {
+    @Environment(Shop.self) private var shop
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 14) {
+                    if shop.purchased {
+                        Text(L("purchase_thanks"))
+                    } else {
+                        Text(shop.daysLeft > 0 ? P("n_trial_days_left", shop.daysLeft) : L("locked_title"))
+                            .font(.headline)
+                        Text(L("trial_lock_note"))
+                        Text(L("buy_text"))
+                        Text(shop.shownPrice.map { L("welcome_price", $0) } ?? L("welcome_price_approx"))
+                            .foregroundStyle(Color.appDim)
+                        Button { Task { await shop.buy() } } label: {
+                            Text(buyLabel(shop.shownPrice)).frame(maxWidth: .infinity).padding(.vertical, 6)
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .padding(.top, 6)
+                        Button(L("restore_purchase")) { Task { await shop.restore() } }
+                            .frame(maxWidth: .infinity)
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(20)
+            }
+            .navigationTitle(L("unlock_title"))
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .confirmationAction) { Button(L("close")) { dismiss() } } }
+        }
+        .presentationDetents([.medium, .large])
+        .onChange(of: shop.purchased) { if shop.purchased { dismiss() } }
+    }
+}
+
+/// Raden överst i listan under provperioden: dygn kvar och en knapp till Lås upp appen.
+struct TrialBanner: View {
+    @Environment(Shop.self) private var shop
+    @State private var showUnlock = false
+
+    var body: some View {
+        if !shop.purchased {
+            Button { showUnlock = true } label: {
+                HStack(spacing: 8) {
+                    Image(systemName: "clock")
+                    Text(P("n_trial_days_left", max(1, shop.daysLeft))).lineLimit(2)
+                    Spacer(minLength: 4)
+                    Text(L("unlock_title")).fontWeight(.semibold)
+                    Image(systemName: "chevron.right").font(.caption)
+                }
+                .font(.footnote)
+                .foregroundStyle(Color.appPrimary)
+                .padding(.horizontal, 16).padding(.vertical, 8)
+                .frame(maxWidth: .infinity)
+                .background(Color.appPrimary.opacity(0.08))
+            }
+            .buttonStyle(.plain)
+            .sheet(isPresented: $showUnlock) { UnlockSheet() }
+            // Skärmbild till granskningen: `-shot unlock` öppnar sidan Lås upp appen
+            .task { if screenshotSetting("shot") == "unlock" { showUnlock = true } }
+        }
     }
 }
 
@@ -52,7 +122,7 @@ struct RootView: View {
             if phase == .locked || shot == "locked" {
                 LockedView()
             } else {
-                ContentView()
+                MainTabs()
             }
         }
         .alert(L("welcome_title"), isPresented: $showWelcome) {
@@ -67,7 +137,7 @@ struct RootView: View {
                 Button(L("welcome_ok"), role: .cancel) {}
             }
         } message: {
-            Text(L("welcome_text") + "\n\n" + (shop.shownPrice.map { L("welcome_price", $0) } ?? L("welcome_price_approx")))
+            Text(welcomeMessage)
         }
         .background {
             Color.clear.alert(L("trial_title"), isPresented: $showReminder) {
@@ -114,6 +184,18 @@ struct RootView: View {
                 model.error = nil
             }
         }
+    }
+
+    /// Välkomstrutans text: provperioden, vad som låses och priset.
+    private var welcomeMessage: String {
+        let price: String
+        if let p = shop.shownPrice {
+            price = L("welcome_price", p)
+        } else {
+            price = L("welcome_price_approx")
+        }
+        let parts: [String] = [L("welcome_text"), " ", L("trial_lock_note"), "\n\n", price]
+        return parts.joined()
     }
 
     private var reminderText: String {
@@ -165,6 +247,7 @@ struct ConcertApp: App {
         self.store = store
         _model = State(initialValue: AppModel())
         _shop = State(initialValue: Shop(store: store))
+        UNUserNotificationCenter.current().delegate = NotificationDelegate.shared
     }
 
     var body: some Scene {

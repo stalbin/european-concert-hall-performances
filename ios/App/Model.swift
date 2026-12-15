@@ -13,6 +13,10 @@ struct House: Identifiable, Hashable, Sendable {
     let names: [String: String]
     /// Husets tidszon, t.ex. "Europe/Vienna". Datum och klockslag i datafilen gäller husets lokala tid.
     let tz: String
+    /// Husets position (OpenStreetMap) för kartan och "Nära mig"; approx = ortens position, inte husets.
+    var lat: Double? = nil
+    var lon: Double? = nil
+    var approx = false
 
     /// Husets tidszon; okänd tidszon ger telefonens.
     var zone: TimeZone { TimeZone(identifier: tz) ?? .current }
@@ -32,7 +36,7 @@ struct House: Identifiable, Hashable, Sendable {
     }
 }
 
-struct Performance: Identifiable, Hashable, Sendable {
+struct Performance: Identifiable, Hashable, Sendable, Codable {
     let id: String
     let houseId: String
     let title: String
@@ -111,7 +115,9 @@ struct Schedule: Sendable {
             return House(
                 id: id, name: str(h, "name"), city: str(h, "city"), country: str(h, "country", "SE"), web: str(h, "web"),
                 season: str(h, "season"), count: (h["count"] as? NSNumber)?.intValue ?? 0, status: str(h, "status"),
-                names: map(h, "names"), tz: str(h, "tz")
+                names: map(h, "names"), tz: str(h, "tz"),
+                lat: (h["lat"] as? NSNumber)?.doubleValue, lon: (h["lon"] as? NSNumber)?.doubleValue,
+                approx: (h["approx"] as? Bool) ?? false
             )
         }
         let genres = (root["genres"] as? [Any] ?? []).compactMap { $0 as? String }

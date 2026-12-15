@@ -20,6 +20,8 @@ targets:
   App:
     type: application
     platform: iOS
+    dependencies:
+      - target: Widget
     sources:
       - path: App
       - path: Generated
@@ -34,6 +36,33 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ENABLE_PREVIEWS: YES
         CODE_SIGN_STYLE: Automatic
+  # Widget för hemskärmen (de närmaste konserterna i ett valt land)
+  Widget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Widget
+      - path: App/Theme.swift
+      - path: Generated/AppTheme.swift
+      - path: Generated/Resources
+    info:
+      path: Widget/Info.plist
+      properties:
+        CFBundleDisplayName: $(APP_DISPLAY_NAME)
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        DataURL: $(DATA_URL)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_NAME: Widget
+        PRODUCT_BUNDLE_IDENTIFIER: $(WIDGET_BUNDLE_IDENTIFIER)
+        GENERATE_INFOPLIST_FILE: NO
+        TARGETED_DEVICE_FAMILY: "1"
+        SKIP_INSTALL: YES
+        CODE_SIGN_STYLE: Automatic
+
   AppTests:
     type: bundle.unit-test
     platform: iOS

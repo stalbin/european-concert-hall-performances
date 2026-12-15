@@ -88,3 +88,52 @@ IOS_WELCOME = {
     "tr": "{app} uygulamasını üç gün boyunca deneyebilirsiniz. Ardından uygulamanın kilidi App Store'da tek seferlik bir satın alımla kalıcı olarak açılabilir. Deneme süresi bitmeden bir gün önce bir hatırlatma alırsınız.",
     "ru": "Вы можете пробовать {app} в течение трёх дней. После этого приложение можно разблокировать навсегда разовой покупкой в App Store. За день до окончания пробного периода вы получите напоминание.",
 }
+
+# Apple (5.6, 3.1.1): det ska framgå före och under provperioden vad som händer när den slutar, och köpet ska
+# alltid gå att nå (inte bara på låssidan). (rubrik/knapp "Lås upp appen", vad som låses)
+IOS_UNLOCK = {
+ "en": ("Unlock the app", "When the trial period ends, the concert list is locked until you buy the app. Nothing is charged automatically."),
+ "sv": ("Lås upp appen", "När provperioden är slut låses listan med konserter tills du köper appen. Ingenting dras automatiskt."),
+ "da": ("Lås appen op", "Når prøveperioden slutter, låses listen med koncerter, indtil du køber appen. Der trækkes ikke noget automatisk."),
+ "nb": ("Lås opp appen", "Når prøveperioden er over, låses listen med konserter til du kjøper appen. Ingenting trekkes automatisk."),
+ "nn": ("Lås opp appen", "Når prøveperioden er over, blir lista med konsertar låst til du kjøper appen. Ingenting blir trekt automatisk."),
+ "fi": ("Avaa sovellus", "Kun kokeilujakso päättyy, konserttiluettelo lukitaan, kunnes ostat sovelluksen. Mitään ei veloiteta automaattisesti."),
+ "is": ("Opna appið", "Þegar prufutímabilinu lýkur er listanum yfir tónleika læst þar til þú kaupir appið. Ekkert er gjaldfært sjálfkrafa."),
+ "de": ("App freischalten", "Wenn der Testzeitraum endet, wird die Liste der Konzerte gesperrt, bis Sie die App kaufen. Es wird nichts automatisch abgebucht."),
+ "fr": ("Débloquer l'app", "À la fin de la période d'essai, la liste des concerts est verrouillée jusqu'à l'achat de l'app. Rien n'est prélevé automatiquement."),
+ "it": ("Sblocca l'app", "Al termine del periodo di prova, l'elenco dei concerti viene bloccato finché non acquisti l'app. Non viene addebitato nulla automaticamente."),
+ "es": ("Desbloquear la app", "Cuando termina el periodo de prueba, la lista de conciertos se bloquea hasta que compres la app. No se cobra nada automáticamente."),
+ "pt": ("Desbloquear a app", "Quando o período experimental termina, a lista de concertos fica bloqueada até comprar a app. Nada é cobrado automaticamente."),
+ "nl": ("App ontgrendelen", "Als de proefperiode afloopt, wordt de lijst met concerten vergrendeld tot je de app koopt. Er wordt niets automatisch afgeschreven."),
+ "pl": ("Odblokuj aplikację", "Po zakończeniu okresu próbnego lista koncertów zostaje zablokowana do czasu zakupu aplikacji. Nic nie jest pobierane automatycznie."),
+ "cs": ("Odemknout aplikaci", "Po skončení zkušební doby se seznam koncertů uzamkne, dokud aplikaci nekoupíte. Nic se automaticky neúčtuje."),
+ "hu": ("Az alkalmazás feloldása", "A próbaidőszak végén a koncertek listája zárolva lesz, amíg meg nem vásárolja az alkalmazást. Semmit nem terhelünk automatikusan."),
+ "ru": ("Разблокировать приложение", "Когда пробный период закончится, список концертов будет заблокирован до покупки приложения. Ничего не списывается автоматически."),
+ "tr": ("Uygulamanın kilidini aç", "Deneme süresi bittiğinde, satın alana kadar konser listesi kilitlenir. Otomatik olarak hiçbir ücret alınmaz."),
+}
+IOS_UNLOCK_KEYS = ["unlock_title", "trial_lock_note"]
+for _l, _v in IOS_UNLOCK.items():
+    assert len(_v) == len(IOS_UNLOCK_KEYS), _l
+    assert not any(w in " ".join(_v).lower() for w in ("gratis", " free", "kostenlos", "ücretsiz", "бесплатн")), _l
+
+# Texten i iPhones fråga om positionen (InfoPlist.strings, NSLocationWhenInUseUsageDescription)
+IOS_LOCATION_USAGE = {
+ "en": "Your location is used to show concerts near you. It is used only on the phone and is not stored.",
+ "sv": "Din position används för att visa konserter nära dig. Den används bara i telefonen och sparas inte.",
+ "da": "Din position bruges til at vise koncerter nær dig. Den bruges kun på telefonen og gemmes ikke.",
+ "nb": "Posisjonen din brukes til å vise konserter nær deg. Den brukes bare på telefonen og lagres ikke.",
+ "nn": "Posisjonen din blir brukt til å vise konsertar nær deg. Han blir berre brukt på telefonen og blir ikkje lagra.",
+ "fi": "Sijaintiasi käytetään lähelläsi olevien konserttien näyttämiseen. Sitä käytetään vain puhelimessa, eikä sitä tallenneta.",
+ "is": "Staðsetning þín er notuð til að sýna tónleika nálægt þér. Hún er aðeins notuð í símanum og er ekki vistuð.",
+ "de": "Ihr Standort wird verwendet, um Konzerte in Ihrer Nähe anzuzeigen. Er wird nur auf dem Telefon verwendet und nicht gespeichert.",
+ "fr": "Votre position sert à afficher les concerts près de vous. Elle n'est utilisée que sur le téléphone et n'est pas conservée.",
+ "it": "La tua posizione serve a mostrare i concerti vicino a te. È usata solo sul telefono e non viene salvata.",
+ "es": "Tu ubicación se usa para mostrar conciertos cerca de ti. Solo se usa en el teléfono y no se guarda.",
+ "pt": "A sua localização é usada para mostrar concertos perto de si. Só é usada no telemóvel e não é guardada.",
+ "nl": "Je locatie wordt gebruikt om concerten in de buurt te tonen. Hij wordt alleen op de telefoon gebruikt en niet bewaard.",
+ "pl": "Twoja lokalizacja służy do pokazywania koncertów w pobliżu. Jest używana tylko w telefonie i nie jest zapisywana.",
+ "cs": "Vaše poloha slouží k zobrazení koncertů ve vašem okolí. Používá se jen v telefonu a neukládá se.",
+ "hu": "A tartózkodási helyét a közeli koncertek megjelenítéséhez használjuk. Csak a telefonon használjuk, és nem tároljuk.",
+ "ru": "Ваше местоположение используется, чтобы показывать концерты рядом с вами. Оно используется только на телефоне и не сохраняется.",
+ "tr": "Konumunuz yakınınızdaki konserleri göstermek için kullanılır. Yalnızca telefonda kullanılır ve saklanmaz.",
+}

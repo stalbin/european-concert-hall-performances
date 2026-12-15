@@ -26,7 +26,7 @@ KT = os.path.join(ROOT, "android", "app", "src", "main", "java", "se", "operaapp
 OUT = os.path.join(HERE, "Generated")
 
 sys.path.insert(0, HERE)
-from ios_strings import IOS, IOS_KEYS, IOS_WELCOME  # noqa: E402
+from ios_strings import IOS, IOS_KEYS, IOS_LOCATION_USAGE, IOS_UNLOCK, IOS_UNLOCK_KEYS, IOS_WELCOME  # noqa: E402
 
 # Android-mapp → iOS-språk. values-no är en kopia av bokmål och behövs inte (iOS använder nb).
 FOLDERS = {"values": "en"}
@@ -105,6 +105,10 @@ def gen_strings():
             continue
         lang = FOLDERS.get(folder, folder[len("values-"):])
         strings, plurals = read_strings(path)
+        # Flikar, karta, sparade, påminnelser och widget (gen_strings_features.py)
+        feat = os.path.join(RES, folder, "strings_features.xml")
+        if os.path.exists(feat):
+            strings.update(read_strings(feat)[0])
         if "welcome_text" in strings:
             strings["welcome_text"] = ios_welcome(strings["welcome_text"], lang)
             # Två dygns provperiod på iPhone (se ios_strings.py)
@@ -112,6 +116,7 @@ def gen_strings():
                 strings["welcome_text"] = IOS_WELCOME[lang].format(app=strings["app_name"])
         extra = IOS.get(lang) or IOS["en"]
         strings.update(zip(IOS_KEYS, extra))
+        strings.update(zip(IOS_UNLOCK_KEYS, IOS_UNLOCK.get(lang) or IOS_UNLOCK["en"]))
         for k, v in strings.items():
             assert "Google" not in v or k in ("about_text", "coverage_note", "unreachable_note"), (lang, k, v)
         d = os.path.join(OUT, "Resources", f"{lang}.lproj")
@@ -120,6 +125,9 @@ def gen_strings():
             for k in sorted(strings):
                 f.write(f'"{k}" = "{strings_escape(strings[k])}";\n')
         write_plurals(os.path.join(d, "Localizable.stringsdict"), plurals)
+        usage = IOS_LOCATION_USAGE.get(lang) or IOS_LOCATION_USAGE["en"]
+        with open(os.path.join(d, "InfoPlist.strings"), "w", encoding="utf-8") as f:
+            f.write(f'"NSLocationWhenInUseUsageDescription" = "{strings_escape(usage)}";\n')
         langs.append(lang)
     return langs
 
@@ -199,6 +207,7 @@ def gen_config(repo, build):
     lines = ["// Genererad av gen_ios.py – ändra inte här.",
              f"APP_DISPLAY_NAME = {short or strings['app_name']}",
              f"PRODUCT_BUNDLE_IDENTIFIER = {bundle}",
+             f"WIDGET_BUNDLE_IDENTIFIER = {bundle}.widget",
              # "//" inleder en kommentar i xcconfig, därav $()
              "DATA_URL = " + url.replace("//", "/$()/"),
              f"CURRENT_PROJECT_VERSION = {build}", ""]

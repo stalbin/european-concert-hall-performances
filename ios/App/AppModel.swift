@@ -1,3 +1,4 @@
+import CoreLocation
 import Foundation
 import Observation
 
@@ -11,6 +12,14 @@ struct FilterInput: Sendable {
     var city: String
     /// Valt "från"-datum, eller nil för "från idag" (räknas då i varje hus egen tidszon).
     var start: Day?
+    /// "Nära mig": bara föreställningar i hus inom nearKm från positionen (ersätter ortfiltret medan det är på)
+    var near: NearPoint?
+}
+
+struct NearPoint: Sendable, Equatable {
+    let lat: Double
+    let lon: Double
+    var location: CLLocation { CLLocation(latitude: lat, longitude: lon) }
 }
 
 struct DayGroup: Identifiable, Sendable {
@@ -46,7 +55,11 @@ final class SearchIndex: @unchecked Sendable {
         let fallbackToday = Day.today()
         let q = f.query.trimmingCharacters(in: .whitespaces).lowercased()
         let c = f.city.trimmingCharacters(in: .whitespaces)
-        let wanted = c.isEmpty ? [] : Cities.shared.searchNames(c)
+        let wanted = c.isEmpty || f.near != nil ? [] : Cities.shared.searchNames(c)
+        var nearHouses: Set<String>?
+        if let n = f.near?.location {
+            nearHouses = Set(s.houses.filter { ($0.km(from: n) ?? .infinity) <= nearKm }.map(\.id))
+        }
 
         func hitCity(_ p: Performance) -> Bool {
             let t = city[p.id] ?? ""
@@ -64,7 +77,8 @@ final class SearchIndex: @unchecked Sendable {
             guard p.date >= from,
                   f.houses.isEmpty || f.houses.contains(p.houseId),
                   f.genres.isEmpty || f.genres.contains(p.genre),
-                  c.isEmpty || hitCity(p),
+                  c.isEmpty || f.near != nil || hitCity(p),
+                  nearHouses.map({ set in set.contains(p.houseId) && (s.houseById[p.houseId].map(p.atHouse) ?? false) }) ?? true,
                   q.isEmpty || (text[p.id] ?? "").contains(q) else { continue }
             if p.date != currentDay {
                 if let d = currentDay, !current.isEmpty { groups.append(DayGroup(day: d, items: current)) }
@@ -98,6 +112,10 @@ final class AppModel {
     private(set) var query = ""
     private(set) var city: String
     private(set) var fromDate: Day?
+    /// "Nära mig" (positionen sparas inte)
+    private(set) var near: CLLocation?
+    /// Användaren har tryckt på Nära mig och väntar på positionen
+    var nearRequested = false
     private(set) var groups: [DayGroup] = []
     private(set) var visibleCount = 0
     private(set) var filtering = false
@@ -116,6 +134,16 @@ final class AppModel {
     var filterCount: Int { selectedHouses.count + selectedGenres.count }
     var hasFilters: Bool {
         filterCount > 0 || !query.trimmingCharacters(in: .whitespaces).isEmpty || !city.isEmpty || fromDate != nil
+            || near != nil
+    }
+
+    /// Alla föreställningar som filtren visar, i datumordning (för kartan).
+    var visible: [Performance] { groups.flatMap(\.items) }
+
+    /// Avstånd från positionen till föreställningens hus, när Nära mig är på (eller en position anges).
+    func distance(_ p: Performance, from l: CLLocation? = nil) -> Double? {
+        guard let l = l ?? near, let h = schedule?.houseById[p.houseId], p.atHouse(h) else { return nil }
+        return h.km(from: l)
     }
 
     init() {
@@ -152,7 +180,8 @@ final class AppModel {
     private var input: FilterInput {
         let today = Day.today()
         return FilterInput(houses: selectedHouses, genres: selectedGenres, query: query, city: city,
-                           start: fromDate.flatMap { $0 > today ? $0 : nil })
+                           start: fromDate.flatMap { $0 > today ? $0 : nil },
+                           near: near.map { NearPoint(lat: $0.coordinate.latitude, lon: $0.coordinate.longitude) })
     }
 
     /// Räknar om listan i bakgrunden. Medan man skriver väntar den en kort stund mellan bokstäverna.
@@ -213,6 +242,8 @@ final class AppModel {
         city = ""
         fromDate = nil
         query = ""
+        near = nil
+        nearRequested = false
         defaults.removeObject(forKey: "filter.houses")
         defaults.removeObject(forKey: "filter.genres")
         defaults.removeObject(forKey: "filter.city")
@@ -230,6 +261,12 @@ final class AppModel {
         city = c
         defaults.set(c, forKey: "filter.city")
         recompute(from: "city", typing: true)
+    }
+
+    /// Nära mig av (nil) eller på med en position.
+    func setNear(_ l: CLLocation?) {
+        near = l
+        recompute(from: "near")
     }
 
     /// nil eller dagens datum = från idag.

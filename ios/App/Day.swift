@@ -1,7 +1,7 @@
 import Foundation
 
 /// Ett kalenderdatum utan klockslag (som java.time.LocalDate). Datafilens datum gäller husets lokala tid.
-struct Day: Hashable, Comparable, Sendable {
+struct Day: Hashable, Comparable, Sendable, Codable {
     let y: Int
     let m: Int
     let d: Int

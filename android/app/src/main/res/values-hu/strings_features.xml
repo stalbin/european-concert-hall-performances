@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skapad av gen_strings_features.py; ändra där. -->
+<resources>
+    <string name="tab_list">Koncertek</string>
+    <string name="tab_map">Térkép</string>
+    <string name="tab_saved">Mentettek</string>
+    <string name="near_me">A közelemben</string>
+    <string name="locating">Helymeghatározás …</string>
+    <string name="location_denied">Az alkalmazás nem fér hozzá a tartózkodási helyedhez. Ezt a telefon beállításaiban módosíthatod.</string>
+    <string name="within_km">%1$s %2$d km-en belül</string>
+    <string name="save">Mentés és emlékeztető</string>
+    <string name="unsave">Eltávolítás a mentettek közül</string>
+    <string name="saved_upcoming">Közelgő</string>
+    <string name="saved_past">Korábbi</string>
+    <string name="saved_clear_past">Törlés</string>
+    <string name="saved_empty_title">Nincs mentett koncert</string>
+    <string name="saved_empty_text">Mentsd el csillaggal a koncerteket, amelyeket meg szeretnél hallgatni. Itt gyűlnek össze, és kezdés előtt emlékeztetőt kapsz.</string>
+    <string name="saved_help">Koppints a koncert csillagára a mentéshez. Az emlékeztető értesítésként érkezik a telefonra.</string>
+    <string name="reminder">Emlékeztető</string>
+    <string name="reminder_off">Nincs emlékeztető</string>
+    <string name="reminder_evening">Előző este (18 órakor)</string>
+    <string name="reminder_two_hours">Két órával előtte</string>
+    <string name="reminder_both">Előző este és két órával előtte</string>
+    <string name="reminder_tomorrow">Holnap</string>
+    <string name="reminder_tomorrow_at">Holnap %1$s-kor</string>
+    <string name="reminder_starts_at">Kezdés: %1$s · %2$s</string>
+    <string name="reminder_channel">Emlékeztetők</string>
+    <string name="notifications_off">Az értesítések ki vannak kapcsolva az alkalmazásnál. Beállítások megnyitása</string>
+    <string name="remove">Eltávolítás</string>
+    <string name="map_none">Nincs helyszínnel rendelkező koncert a térképen</string>
+    <string name="map_houses">Koncerttermek a térképen: %1$d</string>
+    <string name="map_approx">A hely csak megközelítő (%1$s városa).</string>
+    <string name="about_features">Mentsd el a koncerteket csillaggal, és kezdés előtt emlékeztetőt kapsz. A térkép megmutatja, hol vannak a koncerttermek, A közelemben pedig az 50 km-en belüli koncerteket mutatja. A tartózkodási helyedet csak a telefon használja, nem menti és nem küldi el.</string>
+    <string name="about_osm">Térképadatok: © OpenStreetMap közreműködők (ODbL)</string>
+    <string name="widget_next">Következő koncertek</string>
+    <string name="widget_saved">Mentett koncertek</string>
+    <string name="widget_none">Nincs közelgő koncert</string>
+    <string name="widget_description">A következő koncertek egy általad választott országban.</string>
+    <string name="widget_country">Ország</string>
+</resources>

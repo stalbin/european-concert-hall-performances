@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skapad av gen_strings_features.py; ändra där. -->
+<resources>
+    <string name="tab_list">Concerts</string>
+    <string name="tab_map">Map</string>
+    <string name="tab_saved">Saved</string>
+    <string name="near_me">Near me</string>
+    <string name="locating">Locating …</string>
+    <string name="location_denied">The app has no access to your location. You can change this in the phone\'s settings.</string>
+    <string name="within_km">%1$s within %2$d km</string>
+    <string name="save">Save and remind me</string>
+    <string name="unsave">Remove from saved</string>
+    <string name="saved_upcoming">Upcoming</string>
+    <string name="saved_past">Earlier</string>
+    <string name="saved_clear_past">Clear</string>
+    <string name="saved_empty_title">No saved concerts</string>
+    <string name="saved_empty_text">Save the concerts you want to hear with the star. They are collected here, and you get a reminder before they start.</string>
+    <string name="saved_help">Tap the star on a concert to save it. The reminder comes as a notification on the phone.</string>
+    <string name="reminder">Reminder</string>
+    <string name="reminder_off">No reminder</string>
+    <string name="reminder_evening">The evening before (6 pm)</string>
+    <string name="reminder_two_hours">Two hours before</string>
+    <string name="reminder_both">The evening before and two hours before</string>
+    <string name="reminder_tomorrow">Tomorrow</string>
+    <string name="reminder_tomorrow_at">Tomorrow at %1$s</string>
+    <string name="reminder_starts_at">Starts at %1$s · %2$s</string>
+    <string name="reminder_channel">Reminders</string>
+    <string name="notifications_off">Notifications are turned off for the app. Open settings</string>
+    <string name="remove">Remove</string>
+    <string name="map_none">No concerts with a location on the map</string>
+    <string name="map_houses">Concert halls on the map: %1$d</string>
+    <string name="map_approx">The location is approximate (the city of %1$s).</string>
+    <string name="about_features">Save concerts with the star and you get a reminder before they start. The map shows where the concert halls are, and Near me shows concerts within 50 km. Your location is used only on the phone and is not saved or sent anywhere.</string>
+    <string name="about_osm">Map data: © OpenStreetMap contributors (ODbL)</string>
+    <string name="widget_next">Next concerts</string>
+    <string name="widget_saved">Saved concerts</string>
+    <string name="widget_none">No upcoming concerts</string>
+    <string name="widget_description">The next concerts in a country you choose.</string>
+    <string name="widget_country">Country</string>
+</resources>

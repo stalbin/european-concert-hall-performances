@@ -1,0 +1,1171 @@
+{
+ "a-trane": {
+  "lat": 52.50734,
+  "lon": 13.32009
+ },
+ "aarhus-symfoniorkester": {
+  "lat": 56.15311,
+  "lon": 10.19902
+ },
+ "adda-alicante": {
+  "lat": 38.35421,
+  "lon": -0.48593
+ },
+ "alexela-kontserdimaja": {
+  "lat": 59.43282,
+  "lon": 24.75164
+ },
+ "alte-oper": {
+  "lat": 50.11605,
+  "lon": 8.67199
+ },
+ "amare-den-haag": {
+  "lat": 52.07742,
+  "lon": 4.31837
+ },
+ "arvo-part-centre": {
+  "lat": 59.3816,
+  "lon": 24.23208
+ },
+ "ateneul-roman": {
+  "lat": 44.44136,
+  "lon": 26.09736
+ },
+ "auditori-barcelona": {
+  "lat": 41.39854,
+  "lon": 2.18566
+ },
+ "auditori-nacional-andorra": {
+  "lat": 42.55692,
+  "lon": 1.53477
+ },
+ "auditorio-galicia": {
+  "lat": 42.88963,
+  "lon": -8.54464
+ },
+ "auditorio-zaragoza": {
+  "lat": 41.76812,
+  "lon": -1.11929
+ },
+ "auditorium-arvedi": {
+  "lat": 45.13138,
+  "lon": 10.02312
+ },
+ "auditorium-bordeaux": {
+  "lat": 44.84226,
+  "lon": -0.58059
+ },
+ "auditorium-dijon": {
+  "lat": 47.32842,
+  "lon": 5.0522
+ },
+ "auditorium-haydn": {
+  "lat": 46.49609,
+  "lon": 11.34992
+ },
+ "auditorium-lyon": {
+  "lat": 45.71032,
+  "lon": 4.74547
+ },
+ "auditorium-milano": {
+  "lat": 45.44658,
+  "lon": 9.17916
+ },
+ "auditorium-paganini": {
+  "lat": 44.80199,
+  "lon": 10.34357
+ },
+ "auditorium-rainier-iii": {
+  "lat": 43.73768,
+  "lon": 7.42788
+ },
+ "bachfest-leipzig": {
+  "approx": true,
+  "lat": 51.34063,
+  "lon": 12.37473
+ },
+ "baluarte": {
+  "lat": 42.81369,
+  "lon": -1.64791
+ },
+ "barbican": {
+  "lat": 51.52018,
+  "lon": -0.09863
+ },
+ "bartok-terem-szombathely": {
+  "lat": 47.22855,
+  "lon": 16.62333
+ },
+ "bbc-hoddinott-hall": {
+  "lat": 51.46528,
+  "lon": -3.16293
+ },
+ "beethoven-orchester-bonn": {
+  "lat": 50.74085,
+  "lon": 7.10503
+ },
+ "beogradska-filharmonija": {
+  "lat": 44.81923,
+  "lon": 20.45581
+ },
+ "berliner-philharmoniker": {
+  "lat": 52.5098,
+  "lon": 13.37
+ },
+ "berwaldhallen": {
+  "lat": 59.33339,
+  "lon": 18.10045
+ },
+ "bimhuis": {
+  "lat": 52.37797,
+  "lon": 4.91289
+ },
+ "birdseye": {
+  "lat": 47.55471,
+  "lon": 7.58771
+ },
+ "bologna-festival": {
+  "lat": 44.4972,
+  "lon": 11.3425
+ },
+ "boulez-saal": {
+  "lat": 52.51544,
+  "lon": 13.39637
+ },
+ "bozar": {
+  "lat": 50.84369,
+  "lon": 4.35981
+ },
+ "brangwyn-hall": {
+  "lat": 51.61362,
+  "lon": -3.96021
+ },
+ "bridgewater-hall": {
+  "lat": 53.47537,
+  "lon": -2.24605
+ },
+ "bristol-beacon": {
+  "lat": 51.45471,
+  "lon": -2.59827
+ },
+ "brucknerhaus": {
+  "lat": 48.31058,
+  "lon": 14.29275
+ },
+ "cadogan-hall": {
+  "lat": 51.49378,
+  "lon": -0.1572
+ },
+ "cafe-central": {
+  "lat": 40.41418,
+  "lon": -3.70187
+ },
+ "campus-allegro": {
+  "lat": 63.67361,
+  "lon": 22.70481
+ },
+ "cankarjev-dom": {
+  "lat": 46.04997,
+  "lon": 14.49932
+ },
+ "casa-da-musica": {
+  "lat": 41.1589,
+  "lon": -8.63077
+ },
+ "casino-bern": {
+  "lat": 46.9469,
+  "lon": 7.44849
+ },
+ "cavatina-hall": {
+  "lat": 49.81726,
+  "lon": 19.04947
+ },
+ "ccb-lisboa": {
+  "lat": 38.69531,
+  "lon": -9.20854
+ },
+ "ceska-filharmonie": {
+  "lat": 50.08994,
+  "lon": 14.4155
+ },
+ "cite-musicale-metz": {
+  "approx": true,
+  "lat": 49.1197,
+  "lon": 6.17636
+ },
+ "concertgebouw": {
+  "lat": 52.35567,
+  "lon": 4.87968
+ },
+ "concertgebouw-brugge": {
+  "lat": 51.20386,
+  "lon": 3.21848
+ },
+ "copenhagen-phil": {
+  "lat": 55.68229,
+  "lon": 12.55359
+ },
+ "cork-opera-house": {
+  "lat": 51.90029,
+  "lon": -8.47308
+ },
+ "cyprus-symphony": {
+  "approx": true,
+  "lat": 35.17465,
+  "lon": 33.36388
+ },
+ "de-bijloke": {
+  "lat": 51.04422,
+  "lon": 3.71689
+ },
+ "de-doelen": {
+  "lat": 51.92205,
+  "lon": 4.47269
+ },
+ "de-montfort-hall": {
+  "lat": 52.62503,
+  "lon": -1.12202
+ },
+ "de-vereeniging": {
+  "lat": 51.84127,
+  "lon": 5.86113
+ },
+ "die-glocke": {
+  "lat": 53.07506,
+  "lon": 8.80919
+ },
+ "dkdm": {
+  "lat": 55.68245,
+  "lon": 12.55274
+ },
+ "dr-koncerthuset": {
+  "lat": 55.65793,
+  "lon": 12.58898
+ },
+ "dresdner-philharmonie": {
+  "lat": 51.05093,
+  "lon": 13.73838
+ },
+ "edinburgh-festival": {
+  "approx": true,
+  "lat": 55.95335,
+  "lon": -3.18837
+ },
+ "elbphilharmonie": {
+  "lat": 53.54129,
+  "lon": 9.98421
+ },
+ "esbo-kulturcentrum": {
+  "lat": 60.17787,
+  "lon": 24.80454
+ },
+ "estonia-kontserdisaal": {
+  "lat": 59.4349,
+  "lon": 24.7512
+ },
+ "euskalduna-bos": {
+  "lat": 43.26703,
+  "lon": -2.94428
+ },
+ "fairfield-halls": {
+  "lat": 51.37232,
+  "lon": -0.09551
+ },
+ "fbm-zlin": {
+  "lat": 49.22309,
+  "lon": 17.6644
+ },
+ "fenice-concerti": {
+  "lat": 45.43371,
+  "lon": 12.33386
+ },
+ "festspielhaus-baden-baden": {
+  "lat": 48.76715,
+  "lon": 8.23219
+ },
+ "festspielhaus-bregenz": {
+  "lat": 47.50469,
+  "lon": 9.73724
+ },
+ "festspielhaus-st-poelten": {
+  "lat": 48.20093,
+  "lon": 15.63094
+ },
+ "filarmonica-arad": {
+  "lat": 46.17422,
+  "lon": 21.3207
+ },
+ "filarmonica-bacau": {
+  "lat": 46.56436,
+  "lon": 26.90965
+ },
+ "filarmonica-banatul": {
+  "lat": 45.75056,
+  "lon": 21.22622
+ },
+ "filarmonica-botosani": {
+  "approx": true,
+  "lat": 47.85283,
+  "lon": 26.75933
+ },
+ "filarmonica-brasov": {
+  "lat": 45.64756,
+  "lon": 25.60417
+ },
+ "filarmonica-cluj": {
+  "lat": 46.76787,
+  "lon": 23.59246
+ },
+ "filarmonica-iasi": {
+  "lat": 47.16434,
+  "lon": 27.58538
+ },
+ "filarmonica-mures": {
+  "lat": 46.54339,
+  "lon": 24.55802
+ },
+ "filarmonica-nationala-md": {
+  "lat": 47.02303,
+  "lon": 28.83957
+ },
+ "filarmonica-oltenia": {
+  "lat": 44.31723,
+  "lon": 23.79456
+ },
+ "filarmonica-oradea": {
+  "lat": 47.05843,
+  "lon": 21.93089
+ },
+ "filarmonica-pitesti": {
+  "lat": 44.85929,
+  "lon": 24.87064
+ },
+ "filarmonica-ploiesti": {
+  "lat": 44.93826,
+  "lon": 26.02253
+ },
+ "filarmonica-satu-mare": {
+  "approx": true,
+  "lat": 47.78918,
+  "lon": 22.87256
+ },
+ "filarmonica-sibiu": {
+  "lat": 45.7943,
+  "lon": 24.15373
+ },
+ "filharmonia-baltycka": {
+  "lat": 54.35248,
+  "lon": 18.6597
+ },
+ "filharmonia-czestochowska": {
+  "lat": 50.81397,
+  "lon": 19.12259
+ },
+ "filharmonia-krakowska": {
+  "lat": 50.05884,
+  "lon": 19.93273
+ },
+ "filharmonia-lodzka": {
+  "approx": true,
+  "lat": 51.77282,
+  "lon": 19.47849
+ },
+ "filharmonia-narodowa": {
+  "lat": 52.23441,
+  "lon": 21.01125
+ },
+ "filharmonia-podkarpacka": {
+  "lat": 50.03353,
+  "lon": 22.00419
+ },
+ "filharmonia-pomorska": {
+  "lat": 53.13001,
+  "lon": 18.00988
+ },
+ "filharmonia-poznanska": {
+  "lat": 52.40784,
+  "lon": 16.91575
+ },
+ "filharmonia-slaska": {
+  "lat": 50.26077,
+  "lon": 19.01392
+ },
+ "filharmonia-szczecin": {
+  "lat": 53.42939,
+  "lon": 14.55813
+ },
+ "filharmonie-brno": {
+  "lat": 49.1961,
+  "lon": 16.60421
+ },
+ "filharmonija-mk": {
+  "approx": true,
+  "lat": 41.99608,
+  "lon": 21.43169
+ },
+ "finlandia-talo": {
+  "lat": 60.17582,
+  "lon": 24.93356
+ },
+ "flagey": {
+  "lat": 50.82786,
+  "lon": 4.37215
+ },
+ "fok-praha": {
+  "approx": true,
+  "lat": 50.08747,
+  "lon": 14.42125
+ },
+ "gavle-konserthus": {
+  "lat": 60.6725,
+  "lon": 17.13268
+ },
+ "gewandhaus": {
+  "lat": 51.33781,
+  "lon": 12.38061
+ },
+ "glasgow-royal-concert-hall": {
+  "lat": 55.86454,
+  "lon": -4.25313
+ },
+ "glasshouse": {
+  "lat": 54.96771,
+  "lon": -1.60208
+ },
+ "goteborgs-konserthus": {
+  "lat": 57.69676,
+  "lon": 11.97869
+ },
+ "grafenegg": {
+  "lat": 48.42959,
+  "lon": 15.74806
+ },
+ "grieghallen": {
+  "lat": 60.38886,
+  "lon": 5.32807
+ },
+ "grosses-festspielhaus": {
+  "lat": 47.79873,
+  "lon": 13.04098
+ },
+ "gulbenkian": {
+  "approx": true,
+  "lat": 38.70775,
+  "lon": -9.13659
+ },
+ "haendel-halle": {
+  "lat": 51.49463,
+  "lon": 11.96492
+ },
+ "harpa": {
+  "lat": 64.15043,
+  "lon": -21.93285
+ },
+ "helsingborgs-konserthus": {
+  "lat": 56.0495,
+  "lon": 12.68871
+ },
+ "herkulessaal": {
+  "lat": 48.14174,
+  "lon": 11.57957
+ },
+ "hgz-zagreb": {
+  "lat": 45.81225,
+  "lon": 15.97181
+ },
+ "hof-akureyri": {
+  "lat": 65.68336,
+  "lon": -18.08741
+ },
+ "ibermusica": {
+  "lat": 40.44687,
+  "lon": -3.67791
+ },
+ "imc-dublin": {
+  "lat": 53.3897,
+  "lon": -6.20076
+ },
+ "irish-chamber-orchestra": {
+  "approx": true,
+  "lat": 52.66125,
+  "lon": -8.63012
+ },
+ "isarphilharmonie": {
+  "lat": 48.11144,
+  "lon": 11.55369
+ },
+ "iuc-roma": {
+  "approx": true,
+  "lat": 41.89332,
+  "lon": 12.48293
+ },
+ "jamboree": {
+  "lat": 41.37972,
+  "lon": 2.17524
+ },
+ "jfo-ostrava": {
+  "lat": 49.83103,
+  "lon": 18.2732
+ },
+ "johvi-kontserdimaja": {
+  "lat": 59.35389,
+  "lon": 27.42298
+ },
+ "kammerorchester-basel": {
+  "approx": true,
+  "lat": 47.55811,
+  "lon": 7.58783
+ },
+ "kauno-filharmonija": {
+  "lat": 54.89894,
+  "lon": 23.90557
+ },
+ "kilden": {
+  "lat": 58.13921,
+  "lon": 7.99709
+ },
+ "klaipedos-koncertu-sale": {
+  "lat": 55.71732,
+  "lon": 21.13044
+ },
+ "kodaly-kozpont": {
+  "lat": 46.07528,
+  "lon": 18.24463
+ },
+ "koelner-philharmonie": {
+  "lat": 50.94062,
+  "lon": 6.96082
+ },
+ "koncertzale-cesis": {
+  "lat": 57.31348,
+  "lon": 25.2765
+ },
+ "koningin-elisabethzaal": {
+  "lat": 51.21818,
+  "lon": 4.4224
+ },
+ "konserthuset-stockholm": {
+  "lat": 59.33506,
+  "lon": 18.06318
+ },
+ "konzerthalle-bad-salzuflen": {
+  "lat": 52.08708,
+  "lon": 8.7497
+ },
+ "konzerthalle-bamberg": {
+  "lat": 49.89635,
+  "lon": 10.88048
+ },
+ "konzerthaus-berlin": {
+  "lat": 52.51354,
+  "lon": 13.39186
+ },
+ "konzerthaus-dortmund": {
+  "lat": 51.51627,
+  "lon": 7.46658
+ },
+ "konzerthaus-freiburg": {
+  "lat": 47.99572,
+  "lon": 7.84242
+ },
+ "konzerthaus-kiel": {
+  "lat": 54.32369,
+  "lon": 10.14313
+ },
+ "konzerthaus-klagenfurt": {
+  "lat": 46.62103,
+  "lon": 14.31365
+ },
+ "konzerthaus-wien": {
+  "lat": 48.20065,
+  "lon": 16.37761
+ },
+ "korundi": {
+  "lat": 66.50101,
+  "lon": 25.71823
+ },
+ "kotkan-konserttitalo": {
+  "lat": 60.46291,
+  "lon": 26.93751
+ },
+ "kuopion-musiikkikeskus": {
+  "lat": 62.88828,
+  "lon": 27.67888
+ },
+ "kurhaus-wiesbaden": {
+  "lat": 50.08478,
+  "lon": 8.24759
+ },
+ "kursaal": {
+  "lat": 43.31637,
+  "lon": -1.97263
+ },
+ "la-seine-musicale": {
+  "lat": 48.82597,
+  "lon": 2.22983
+ },
+ "landestheater-innsbruck": {
+  "lat": 47.26966,
+  "lon": 11.39666
+ },
+ "liederhalle-stuttgart": {
+  "lat": 48.77912,
+  "lon": 9.16925
+ },
+ "lielais-dzintars": {
+  "lat": 56.51142,
+  "lon": 21.01057
+ },
+ "lighthouse-poole": {
+  "lat": 50.7187,
+  "lon": -1.97826
+ },
+ "lingotto-torino": {
+  "approx": true,
+  "lat": 45.06776,
+  "lon": 7.68249
+ },
+ "lisinski": {
+  "lat": 45.80111,
+  "lon": 15.98023
+ },
+ "liverpool-philharmonic": {
+  "approx": true,
+  "lat": 53.39334,
+  "lon": -2.91664
+ },
+ "lnf-vilnius": {
+  "lat": 54.67629,
+  "lon": 25.28776
+ },
+ "lnso-riga": {
+  "lat": 56.95546,
+  "lon": 24.10683
+ },
+ "lso-st-lukes": {
+  "lat": 51.52522,
+  "lon": -0.094
+ },
+ "luzerner-sinfonieorchester": {
+  "lat": 47.0503,
+  "lon": 8.31211
+ },
+ "lviv-philharmonic": {
+  "lat": 49.83766,
+  "lon": 24.03029
+ },
+ "lvso-vilnius": {
+  "approx": true,
+  "lat": 54.68705,
+  "lon": 25.28291
+ },
+ "maggio-concerti": {
+  "lat": 43.77888,
+  "lon": 11.23487
+ },
+ "malmo-live": {
+  "lat": 55.60735,
+  "lon": 12.99365
+ },
+ "malta-philharmonic": {
+  "approx": true,
+  "lat": 35.899,
+  "lon": 14.51366
+ },
+ "marians-jazzroom": {
+  "lat": 46.96102,
+  "lon": 7.43951
+ },
+ "megaron": {
+  "approx": true,
+  "lat": 37.97556,
+  "lon": 23.73483
+ },
+ "meistersingerhalle": {
+  "lat": 49.43729,
+  "lon": 11.10516
+ },
+ "mercatorhalle-duisburg": {
+  "lat": 51.43495,
+  "lon": 6.77087
+ },
+ "mfo-olomouc": {
+  "lat": 49.59543,
+  "lon": 17.24763
+ },
+ "mge-eindhoven": {
+  "lat": 51.43867,
+  "lon": 5.47968
+ },
+ "miguel-delibes": {
+  "lat": 41.64417,
+  "lon": -4.75597
+ },
+ "montpellier-corum": {
+  "lat": 43.61317,
+  "lon": 3.88216
+ },
+ "moods": {
+  "lat": 47.389,
+  "lon": 8.51835
+ },
+ "mozarteum": {
+  "lat": 47.80377,
+  "lon": 13.04154
+ },
+ "muk-luebeck": {
+  "lat": 53.86938,
+  "lon": 10.67805
+ },
+ "mupa-budapest": {
+  "lat": 47.46964,
+  "lon": 19.07163
+ },
+ "music-hall-aberdeen": {
+  "lat": 57.14536,
+  "lon": -2.10506
+ },
+ "musiikkitalo": {
+  "lat": 60.17379,
+  "lon": 24.93492
+ },
+ "musiikkitalo-fuuga": {
+  "lat": 60.44552,
+  "lon": 22.26198
+ },
+ "musikforum-bochum": {
+  "lat": 51.47752,
+  "lon": 7.21485
+ },
+ "musikkens-hus-aalborg": {
+  "lat": 57.04746,
+  "lon": 9.93292
+ },
+ "musikkollegium-winterthur": {
+  "lat": 47.49959,
+  "lon": 8.72407
+ },
+ "musikverein-graz": {
+  "lat": 47.06954,
+  "lon": 15.43775
+ },
+ "musikverein-wien": {
+  "lat": 48.20049,
+  "lon": 16.37273
+ },
+ "musiquecdf": {
+  "lat": 47.10171,
+  "lon": 6.82903
+ },
+ "muveszetek-haza-miskolc": {
+  "lat": 48.10185,
+  "lon": 20.78202
+ },
+ "muziekgebouw": {
+  "lat": 52.37827,
+  "lon": 4.91311
+ },
+ "nasjonal-jazzscene": {
+  "lat": 59.91411,
+  "lon": 10.73818
+ },
+ "nch-dublin": {
+  "lat": 53.33475,
+  "lon": -6.25908
+ },
+ "ndr-hannover": {
+  "lat": 52.36121,
+  "lon": 9.74187
+ },
+ "nfm-wroclaw": {
+  "lat": 51.10698,
+  "lon": 17.02654
+ },
+ "nordurlandahusid": {
+  "lat": 62.02205,
+  "lon": -6.78465
+ },
+ "norrkopings-symfoniorkester": {
+  "lat": 58.58804,
+  "lon": 16.18405
+ },
+ "norrlandsoperan": {
+  "lat": 63.82801,
+  "lon": 20.26896
+ },
+ "nospr-katowice": {
+  "lat": 50.2639,
+  "lon": 19.02867
+ },
+ "nrk-store-studio": {
+  "lat": 59.92182,
+  "lon": 10.7575
+ },
+ "ocl-lausanne": {
+  "approx": true,
+  "lat": 46.52183,
+  "lon": 6.6327
+ },
+ "odense-koncerthus": {
+  "lat": 55.39962,
+  "lon": 10.39238
+ },
+ "olavshallen": {
+  "lat": 63.43377,
+  "lon": 10.4034
+ },
+ "onct-toulouse": {
+  "lat": 43.6042,
+  "lon": 1.44403
+ },
+ "onl-lille": {
+  "lat": 50.63643,
+  "lon": 3.05983
+ },
+ "onpl-angers": {
+  "lat": 47.47423,
+  "lon": -0.54611
+ },
+ "onpl-nantes": {
+  "approx": true,
+  "lat": 47.21864,
+  "lon": -1.55414
+ },
+ "oper-graz-konzerte": {
+  "lat": 47.069,
+  "lon": 15.4457
+ },
+ "opera-budapest": {
+  "lat": 47.50287,
+  "lon": 19.05816
+ },
+ "opera-marseille-concerts": {
+  "lat": 43.29335,
+  "lon": 5.37588
+ },
+ "opera-nice-concerts": {
+  "lat": 43.6959,
+  "lon": 7.27088
+ },
+ "oprl-liege": {
+  "lat": 50.63521,
+  "lon": 5.57062
+ },
+ "orebro-konserthus": {
+  "lat": 59.27451,
+  "lon": 15.21323
+ },
+ "osg-coruna": {
+  "lat": 43.36315,
+  "lon": -8.41095
+ },
+ "osi-lugano": {
+  "lat": 45.99948,
+  "lon": 8.94808
+ },
+ "oslo-konserthus": {
+  "lat": 59.9131,
+  "lon": 10.72982
+ },
+ "ospa-oviedo": {
+  "lat": 43.35776,
+  "lon": -5.85099
+ },
+ "osr": {
+  "lat": 46.2014,
+  "lon": 6.14105
+ },
+ "palau-valencia": {
+  "lat": 39.46616,
+  "lon": -0.36044
+ },
+ "parnu-kontserdimaja": {
+  "lat": 58.38732,
+  "lon": 24.49984
+ },
+ "perth-concert-hall": {
+  "lat": 56.39802,
+  "lon": -3.4293
+ },
+ "philharmonie-de-paris": {
+  "lat": 48.89192,
+  "lon": 2.39414
+ },
+ "philharmonie-essen": {
+  "lat": 51.44538,
+  "lon": 7.00886
+ },
+ "philharmonie-haarlem": {
+  "lat": 52.38142,
+  "lon": 4.63917
+ },
+ "philharmonie-luxembourg": {
+  "lat": 49.61842,
+  "lon": 6.14245
+ },
+ "politeama-palermo": {
+  "lat": 38.1252,
+  "lon": 13.35678
+ },
+ "queens-hall-edinburgh": {
+  "lat": 55.9412,
+  "lon": -3.18184
+ },
+ "radio-france": {
+  "lat": 48.85248,
+  "lon": 2.27867
+ },
+ "rncm": {
+  "approx": true,
+  "lat": 53.44246,
+  "lon": -2.23245
+ },
+ "ross-sevilla": {
+  "lat": 37.38407,
+  "lon": -5.99667
+ },
+ "royal-albert-hall": {
+  "lat": 51.50101,
+  "lon": -0.17741
+ },
+ "royal-concert-hall-nottingham": {
+  "lat": 52.9557,
+  "lon": -1.15179
+ },
+ "rts-muzicka-produkcija": {
+  "approx": true,
+  "lat": 44.81533,
+  "lon": 20.44566
+ },
+ "rudolfinum": {
+  "lat": 50.08994,
+  "lon": 14.4155
+ },
+ "saffron-hall": {
+  "lat": 52.0175,
+  "lon": 0.23021
+ },
+ "sala-cu-orga": {
+  "lat": 47.0222,
+  "lon": 28.83497
+ },
+ "sala-radio": {
+  "lat": 44.44126,
+  "lon": 26.08385
+ },
+ "salle-cortot": {
+  "lat": 48.88416,
+  "lon": 2.3093
+ },
+ "salle-gaveau": {
+  "lat": 48.87351,
+  "lon": 2.31415
+ },
+ "salurinn": {
+  "lat": 64.11189,
+  "lon": -21.90897
+ },
+ "santa-cecilia": {
+  "lat": 41.92919,
+  "lon": 12.47513
+ },
+ "sarajevska-filharmonija": {
+  "approx": true,
+  "lat": 43.85707,
+  "lon": 18.41261
+ },
+ "scarlatti-napoli": {
+  "approx": true,
+  "lat": 40.83588,
+  "lon": 14.24877
+ },
+ "sfk-kosice": {
+  "lat": 48.71709,
+  "lon": 21.25425
+ },
+ "sheldonian": {
+  "lat": 51.75432,
+  "lon": -1.25502
+ },
+ "shmf": {
+  "approx": true,
+  "lat": 53.86644,
+  "lon": 10.68474
+ },
+ "sinfonia-lahti": {
+  "lat": 60.99503,
+  "lon": 25.65157
+ },
+ "sinfonieorchester-basel": {
+  "lat": 47.55361,
+  "lon": 7.59551
+ },
+ "sinfonietta-riga": {
+  "approx": true,
+  "lat": 56.9494,
+  "lon": 24.10518
+ },
+ "sko-zilina": {
+  "lat": 49.22256,
+  "lon": 18.73835
+ },
+ "slovenska-filharmonia": {
+  "lat": 48.14099,
+  "lon": 17.10991
+ },
+ "slovenska-filharmonija": {
+  "lat": 46.04952,
+  "lon": 14.50489
+ },
+ "sosr-bratislava": {
+  "lat": 48.15409,
+  "lon": 17.11384
+ },
+ "southbank-centre": {
+  "lat": 51.50578,
+  "lon": -0.11679
+ },
+ "spira-jonkoping": {
+  "lat": 57.77765,
+  "lon": 14.17178
+ },
+ "st-johns-smith-square": {
+  "lat": 51.49598,
+  "lon": -0.12705
+ },
+ "st-martin-in-the-fields": {
+  "lat": 51.50883,
+  "lon": -0.12668
+ },
+ "staatstheater-cottbus": {
+  "lat": 51.75754,
+  "lon": 14.32534
+ },
+ "staatstheater-darmstadt": {
+  "lat": 49.86829,
+  "lon": 8.64902
+ },
+ "staatstheater-wiesbaden": {
+  "lat": 50.08377,
+  "lon": 8.24597
+ },
+ "stadtcasino-basel": {
+  "lat": 47.55424,
+  "lon": 7.59003
+ },
+ "stadthalle-heidelberg": {
+  "lat": 49.4123,
+  "lon": 8.70019
+ },
+ "stavanger-konserthus": {
+  "lat": 58.97544,
+  "lon": 5.72282
+ },
+ "stoller-hall": {
+  "lat": 53.48722,
+  "lon": -2.24317
+ },
+ "stormen-bodo": {
+  "lat": 67.28311,
+  "lon": 14.37543
+ },
+ "styriarte-graz": {
+  "approx": true,
+  "lat": 47.07087,
+  "lon": 15.43828
+ },
+ "symphony-hall-birmingham": {
+  "lat": 52.47856,
+  "lon": -1.9101
+ },
+ "tampere-talo": {
+  "lat": 61.49589,
+  "lon": 23.78236
+ },
+ "tch-thessaloniki": {
+  "lat": 40.59744,
+  "lon": 22.94907
+ },
+ "teatro-monumental": {
+  "lat": 40.4126,
+  "lon": -3.69911
+ },
+ "theatre-champs-elysees": {
+  "lat": 48.86582,
+  "lon": 2.3029
+ },
+ "tivolivredenburg": {
+  "lat": 52.09245,
+  "lon": 5.11277
+ },
+ "tonhalle-duesseldorf": {
+  "lat": 51.23216,
+  "lon": 6.77254
+ },
+ "tonhalle-stgallen": {
+  "lat": 47.42766,
+  "lon": 9.37985
+ },
+ "tonhalle-zuerich": {
+  "lat": 47.36609,
+  "lon": 8.53786
+ },
+ "toonzaal": {
+  "lat": 51.68592,
+  "lon": 5.3036
+ },
+ "tsso": {
+  "lat": 40.62767,
+  "lon": 22.947
+ },
+ "uch-limerick": {
+  "lat": 52.67423,
+  "lon": -8.57374
+ },
+ "ulster-hall": {
+  "lat": 54.59462,
+  "lon": -5.93052
+ },
+ "usher-hall": {
+  "lat": 55.94726,
+  "lon": -3.20493
+ },
+ "vanemuise-kontserdimaja": {
+  "lat": 58.37658,
+  "lon": 26.72365
+ },
+ "vara-konserthus": {
+  "lat": 58.26588,
+  "lon": 12.96619
+ },
+ "vasteras-konserthus": {
+  "lat": 59.60904,
+  "lon": 16.54965
+ },
+ "verbier-festival": {
+  "lat": 46.09949,
+  "lon": 7.21814
+ },
+ "vortex-jazz": {
+  "lat": 51.54876,
+  "lon": -0.07664
+ },
+ "wdr-sinfonieorchester": {
+  "approx": true,
+  "lat": 50.93836,
+  "lon": 6.95997
+ },
+ "west-road": {
+  "lat": 52.2024,
+  "lon": 0.1073
+ },
+ "wigmore-hall": {
+  "lat": 51.51689,
+  "lon": -0.14833
+ },
+ "zko": {
+  "approx": true,
+  "lat": 47.37445,
+  "lon": 8.54104
+ }
+}

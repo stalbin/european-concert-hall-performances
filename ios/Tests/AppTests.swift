@@ -23,6 +23,21 @@ final class TrialPolicyTests: XCTestCase {
         XCTAssertEqual(at(400), .locked)
     }
 
+    func testDaysLeftCountsDown() {
+        func left(_ d: Double) -> Int { TrialPolicy.daysLeft(firstOpenMs: start, nowMs: start + Int64(d * day)) }
+        XCTAssertEqual(left(0), 3)
+        XCTAssertEqual(left(1.5), 2)
+        XCTAssertEqual(left(2.5), 1)
+        XCTAssertEqual(left(3), 0)
+        XCTAssertEqual(left(50), 0)
+    }
+
+    @MainActor func testTrialProducts() {
+        XCTAssertTrue(Shop.isTrial("eu_concerts_3_day_trial"))
+        XCTAssertTrue(Shop.isTrial("eu_concerts_trial_14_days"))
+        XCTAssertFalse(Shop.isTrial(Shop.unlockID))
+    }
+
     func testPurchaseUnlocksAlways() {
         XCTAssertEqual(at(3, purchased: true), .unlocked)
         XCTAssertEqual(at(100, purchased: true), .unlocked)

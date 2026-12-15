@@ -1,6 +1,7 @@
 package se.operaappen.app.ui
 
 import android.app.Application
+import android.location.Location
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Dispatchers
@@ -12,7 +13,12 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import se.operaappen.app.data.Favorites
 import se.operaappen.app.data.FilterPrefs
+import se.operaappen.app.data.NEAR_KM
+import se.operaappen.app.data.PhoneLocation
+import se.operaappen.app.data.km
+import se.operaappen.app.widget.OperaWidget
 import se.operaappen.app.data.toLatin
 import se.operaappen.app.data.Performance
 import se.operaappen.app.data.Repository
@@ -41,12 +47,26 @@ data class UiState(
     val filteringFrom: String? = null,
     /** Orter som finns i datan, för förslag under ortsrutan. */
     val knownCities: List<String> = emptyList(),
+    /** "Nära mig": bara konserter i hus inom NEAR_KM från positionen (ersätter ortfiltret medan det är på) */
+    val near: Location? = null,
+    val locating: Boolean = false,
+    val locationDenied: Boolean = false,
 ) {
     /** Valt "från"-datum, eller null för "från idag" (som då räknas i varje hus egen tidszon, se filter). */
     val startDate: LocalDate?
         get() = fromDate?.takeIf { it.isAfter(LocalDate.now()) }
 
     val filterCount: Int get() = selectedHouses.size + selectedGenres.size
+
+    val hasFilters: Boolean
+        get() = filterCount > 0 || query.isNotBlank() || city.isNotBlank() || fromDate != null || near != null
+
+    /** Avstånd från positionen (Nära mig, eller `from`) till konsertens hus. */
+    fun distance(p: Performance, from: Location? = near): Double? {
+        val l = from ?: return null
+        val h = schedule?.houseById?.get(p.houseId) ?: return null
+        return if (p.atHouse(h)) h.km(l) else null
+    }
 }
 
 /**
@@ -82,7 +102,8 @@ private class SearchIndex(s: Schedule) {
         val fallbackToday = LocalDate.now()
         val q = st.query.trim().lowercase()
         val c = st.city.trim()
-        val wanted = if (c.isEmpty()) emptyList() else cityNames(c)
+        val wanted = if (c.isEmpty() || st.near != null) emptyList() else cityNames(c)
+        val nearHouses = st.near?.let { n -> s.houses.filter { (it.km(n) ?: Double.MAX_VALUE) <= NEAR_KM }.map { it.id }.toSet() }
         fun hitCity(p: Performance): Boolean {
             val t = city[p.id].orEmpty()
             if (wanted.any { t.contains(it) }) return true
@@ -94,7 +115,8 @@ private class SearchIndex(s: Schedule) {
             !p.date.isBefore(start ?: houseToday[p.houseId] ?: fallbackToday) &&
                 (st.selectedHouses.isEmpty() || p.houseId in st.selectedHouses) &&
                 (st.selectedGenres.isEmpty() || p.genre in st.selectedGenres) &&
-                (c.isEmpty() || hitCity(p)) &&
+                (c.isEmpty() || st.near != null || hitCity(p)) &&
+                (nearHouses == null || (p.houseId in nearHouses && s.houseById[p.houseId]?.let { p.atHouse(it) } == true)) &&
                 (q.isEmpty() || text[p.id].orEmpty().contains(q))
         }
     }
@@ -165,6 +187,8 @@ internal fun String.foldAccents(): String =
 class OperaViewModel(app: Application) : AndroidViewModel(app) {
     private val repo = Repository(app)
     private val prefs = FilterPrefs(app)
+    val favorites = Favorites.get(app)
+    private val lang get() = getApplication<Application>().resources.configuration.locales[0]?.language ?: "en"
 
     private val _state = MutableStateFlow(
         UiState(selectedHouses = prefs.houses, selectedGenres = prefs.genres, city = prefs.city)
@@ -216,6 +240,8 @@ class OperaViewModel(app: Application) : AndroidViewModel(app) {
                 launch { runCatching { repo.refreshTexts() }.onSuccess { t -> _state.update { it.copy(texts = t) } } }
                 _state.update { it.copy(schedule = fresh, error = null) }
                 recompute()
+                favorites.update(fresh, lang)
+                OperaWidget.refresh(getApplication())
             } catch (e: Exception) {
                 _state.update {
                     it.copy(error = if (it.schedule == null) LoadError.NO_DATA else LoadError.OFFLINE)
@@ -233,6 +259,7 @@ class OperaViewModel(app: Application) : AndroidViewModel(app) {
             it.copy(selectedHouses = s)
         }
         recompute("houses")
+        OperaWidget.refresh(getApplication())
     }
 
     /** Välj eller avmarkera alla hus i ett land på en gång. */
@@ -243,6 +270,7 @@ class OperaViewModel(app: Application) : AndroidViewModel(app) {
             it.copy(selectedHouses = s)
         }
         recompute("houses")
+        OperaWidget.refresh(getApplication())
     }
 
     fun toggleGenre(g: String) {
@@ -256,7 +284,10 @@ class OperaViewModel(app: Application) : AndroidViewModel(app) {
 
     fun clearFilters() {
         prefs.houses = emptySet(); prefs.genres = emptySet(); prefs.city = ""
-        _state.update { it.copy(selectedHouses = emptySet(), selectedGenres = emptySet(), city = "", fromDate = null, query = "") }
+        _state.update {
+            it.copy(selectedHouses = emptySet(), selectedGenres = emptySet(), city = "", fromDate = null, query = "", near = null)
+        }
+        OperaWidget.refresh(getApplication())
         recompute("all")
     }
 
@@ -276,6 +307,27 @@ class OperaViewModel(app: Application) : AndroidViewModel(app) {
         _state.update { it.copy(fromDate = d?.takeIf { day -> day.isAfter(LocalDate.now()) }) }
         recompute("date")
     }
+
+    /** Nära mig av/på. `allowed` = användaren har gett appen tillgång till positionen. */
+    fun toggleNear(allowed: Boolean) {
+        if (_state.value.near != null || _state.value.locating) {
+            _state.update { it.copy(near = null, locating = false) }
+            recompute("near")
+            return
+        }
+        if (!allowed) {
+            _state.update { it.copy(locationDenied = true) }
+            return
+        }
+        _state.update { it.copy(locating = true, locationDenied = false) }
+        viewModelScope.launch {
+            val l = PhoneLocation.current(getApplication())
+            _state.update { it.copy(near = l, locating = false, locationDenied = l == null && it.locationDenied) }
+            recompute("near")
+        }
+    }
+
+    fun setLocationDenied() = _state.update { it.copy(locationDenied = true, locating = false) }
 
     fun dismissError() = _state.update { it.copy(error = null) }
 

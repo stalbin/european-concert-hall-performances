@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skapad av gen_strings_features.py; ändra där. -->
+<resources>
+    <string name="tab_list">Konserter</string>
+    <string name="tab_map">Karta</string>
+    <string name="tab_saved">Sparade</string>
+    <string name="near_me">Nära mig</string>
+    <string name="locating">Söker …</string>
+    <string name="location_denied">Appen har inte tillgång till din position. Det kan ändras i telefonens inställningar.</string>
+    <string name="within_km">%1$s inom %2$d km</string>
+    <string name="save">Spara och påminn mig</string>
+    <string name="unsave">Ta bort ur sparade</string>
+    <string name="saved_upcoming">Kommande</string>
+    <string name="saved_past">Tidigare</string>
+    <string name="saved_clear_past">Rensa</string>
+    <string name="saved_empty_title">Inga sparade konserter</string>
+    <string name="saved_empty_text">Spara konserter du vill höra med stjärnan, så samlas de här och du får en påminnelse innan de börjar.</string>
+    <string name="saved_help">Tryck på stjärnan på en konsert för att spara den. Påminnelsen kommer som en notis i telefonen.</string>
+    <string name="reminder">Påminnelse</string>
+    <string name="reminder_off">Ingen påminnelse</string>
+    <string name="reminder_evening">Kvällen före (kl. 18)</string>
+    <string name="reminder_two_hours">Två timmar före</string>
+    <string name="reminder_both">Kvällen före och två timmar före</string>
+    <string name="reminder_tomorrow">I morgon</string>
+    <string name="reminder_tomorrow_at">I morgon kl. %1$s</string>
+    <string name="reminder_starts_at">Börjar kl. %1$s · %2$s</string>
+    <string name="reminder_channel">Påminnelser</string>
+    <string name="notifications_off">Notiser är avstängda för appen. Öppna inställningar</string>
+    <string name="remove">Ta bort</string>
+    <string name="map_none">Inga konserter med plats på kartan</string>
+    <string name="map_houses">Konserthus på kartan: %1$d</string>
+    <string name="map_approx">Platsen är ungefärlig (orten %1$s).</string>
+    <string name="about_features">Spara konserter med stjärnan så får du en påminnelse innan de börjar. Kartan visar var konserthusen ligger, och Nära mig visar konserter inom 50 km. Din position används bara i telefonen och sparas eller skickas inte.</string>
+    <string name="about_osm">Kartdata: © OpenStreetMaps bidragsgivare (ODbL)</string>
+    <string name="widget_next">Närmaste konserter</string>
+    <string name="widget_saved">Sparade konserter</string>
+    <string name="widget_none">Inga kommande konserter</string>
+    <string name="widget_description">De närmaste konserterna i ett land du väljer.</string>
+    <string name="widget_country">Land</string>
+</resources>

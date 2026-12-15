@@ -1,8 +1,53 @@
 import SwiftUI
 
 /// Huvudskärmen: sök, ort, datum, filter och listan med föreställningar per dag.
+/// Appens tre flikar: listan, kartan och sparade föreställningar.
+struct MainTabs: View {
+    @Environment(AppModel.self) private var model
+    @State private var location = LocationProvider()
+    @State private var favorites = Favorites()
+    /// Skärmbilder till App Store: `-tab map` eller `-tab saved` öppnar fliken direkt
+    @State private var tab = screenshotSetting("tab") ?? "list"
+
+    var body: some View {
+        TabView(selection: $tab) {
+            ContentView()
+                .tabItem { Label(L("tab_list"), systemImage: "music.note.list") }
+                .tag("list")
+            MapTab()
+                .tabItem { Label(L("tab_map"), systemImage: "map") }
+                .tag("map")
+            SavedTab()
+                .tabItem { Label(L("tab_saved"), systemImage: "star") }
+                .badge(favorites.upcoming.count)
+                .tag("saved")
+        }
+        .tint(Color.appPrimary)
+        .environment(location)
+        .environment(favorites)
+        .task(id: model.schedule?.generated) {
+            guard let s = model.schedule else { return }
+            favorites.screenshotFill(from: s)
+            favorites.update(from: s)
+            if screenshotMode && screenshotSetting("shotNear") != nil && model.near == nil { model.setNear(location.location) }
+        }
+        // Nära mig: när positionen kommer slås filtret på
+        .onChange(of: location.location) {
+            if model.nearRequested, let l = location.location { model.setNear(l) }
+        }
+        .onChange(of: location.denied) { if location.denied { model.nearRequested = false } }
+        // Tryck på en påminnelse: fliken Sparade
+        .onReceive(NotificationCenter.default.publisher(for: .openSavedTab)) { _ in tab = "saved" }
+    }
+}
+
+extension Notification.Name {
+    static let openSavedTab = Notification.Name("openSavedTab")
+}
+
 struct ContentView: View {
     @Environment(AppModel.self) private var model
+    @Environment(LocationProvider.self) private var location
     @Environment(\.openURL) private var openURL
     @State private var searchOpen = false
     @State private var showHouses = false
@@ -63,6 +108,8 @@ struct ContentView: View {
 
     @ViewBuilder private var content: some View {
         if let schedule = model.schedule {
+            // Provperiodens dygn kvar och Lås upp appen (inte på butiksbilderna)
+            if !screenshotMode || screenshotSetting("shot") == "unlock" { TrialBanner() }
             if searchOpen {
                 RoundField(icon: "magnifyingglass", placeholder: L("search_placeholder"),
                            text: Binding(get: { model.query }, set: { model.setQuery($0) }),
@@ -70,9 +117,14 @@ struct ContentView: View {
                            focused: $focused)
                     .padding(.horizontal, 16).padding(.top, 12)
             }
-            cityDateRow
+            if model.near == nil { cityDateRow }
             suggestions
             filterRow(schedule)
+            if location.denied && model.nearRequested {
+                Text(L("location_denied"))
+                    .font(.caption2).foregroundStyle(Color.appDim)
+                    .padding(.horizontal, 16).padding(.bottom, 4)
+            }
             PerformanceList(schedule: schedule, onOpen: openPerformance, addToCalendar: { calendarFor = $0 })
         } else if model.loading {
             Spacer()
@@ -161,6 +213,8 @@ struct ContentView: View {
         }
         return ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 8) {
+                Chip(text: location.locating && model.nearRequested ? L("locating") : L("near_me"),
+                     selected: model.near != nil, busy: model.filtering && model.filteringFrom == "near") { toggleNear() }
                 Chip(text: houseLabel, selected: n > 0, trailingIcon: "chevron.down",
                      busy: model.filtering && model.filteringFrom == "houses") { showHouses = true }
                 ForEach(schedule.genres, id: \.self) { g in
@@ -172,15 +226,19 @@ struct ContentView: View {
         }
     }
 
-    /// Tryck på kortet: föreställningens egen sida (info), annars biljettsidan, annars husets webbplats.
-    /// Biljettknappen: biljettsidan i första hand.
+    private func toggleNear() {
+        if model.near != nil || model.nearRequested {
+            model.nearRequested = false
+            model.setNear(nil)
+        } else {
+            model.nearRequested = true
+            if let l = location.location { model.setNear(l) }
+            location.request()
+        }
+    }
+
     private func openPerformance(_ p: Performance, tickets: Bool) {
-        let info = p.url(for: appLang)
-        let web = model.schedule?.houseById[p.houseId]?.web ?? ""
-        let order = tickets ? [p.ticketUrl, info, web] : [info, p.ticketUrl, web]
-        guard let link = order.first(where: { !$0.isEmpty }) else { return }
-        let url = URL(string: link) ?? link.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed).flatMap { URL(string: $0) }
-        if let url { openURL(url) }
+        openLink(for: p, house: model.schedule?.houseById[p.houseId], tickets: tickets, openURL: openURL)
     }
 }
 

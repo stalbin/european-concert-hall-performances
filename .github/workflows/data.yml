@@ -46,6 +46,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data/forestallningar.json
           git add data/beskrivningar.json data/beskrivningar-cache.json 2>/dev/null || true
+          git add data/widget 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Inga ändringar."
           else

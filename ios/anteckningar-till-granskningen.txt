@@ -1,0 +1,41 @@
+Klistras in i App Store Connect → appen → versionen → App Review Information → Notes (och som svar i Resolution Center).
+Bifoga skärmbilderna kop/unlock-locked-en.png, kop/unlock-sheet-en.png och kop/trial-welcome-en.png från byggflödet
+(artefakten ios-screenshots). Kontrollera innan inskickning att köpet "3-day Trial" (eu_concerts_3_day_trial) finns, har
+priset 0 och är kopplat till versionen, och att det gamla "14-day Trial" inte längre skickas med.
+
+----------------------------------------------------------------------------------------------------
+
+Thank you for the review. Nothing in the app is hidden or switched on remotely, and the app behaves the same during
+review as for every user. Below is a complete description of how the trial and the purchase work, and where to find them.
+
+1. Trial period and purchase (Guideline 3.1.1)
+- The app has two non-consumable in-app purchases:
+  • "3-day Trial" (eu_concerts_3_day_trial), price 0, the time-based trial Apple describes in 3.1.1.
+  • "Unlock the app" (eu_concerts_unlock_app), a one-time purchase that unlocks the app permanently.
+  In the previous build the trial item was named "14-day Trial", although the trial in the app lasts three days. We have
+  corrected the name so it matches what the app does.
+- On first launch a welcome alert states the duration (three days), that the concert list is locked when the trial
+  ends until the app is bought, that nothing is charged automatically, and the one-time price. Its button starts the trial.
+- Throughout the trial, a row at the top of the list shows how many days are left ("The trial period ends in 3 days")
+  and opens the "Unlock the app" screen with the price, the Buy button and Restore purchase. The same screen is also
+  reachable from the info (i) button → "Unlock the app". So the purchase can be reviewed at any time, not only after
+  the trial has ended.
+- On the third day a reminder is shown when the app is opened. From the fourth day the app shows only the lock screen
+  with Buy and Restore purchase (attached screenshot unlock-locked-en.png), since a reviewer cannot wait three days.
+
+2. No hidden modes
+- The only launch arguments in the code (-screenshots) are compiled into the Debug build that our CI uses to take
+  App Store screenshots in the simulator. They are removed by #if DEBUG and do not exist in the Release build submitted
+  for review.
+- The app downloads one public data file (the concerts, updated nightly from the concert halls' own
+  websites). It contains only concerts; it does not switch features on or off.
+
+3. Features in this version
+- List of concerts at European concert halls, orchestras, jazz clubs and festivals, with search, city, date and genre filters.
+- Map tab with one marker per concert hall; "Near me" shows concerts within 50 km (location is used only on the
+  device and only after tapping Near me).
+- Saved concerts (star) with optional local reminders: the evening before and/or two hours before.
+- Home screen widget showing the next concerts in a country the user chooses.
+- Add a concert to the calendar; open the concert hall's page for tickets.
+
+Contact: Clara Verba Kultur – claraverba.com

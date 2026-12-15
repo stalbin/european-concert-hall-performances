@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skapad av gen_strings_features.py; ändra där. -->
+<resources>
+    <string name="tab_list">Koncerty</string>
+    <string name="tab_map">Mapa</string>
+    <string name="tab_saved">Uložené</string>
+    <string name="near_me">V okolí</string>
+    <string name="locating">Zjišťuji polohu …</string>
+    <string name="location_denied">Aplikace nemá přístup k vaší poloze. Můžete to změnit v nastavení telefonu.</string>
+    <string name="within_km">%1$s do %2$d km</string>
+    <string name="save">Uložit a připomenout</string>
+    <string name="unsave">Odebrat z uložených</string>
+    <string name="saved_upcoming">Nadcházející</string>
+    <string name="saved_past">Dřívější</string>
+    <string name="saved_clear_past">Vymazat</string>
+    <string name="saved_empty_title">Žádné uložené koncerty</string>
+    <string name="saved_empty_text">Hvězdičkou si uložte koncerty, které chcete slyšet. Shromáždí se tady a před začátkem dostanete připomínku.</string>
+    <string name="saved_help">Klepnutím na hvězdičku u koncertu ho uložíte. Připomínka přijde jako oznámení v telefonu.</string>
+    <string name="reminder">Připomínka</string>
+    <string name="reminder_off">Bez připomínky</string>
+    <string name="reminder_evening">Večer předem (v 18:00)</string>
+    <string name="reminder_two_hours">Dvě hodiny předem</string>
+    <string name="reminder_both">Večer předem a dvě hodiny předem</string>
+    <string name="reminder_tomorrow">Zítra</string>
+    <string name="reminder_tomorrow_at">Zítra v %1$s</string>
+    <string name="reminder_starts_at">Začíná v %1$s · %2$s</string>
+    <string name="reminder_channel">Připomínky</string>
+    <string name="notifications_off">Oznámení jsou pro aplikaci vypnutá. Otevřít nastavení</string>
+    <string name="remove">Odebrat</string>
+    <string name="map_none">Žádné koncerty s místem na mapě</string>
+    <string name="map_houses">Koncertní sály na mapě: %1$d</string>
+    <string name="map_approx">Poloha je přibližná (město %1$s).</string>
+    <string name="about_features">Ukládejte koncerty hvězdičkou a před začátkem dostanete připomínku. Mapa ukazuje, kde jsou koncertní sály, a V okolí ukazuje koncerty do 50 km. Vaše poloha se používá jen v telefonu a neukládá se ani neodesílá.</string>
+    <string name="about_osm">Mapová data: © přispěvatelé OpenStreetMap (ODbL)</string>
+    <string name="widget_next">Nejbližší koncerty</string>
+    <string name="widget_saved">Uložené koncerty</string>
+    <string name="widget_none">Žádné nadcházející koncerty</string>
+    <string name="widget_description">Nejbližší koncerty ve zvolené zemi.</string>
+    <string name="widget_country">Země</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skapad av gen_strings_features.py; ändra där. -->
+<resources>
+    <string name="tab_list">Konserler</string>
+    <string name="tab_map">Harita</string>
+    <string name="tab_saved">Kaydedilenler</string>
+    <string name="near_me">Yakınımda</string>
+    <string name="locating">Konum bulunuyor …</string>
+    <string name="location_denied">Uygulamanın konumunuza erişimi yok. Bunu telefonun ayarlarından değiştirebilirsiniz.</string>
+    <string name="within_km">%2$d km içinde %1$s</string>
+    <string name="save">Kaydet ve hatırlat</string>
+    <string name="unsave">Kaydedilenlerden kaldır</string>
+    <string name="saved_upcoming">Yaklaşanlar</string>
+    <string name="saved_past">Geçmiş</string>
+    <string name="saved_clear_past">Temizle</string>
+    <string name="saved_empty_title">Kaydedilmiş konser yok</string>
+    <string name="saved_empty_text">Dinlemek istediğiniz konserleri yıldızla kaydedin. Burada toplanırlar ve başlamadan önce hatırlatma alırsınız.</string>
+    <string name="saved_help">Bir konseri kaydetmek için yıldızına dokunun. Hatırlatma telefona bildirim olarak gelir.</string>
+    <string name="reminder">Hatırlatma</string>
+    <string name="reminder_off">Hatırlatma yok</string>
+    <string name="reminder_evening">Önceki akşam (18.00)</string>
+    <string name="reminder_two_hours">İki saat önce</string>
+    <string name="reminder_both">Önceki akşam ve iki saat önce</string>
+    <string name="reminder_tomorrow">Yarın</string>
+    <string name="reminder_tomorrow_at">Yarın %1$s</string>
+    <string name="reminder_starts_at">Başlangıç %1$s · %2$s</string>
+    <string name="reminder_channel">Hatırlatmalar</string>
+    <string name="notifications_off">Uygulamanın bildirimleri kapalı. Ayarları aç</string>
+    <string name="remove">Kaldır</string>
+    <string name="map_none">Haritada konumu olan konser yok</string>
+    <string name="map_houses">Haritadaki konser salonları: %1$d</string>
+    <string name="map_approx">Konum yaklaşıktır (%1$s şehri).</string>
+    <string name="about_features">Konserleri yıldızla kaydedin, başlamadan önce hatırlatma alın. Harita konser salonlarının yerini gösterir, Yakınımda ise 50 km içindeki konserleri gösterir. Konumunuz yalnızca telefonda kullanılır; kaydedilmez ve gönderilmez.</string>
+    <string name="about_osm">Harita verileri: © OpenStreetMap katkıda bulunanlar (ODbL)</string>
+    <string name="widget_next">Sıradaki konserler</string>
+    <string name="widget_saved">Kaydedilen konserler</string>
+    <string name="widget_none">Yaklaşan konser yok</string>
+    <string name="widget_description">Seçtiğiniz bir ülkedeki sıradaki konserler.</string>
+    <string name="widget_country">Ülke</string>
+</resources>

@@ -9,6 +9,11 @@ struct PerformanceList: View {
     var body: some View {
         ScrollViewReader { proxy in
             List {
+                if model.near != nil && !model.groups.isEmpty {
+                    Text(L("within_km", P("n_performances", model.visibleCount), Int(nearKm)))
+                        .font(.caption).foregroundStyle(Color.appDim)
+                        .listRowSeparator(.hidden).listRowBackground(Color.clear)
+                }
                 if model.groups.isEmpty && !model.filtering {
                     VStack(spacing: 8) {
                         Text(L("nothing_matches")).font(.body)
@@ -24,7 +29,8 @@ struct PerformanceList: View {
                         ForEach(g.items) { p in
                             PerformanceCard(p: p, house: schedule.houseById[p.houseId],
                                             text: model.texts[p.url] ?? model.texts[p.url(for: appLang)],
-                                            onOpen: { onOpen(p, $0) }, onCalendar: { addToCalendar(p) })
+                                            onOpen: { onOpen(p, $0) }, onCalendar: { addToCalendar(p) },
+                                            distance: model.distance(p))
                                 .id(p.id)
                                 .listRowInsets(EdgeInsets(top: 4, leading: 12, bottom: 4, trailing: 12))
                                 .listRowSeparator(.hidden)
@@ -47,6 +53,14 @@ struct PerformanceList: View {
             }
         }
     }
+}
+
+/// "Idag", "Imorgon" eller "Lördag 20 december".
+func dayText(_ day: Day) -> String {
+    let today = Day.today()
+    if day == today { return L("today") }
+    if day == today.adding(days: 1) { return L("tomorrow") }
+    return capitalizedFirst(formatDay(day, patternKey: day.y != today.y ? "fmt_day_year" : "fmt_day"))
 }
 
 struct DayHeader: View {
@@ -80,6 +94,11 @@ struct PerformanceCard: View {
     let text: String?
     let onOpen: (Bool) -> Void
     let onCalendar: () -> Void
+    /// Avstånd från användarens position (km), visas när Nära mig är på
+    var distance: Double? = nil
+    /// Datumet på kortet (i listor som inte är grupperade per dag: kartan och sparade)
+    var showDate = false
+    @Environment(Favorites.self) private var favorites
     @State private var expanded = false
 
     var body: some View {
@@ -103,14 +122,36 @@ struct PerformanceCard: View {
             .frame(width: uses24h ? 52 : 72, alignment: .leading)
 
             VStack(alignment: .leading, spacing: 4) {
-                Text(title)
-                    .font(.headline.weight(.regular))
-                    .italic(cancelled)
-                    .foregroundStyle(cancelled ? Color.appDim : Color.primary)
-                    .lineLimit(2)
+                if showDate {
+                    Text(dayText(p.date)).font(.caption.weight(.semibold)).foregroundStyle(Color.appPrimary)
+                }
+                HStack(alignment: .top, spacing: 6) {
+                    Text(title)
+                        .font(.headline.weight(.regular))
+                        .italic(cancelled)
+                        .foregroundStyle(cancelled ? Color.appDim : Color.primary)
+                        .lineLimit(2)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                    let saved = favorites.contains(p)
+                    Button { favorites.toggle(p, house: house) } label: {
+                        Image(systemName: saved ? "star.fill" : "star")
+                            .foregroundStyle(saved ? Color.appPrimary : Color.appDim)
+                            .imageScale(.large)
+                            .frame(minWidth: 32, minHeight: 28)
+                    }
+                    .buttonStyle(.borderless)
+                    .accessibilityLabel(L(saved ? "unsave" : "save"))
+                }
                 let place = whereText(venue: venue)
-                if !place.isEmpty {
-                    Text(place).font(.subheadline).foregroundStyle(Color.appDim)
+                if !place.isEmpty || distance != nil {
+                    HStack(spacing: 6) {
+                        if !place.isEmpty { Text(place).font(.subheadline).foregroundStyle(Color.appDim) }
+                        if let distance {
+                            Label(distanceLabel(distance), systemImage: "location")
+                                .font(.caption).foregroundStyle(Color.appDim).labelStyle(.titleAndIcon)
+                                .fixedSize()
+                        }
+                    }
                 }
                 HStack(spacing: 6) {
                     Tag(text: genreLabel(p.genre), bg: .appSecondaryContainer, fg: .appOnSecondaryContainer)
@@ -309,6 +350,7 @@ struct AboutSheet: View {
     @Environment(AppModel.self) private var model
     @Environment(Shop.self) private var shop
     @Environment(\.dismiss) private var dismiss
+    @State private var showUnlock = false
 
     var body: some View {
         NavigationStack {
@@ -328,12 +370,14 @@ struct AboutSheet: View {
                     }
                     if !shop.purchased {
                         Divider()
+                        Button(L("unlock_title")) { showUnlock = true }.fontWeight(.semibold)
                         Button(L("restore_purchase")) { Task { await shop.restore() } }
                     }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(20)
             }
+            .sheet(isPresented: $showUnlock) { UnlockSheet() }
             .navigationTitle(L("about_title"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skapad av gen_strings_features.py; ändra där. -->
+<resources>
+    <string name="tab_list">Tónleikar</string>
+    <string name="tab_map">Kort</string>
+    <string name="tab_saved">Vistað</string>
+    <string name="near_me">Nálægt mér</string>
+    <string name="locating">Finn staðsetningu …</string>
+    <string name="location_denied">Appið hefur ekki aðgang að staðsetningu þinni. Þú getur breytt því í stillingum símans.</string>
+    <string name="within_km">%1$s innan %2$d km</string>
+    <string name="save">Vista og minna mig á</string>
+    <string name="unsave">Fjarlægja úr vistuðu</string>
+    <string name="saved_upcoming">Framundan</string>
+    <string name="saved_past">Áður</string>
+    <string name="saved_clear_past">Hreinsa</string>
+    <string name="saved_empty_title">Engir vistaðir tónleikar</string>
+    <string name="saved_empty_text">Vistaðu tónleikana sem þú vilt heyra með stjörnunni. Þeim er safnað hér og þú færð áminningu áður en þeir hefjast.</string>
+    <string name="saved_help">Ýttu á stjörnuna við tónleika til að vista þá. Áminningin kemur sem tilkynning í símann.</string>
+    <string name="reminder">Áminning</string>
+    <string name="reminder_off">Engin áminning</string>
+    <string name="reminder_evening">Kvöldið áður (kl. 18)</string>
+    <string name="reminder_two_hours">Tveimur tímum áður</string>
+    <string name="reminder_both">Kvöldið áður og tveimur tímum áður</string>
+    <string name="reminder_tomorrow">Á morgun</string>
+    <string name="reminder_tomorrow_at">Á morgun kl. %1$s</string>
+    <string name="reminder_starts_at">Hefjast kl. %1$s · %2$s</string>
+    <string name="reminder_channel">Áminningar</string>
+    <string name="notifications_off">Slökkt er á tilkynningum fyrir appið. Opna stillingar</string>
+    <string name="remove">Fjarlægja</string>
+    <string name="map_none">Engir tónleikar með staðsetningu á kortinu</string>
+    <string name="map_houses">Tónlistarhús á kortinu: %1$d</string>
+    <string name="map_approx">Staðsetningin er áætluð (borgin %1$s).</string>
+    <string name="about_features">Vistaðu tónleika með stjörnunni og þú færð áminningu áður en þeir hefjast. Kortið sýnir hvar tónlistarhúsin eru og Nálægt mér sýnir tónleika innan 50 km. Staðsetningin þín er aðeins notuð í símanum og er hvorki vistuð né send.</string>
+    <string name="about_osm">Kortagögn: © OpenStreetMap-framlagsaðilar (ODbL)</string>
+    <string name="widget_next">Næstu tónleikar</string>
+    <string name="widget_saved">Vistaðir tónleikar</string>
+    <string name="widget_none">Engir væntanlegir tónleikar</string>
+    <string name="widget_description">Næstu tónleikar í landi sem þú velur.</string>
+    <string name="widget_country">Land</string>
+</resources>

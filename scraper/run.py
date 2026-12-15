@@ -71,6 +71,40 @@ def ticket_key(p: dict) -> str | None:
 OUT = Path(__file__).resolve().parent.parent / "data" / "forestallningar.json"
 
 
+COORDS = Path(__file__).resolve().parent.parent / "data" / "hus-koordinater.json"
+WIDGET_DIR = Path(__file__).resolve().parent.parent / "data" / "widget"
+
+
+def load_coords() -> dict:
+    """Husens positioner (byggs av geocode_houses.py, frågar inte nätet)."""
+    try:
+        return json.loads(COORDS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def write_widget_files(perfs: list[dict], houses: list[dict], generated: str) -> None:
+    """Små filer för iPhone-appens widget: de 25 närmaste konserterna per land (data/widget/<land>.json),
+    så att widgeten bara hämtar några kB i stället för hela datafilen."""
+    WIDGET_DIR.mkdir(parents=True, exist_ok=True)
+    by_id = {h["id"]: h for h in houses}
+    groups: dict[str, list[dict]] = {}
+    for p in perfs:  # redan sorterade på datum och tid
+        h = by_id.get(p["house"])
+        if not h:
+            continue
+        rows = groups.setdefault(h["country"], [])
+        if len(rows) < 25:
+            rows.append({k: v for k, v in {
+                "id": p["id"], "title": p["title"], "date": p["date"], "time": p.get("time") or "",
+                "house": h["name"], "city": p.get("city") or h["city"], "genre": p.get("genre", ""), "tz": h["tz"],
+            }.items() if v})
+    for c in set(groups) | {f.stem for f in WIDGET_DIR.glob("*.json")}:
+        (WIDGET_DIR / f"{c}.json").write_text(
+            json.dumps({"generated": generated, "events": groups.get(c, [])}, ensure_ascii=False, separators=(",", ":")),
+            encoding="utf-8")
+
+
 def load_previous() -> dict:
     try:
         return json.loads(OUT.read_text(encoding="utf-8"))
@@ -143,6 +177,7 @@ def main(only: list[str] | None = None) -> int:
     all_perfs: list[dict] = []
     seen_tickets: set[str] = set()
     house_meta = []
+    coords = load_coords()
     for h in HOUSES:
         hid = h["id"]
         perfs, status, error = results.get(hid, ([], "ok", ""))
@@ -160,6 +195,8 @@ def main(only: list[str] | None = None) -> int:
         meta = {**h, "count": len(uniq), "status": status, "error": error}
         if hid in LATIN_NAMES:  # namn på latinska bokstäver + originalet under husets språkkod
             meta["names"] = {"en": LATIN_NAMES[hid], NAME_LANG_BY_COUNTRY.get(h["country"], "xx"): h["name"]}
+        if hid in coords:  # position för appens karta och "Nära mig" (approx = ortens, inte husets)
+            meta.update(coords[hid])
         house_meta.append(meta)
 
     all_perfs.sort(key=lambda p: (p["date"], p["time"] or "99:99", p["house"], p["title"]))
@@ -173,6 +210,7 @@ def main(only: list[str] | None = None) -> int:
         "performances": all_perfs,
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
+    write_widget_files(all_perfs, house_meta, data["generated"])
     OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"\nTotalt {len(all_perfs)} föreställningar -> {OUT}")
     # Misslyckas bara om allt gick fel, så att en enskild trasig sida inte stoppar uppdateringen

@@ -28,7 +28,7 @@ android {
         minSdk = 26
         targetSdk = 36
         versionCode = (System.getenv("VERSION_CODE") ?: "1").toInt()
-        versionName = "1.0"
+        versionName = "1.1"
         buildConfigField("String", "DATA_URL", "\"$dataUrl\"")
     }
 
@@ -88,5 +88,8 @@ dependencies {
     // Engångsköpet (Google Play kräver version 8 eller senare)
     implementation("com.android.billingclient:billing:8.0.0")
 
+    // Kartan (MapLibre med kartbilder från OpenFreeMap, utan nyckel) och widgeten för hemskärmen
+    implementation("org.maplibre.gl:android-sdk:13.8.0")
+    implementation("androidx.glance:glance-appwidget:1.1.1")
     testImplementation("junit:junit:4.13.2")
 }

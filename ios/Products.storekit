@@ -18,10 +18,10 @@
       "familyShareable" : false,
       "internalID" : "6739000002",
       "localizations" : [
-        { "description" : "Two weeks to try the app before buying it.", "displayName" : "14-day Trial", "locale" : "en_US" }
+        { "description" : "Three days to try the app before buying it.", "displayName" : "3-day Trial", "locale" : "en_US" }
       ],
-      "productID" : "eu_concerts_trial_14_days",
-      "referenceName" : "14-day Trial",
+      "productID" : "eu_concerts_3_day_trial",
+      "referenceName" : "3-day Trial",
       "type" : "NonConsumable"
     }
   ],

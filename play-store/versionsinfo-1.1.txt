@@ -1,0 +1,18 @@
+Versionsinformation för version 1.1 (Google Play → Produktionsversion → Nyheter i den här versionen).
+Under 500 tecken per språk. Språk utan egen text får den engelska.
+
+<en-GB>
+New in this version:
+• Map tab with all the concert halls
+• Near me: concerts within 50 km (your location stays on the phone)
+• Save concerts with the star and get a reminder the evening before or two hours before
+• Home screen widget with your saved concerts or the next ones at your chosen concert halls
+</en-GB>
+
+<sv-SE>
+Nytt i den här versionen:
+• Fliken Karta med alla konserthus
+• Nära mig: konserter inom 50 km (positionen stannar i telefonen)
+• Spara konserter med stjärnan och få en påminnelse kvällen före eller två timmar före
+• Widget för hemskärmen med dina sparade konserter eller de närmaste på de konserthus du valt
+</sv-SE>

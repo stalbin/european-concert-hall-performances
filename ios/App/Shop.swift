@@ -4,14 +4,17 @@ import StoreKit
 
 /// Engångsköpet via App Store (StoreKit 2). Produkterna skapas i App Store Connect under appen → Köp inom appen:
 ///  - `eu_concerts_unlock_app`: icke förbrukningsbar, priset sätts där (ca 1 € plus moms)
-///  - `eu_concerts_trial_14_days`: icke förbrukningsbar med priset 0, namn "14-day Trial". Så vill Apple att en tidsbegränsad
-///    provperiod för en app med engångsköp ska se ut (App Review Guidelines 3.1.1). Appen fungerar även utan den.
+///  - `eu_concerts_3_day_trial`: icke förbrukningsbar med priset 0, namn "3-day Trial". Så vill Apple att en tidsbegränsad
+///    provperiod för en app med engångsköp ska se ut (App Review Guidelines 3.1.1). Namnet ska stämma med provperiodens
+///    längd i appen (tre dygn). Den äldre `eu_concerts_trial_14_days` räknas fortfarande om någon redan har den.
 @MainActor
 @Observable
 final class Shop {
     // Produkt-id:n är unika för hela utvecklarkontot i App Store, därför prefixet (eu_concerts_): unlock_app används av Arena.
     static let unlockID = "eu_concerts_unlock_app"
-    static let trialID = "eu_concerts_trial_14_days"
+    static let trialID = "eu_concerts_3_day_trial"
+    static let oldTrialID = "eu_concerts_trial_14_days"
+    static func isTrial(_ id: String) -> Bool { id == trialID || id == oldTrialID }
 
     enum Message { case thanks, pending, unavailable, nothingToRestore }
 
@@ -23,6 +26,8 @@ final class Shop {
         price ?? (screenshotMode ? screenshotSetting("shotPrice") : nil)
     }
     private(set) var trialAvailable = false
+    /// Dygn kvar av provperioden; visas i listan och på sidan Lås upp appen.
+    private(set) var daysLeft: Int
     var message: Message?
 
     private let store: TrialStore
@@ -33,6 +38,7 @@ final class Shop {
     init(store: TrialStore) {
         self.store = store
         purchased = store.purchased
+        daysLeft = store.daysLeft()
         updates = Task { [weak self] in
             for await result in Transaction.updates {
                 await self?.handle(result, fromPurchase: false)
@@ -52,8 +58,9 @@ final class Shop {
         for await result in Transaction.currentEntitlements {
             guard case .verified(let t) = result, t.revocationDate == nil else { continue }
             if t.productID == Shop.unlockID { owned = true }
-            if t.productID == Shop.trialID { store.adoptStart(Int64(t.originalPurchaseDate.timeIntervalSince1970 * 1000)) }
+            if Shop.isTrial(t.productID) { store.adoptStart(Int64(t.originalPurchaseDate.timeIntervalSince1970 * 1000)) }
         }
+        daysLeft = store.daysLeft()
         // Inget giltigt köp hos App Store (t.ex. återbetalt): appen räknas som oköpt igen.
         setPurchased(owned)
     }
@@ -99,7 +106,7 @@ final class Shop {
             } else {
                 setPurchased(false)
             }
-        } else if t.productID == Shop.trialID {
+        } else if Shop.isTrial(t.productID) {
             store.adoptStart(Int64(t.originalPurchaseDate.timeIntervalSince1970 * 1000))
         }
         await t.finish()

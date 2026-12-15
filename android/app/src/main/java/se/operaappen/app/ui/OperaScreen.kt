@@ -1,6 +1,29 @@
 package se.operaappen.app.ui
 
+import android.Manifest
 import android.content.ActivityNotFoundException
+import android.os.Build
+import android.provider.Settings
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.Box
+import androidx.compose.material.icons.automirrored.filled.List
+import androidx.compose.material.icons.filled.LocationOn
+import androidx.compose.material.icons.filled.Star
+import androidx.compose.material3.Badge
+import androidx.compose.material3.BadgedBox
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.style.TextAlign
+import se.operaappen.app.data.Favorites
+import se.operaappen.app.data.NEAR_KM
+import se.operaappen.app.data.PhoneLocation
+import se.operaappen.app.data.ReminderChoice
+import se.operaappen.app.data.SavedPerformance
+import se.operaappen.app.data.distanceLabel
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -109,9 +132,13 @@ private fun updatedFmt(l: Locale) = DateTimeFormatter.ofLocalizedDateTime(Format
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
 @Composable
-fun OperaScreen(vm: OperaViewModel) {
+fun OperaScreen(vm: OperaViewModel, initialTab: String = "list") {
     val state by vm.state.collectAsStateWithLifecycle()
     val context = LocalContext.current
+    val saved by vm.favorites.items.collectAsStateWithLifecycle()
+    val reminder by vm.favorites.reminder.collectAsStateWithLifecycle()
+    var tab by rememberSaveable { mutableStateOf(initialTab) }
+    LaunchedEffect(initialTab) { tab = initialTab }
     val snackbar = remember { SnackbarHostState() }
     var showHouses by rememberSaveable { mutableStateOf(false) }
     var showAbout by rememberSaveable { mutableStateOf(false) }
@@ -142,7 +169,41 @@ fun OperaScreen(vm: OperaViewModel) {
         }
     }
 
+    // Behörigheter: position för Nära mig, notiser för påminnelser (Android 13+). Frågas först när de behövs.
+    val locationPermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { r ->
+        if (r.values.any { it }) vm.toggleNear(true) else vm.setLocationDenied()
+    }
+    val notificationPermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { }
+    val onNearMe = {
+        if (state.near != null || state.locating || PhoneLocation.allowed(context)) vm.toggleNear(true)
+        else locationPermission.launch(arrayOf(Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.ACCESS_FINE_LOCATION))
+    }
+    val savedIds = remember(saved) { saved.map { it.id }.toSet() }
+    val onStar: (Performance) -> Unit = { p ->
+        val adding = p.id !in savedIds
+        vm.favorites.toggle(p, state.schedule?.houseById?.get(p.houseId), lang)
+        if (adding && Build.VERSION.SDK_INT >= 33 && !Favorites.canNotify(context) && reminder != ReminderChoice.OFF) {
+            notificationPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
+        }
+    }
+    val card: @Composable (Performance, Double?, Boolean) -> Unit = { p, dist, showDate ->
+        PerformanceCard(p, state.schedule?.houseById?.get(p.houseId), lang, state.texts[p.url] ?: state.texts[p.urlFor(lang)],
+            ::open, saved = p.id in savedIds, onStar = { onStar(p) }, distance = dist, showDate = showDate)
+    }
+
     Scaffold(
+        bottomBar = {
+            NavigationBar {
+                NavigationBarItem(selected = tab == "list", onClick = { tab = "list" },
+                    icon = { Icon(Icons.AutoMirrored.Filled.List, null) }, label = { Text(stringResource(R.string.tab_list)) })
+                NavigationBarItem(selected = tab == "map", onClick = { tab = "map" },
+                    icon = { Icon(painterResource(R.drawable.ic_map), null) }, label = { Text(stringResource(R.string.tab_map)) })
+                val upcoming = remember(saved) { vm.favorites.upcoming().size }
+                NavigationBarItem(selected = tab == "saved", onClick = { tab = "saved" },
+                    icon = { BadgedBox(badge = { if (upcoming > 0) Badge { Text("$upcoming") } }) { Icon(Icons.Default.Star, null) } },
+                    label = { Text(stringResource(R.string.tab_saved)) })
+            }
+        },
         topBar = {
             TopAppBar(
                 title = { Text(stringResource(R.string.app_name), fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis) },
@@ -169,6 +230,18 @@ fun OperaScreen(vm: OperaViewModel) {
         },
         snackbarHost = { SnackbarHost(snackbar) },
     ) { padding ->
+        if (tab == "map") {
+            Box(Modifier.padding(padding).fillMaxSize()) {
+                MapScreen(state, state.near, state.locating, onNearMe = onNearMe) { p, d -> card(p, d, true) }
+            }
+            return@Scaffold
+        }
+        if (tab == "saved") {
+            Box(Modifier.padding(padding).fillMaxSize()) {
+                SavedScreen(vm.favorites, saved, reminder) { p -> card(p, state.near?.let { state.distance(p, it) }, true) }
+            }
+            return@Scaffold
+        }
         Column(Modifier.padding(padding).fillMaxSize()) {
             val schedule = state.schedule
             when {
@@ -179,13 +252,17 @@ fun OperaScreen(vm: OperaViewModel) {
                 }
                 else -> {
                     if (searchOpen) SearchField(state.query, busy = state.filtering && state.filteringFrom == "query", onChange = vm::setQuery)
-                    CityDateRow(state, onCity = vm::setCity, onDateClick = { showDate = true })
+                    if (state.near == null) CityDateRow(state, onCity = vm::setCity, onDateClick = { showDate = true })
                     FilterRow(
                         schedule = schedule,
                         state = state,
                         onHousesClick = { showHouses = true },
                         onGenre = vm::toggleGenre,
+                        onNearMe = onNearMe,
                     )
+                    if (state.locationDenied) Text(stringResource(R.string.location_denied),
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(horizontal = 16.dp))
                     // Tunn rad som visar att listan räknas om (efter ort, sökning eller filter)
                     if (state.filtering) LinearProgressIndicator(Modifier.fillMaxWidth().height(2.dp))
                     else Spacer(Modifier.height(2.dp))
@@ -198,11 +275,12 @@ fun OperaScreen(vm: OperaViewModel) {
                             schedule = schedule,
                             texts = state.texts,
                             perfs = state.visible,
-                            listStateKey = listOf(state.selectedHouses, state.selectedGenres, state.city, state.fromDate),
+                            listStateKey = listOf(state.selectedHouses, state.selectedGenres, state.city, state.fromDate, state.near),
                             listState = listState,
-                            hasFilters = state.filterCount > 0 || state.query.isNotBlank() || state.city.isNotBlank() || state.fromDate != null,
+                            hasFilters = state.hasFilters,
                             onClear = { vm.clearFilters() },
-                            onOpen = ::open,
+                            near = state.near != null,
+                            card = { p -> card(p, state.distance(p), false) },
                         )
                     }
                 }
@@ -372,6 +450,7 @@ private fun FilterRow(
     state: UiState,
     onHousesClick: () -> Unit,
     onGenre: (String) -> Unit,
+    onNearMe: () -> Unit,
 ) {
     val houseLabel = when (state.selectedHouses.size) {
         0 -> stringResource(R.string.all_houses)
@@ -383,6 +462,16 @@ private fun FilterRow(
         contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
     ) {
+        item {
+            FilterChip(
+                selected = state.near != null, onClick = onNearMe,
+                label = { Text(stringResource(if (state.locating) R.string.locating else R.string.near_me)) },
+                leadingIcon = {
+                    if (state.filtering && state.filteringFrom == "near") BusyWheel(16)
+                    else Icon(Icons.Default.LocationOn, null, Modifier.size(18.dp))
+                },
+            )
+        }
         item {
             FilterChip(
                 selected = state.selectedHouses.isNotEmpty(),
@@ -418,7 +507,8 @@ private fun PerformanceList(
     listState: androidx.compose.foundation.lazy.LazyListState,
     hasFilters: Boolean,
     onClear: () -> Unit,
-    onOpen: (Performance, Boolean) -> Unit,
+    near: Boolean,
+    card: @Composable (Performance) -> Unit,
 ) {
     LaunchedEffect(listStateKey) { listState.scrollToItem(0) }
     val byDay = remember(perfs) { perfs.groupBy { it.date } }
@@ -426,6 +516,13 @@ private fun PerformanceList(
     val lang = currentLocale().language
 
     LazyColumn(state = listState, modifier = Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 24.dp)) {
+        if (near && perfs.isNotEmpty()) {
+            item {
+                val count = pluralStringResource(R.plurals.n_performances, perfs.size, perfs.size)
+                Text(stringResource(R.string.within_km, count, NEAR_KM), style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp))
+            }
+        }
         if (perfs.isEmpty()) {
             item {
                 Column(Modifier.fillMaxWidth().padding(32.dp), horizontalAlignment = Alignment.CenterHorizontally) {
@@ -436,9 +533,7 @@ private fun PerformanceList(
         }
         byDay.forEach { (day, list) ->
             stickyHeader(key = "h$day") { DayHeader(day, today) }
-            items(list, key = { it.id }) { p ->
-                PerformanceCard(p, schedule.houseById[p.houseId], lang, texts[p.url] ?: texts[p.urlFor(lang)], onOpen)
-            }
+            items(list, key = { it.id }) { p -> card(p) }
         }
         item { Footer(schedule) }
     }
@@ -465,7 +560,10 @@ private fun DayHeader(day: LocalDate, today: LocalDate) {
 
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable
-private fun PerformanceCard(p: Performance, house: House?, lang: String, text: String?, onOpen: (Performance, Boolean) -> Unit) {
+private fun PerformanceCard(
+    p: Performance, house: House?, lang: String, text: String?, onOpen: (Performance, Boolean) -> Unit,
+    saved: Boolean, onStar: () -> Unit, distance: Double? = null, showDate: Boolean = false,
+) {
     val dimmed = p.status == "installt"
     // "Läs mer" fäller ut sidans korta beskrivning i kortet; "Hemsida" öppnar föreställningens sida
     var expanded by rememberSaveable(p.id) { mutableStateOf(false) }
@@ -495,14 +593,24 @@ private fun PerformanceCard(p: Performance, house: House?, lang: String, text: S
                 }
             }
             Column(Modifier.weight(1f)) {
-                Text(
-                    title,
-                    style = MaterialTheme.typography.titleMedium,
-                    fontStyle = if (dimmed) FontStyle.Italic else FontStyle.Normal,
-                    color = if (dimmed) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.onSurface,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis,
-                )
+                if (showDate) Text(dayText(p.date), style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.SemiBold)
+                Row(verticalAlignment = Alignment.Top) {
+                    Text(
+                        title,
+                        style = MaterialTheme.typography.titleMedium,
+                        fontStyle = if (dimmed) FontStyle.Italic else FontStyle.Normal,
+                        color = if (dimmed) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.onSurface,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f),
+                    )
+                    IconButton(onClick = onStar, modifier = Modifier.size(36.dp)) {
+                        Icon(painterResource(if (saved) R.drawable.ic_star else R.drawable.ic_star_outline),
+                            contentDescription = stringResource(if (saved) R.string.unsave else R.string.save),
+                            tint = if (saved) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
                 val houseName = house?.nameWithCity(lang, cityLabel(house.city, lang))
                 val where = listOfNotNull(
                     houseName,
@@ -512,6 +620,8 @@ private fun PerformanceCard(p: Performance, house: House?, lang: String, text: S
                 if (where.isNotBlank()) {
                     Text(where, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
+                if (distance != null) Text(distanceLabel(distance, currentLocale()), style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(4.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                     Tag(genreLabel(p.genre), MaterialTheme.colorScheme.secondaryContainer, MaterialTheme.colorScheme.onSecondaryContainer)
@@ -696,6 +806,18 @@ private fun AboutDialog(schedule: Schedule?, onDismiss: () -> Unit) {
                 Text(stringResource(R.string.coverage_note), color = MaterialTheme.colorScheme.primary)
                 Spacer(Modifier.height(8.dp))
                 Text(stringResource(R.string.unreachable_note), style = MaterialTheme.typography.bodyMedium)
+                Spacer(Modifier.height(8.dp))
+                Text(stringResource(R.string.about_features), style = MaterialTheme.typography.bodyMedium)
+                Spacer(Modifier.height(6.dp))
+                val ctx = LocalContext.current
+                Text(
+                    stringResource(R.string.about_osm),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.clickable {
+                        runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://www.openstreetmap.org/copyright"))) }
+                    },
+                )
                 if (schedule != null) {
                     Spacer(Modifier.height(12.dp))
                     HorizontalDivider()
@@ -717,4 +839,97 @@ private fun AboutDialog(schedule: Schedule?, onDismiss: () -> Unit) {
             }
         },
     )
+}
+
+/** "Idag", "Imorgon" eller datumet med veckodag. */
+@Composable
+private fun dayText(day: LocalDate): String {
+    val locale = currentLocale()
+    val today = LocalDate.now()
+    return when (day) {
+        today -> stringResource(R.string.today)
+        today.plusDays(1) -> stringResource(R.string.tomorrow)
+        else -> dayFmt(locale, day.year != today.year).format(day).replaceFirstChar { it.titlecase(locale) }
+    }
+}
+
+/** Sparade föreställningar med val av påminnelse. */
+@Composable
+private fun SavedScreen(
+    favorites: Favorites, saved: List<SavedPerformance>, reminder: ReminderChoice,
+    card: @Composable (Performance) -> Unit,
+) {
+    val context = LocalContext.current
+    val upcoming = remember(saved) { favorites.upcoming() }
+    val past = remember(saved) { favorites.past() }
+    val lang = currentLocale().language
+    var menu by remember { mutableStateOf(false) }
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 24.dp)) {
+        item {
+            Column(Modifier.padding(16.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(stringResource(R.string.reminder), style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
+                    Box {
+                        OutlinedButton(onClick = { menu = true }) { Text(stringResource(reminder.label)) }
+                        DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
+                            ReminderChoice.entries.forEach { r ->
+                                DropdownMenuItem(text = { Text(stringResource(r.label)) },
+                                    onClick = { favorites.setReminder(r); menu = false })
+                            }
+                        }
+                    }
+                }
+                if (reminder != ReminderChoice.OFF && !Favorites.canNotify(context)) {
+                    TextButton(onClick = {
+                        runCatching {
+                            context.startActivity(Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+                                .putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName))
+                        }
+                    }) { Text(stringResource(R.string.notifications_off)) }
+                }
+                Text(stringResource(R.string.saved_help), style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+        }
+        if (upcoming.isEmpty()) {
+            item {
+                Column(Modifier.fillMaxWidth().padding(32.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                    Icon(painterResource(R.drawable.ic_star_outline), null, Modifier.size(40.dp), tint = MaterialTheme.colorScheme.primary)
+                    Spacer(Modifier.height(8.dp))
+                    Text(stringResource(R.string.saved_empty_title), style = MaterialTheme.typography.titleMedium)
+                    Text(stringResource(R.string.saved_empty_text), style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
+                }
+            }
+        } else {
+            item { SectionTitle(stringResource(R.string.saved_upcoming)) }
+            items(upcoming, key = { "u" + it.id }) { s -> card(s.performance) }
+        }
+        if (past.isNotEmpty()) {
+            item {
+                Row(Modifier.padding(start = 16.dp, end = 8.dp, top = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text(stringResource(R.string.saved_past), style = MaterialTheme.typography.titleSmall,
+                        color = MaterialTheme.colorScheme.primary, modifier = Modifier.weight(1f))
+                    TextButton(onClick = { favorites.removePast() }) { Text(stringResource(R.string.saved_clear_past)) }
+                }
+            }
+            items(past, key = { "p" + it.id }) { s ->
+                Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text(s.performance.titleFor(lang), style = MaterialTheme.typography.bodyMedium, maxLines = 1,
+                            overflow = TextOverflow.Ellipsis)
+                        Text(listOf(dayText(s.performance.date), s.houseName).filter { it.isNotBlank() }.joinToString(" · "),
+                            style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    TextButton(onClick = { favorites.remove(s.id) }) { Text(stringResource(R.string.remove)) }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SectionTitle(text: String) {
+    Text(text, Modifier.padding(horizontal = 16.dp, vertical = 6.dp), style = MaterialTheme.typography.titleSmall,
+        color = MaterialTheme.colorScheme.primary)
 }

@@ -139,14 +139,29 @@ testerna körs i en iPhone-simulator och skärmbilder på svenska, engelska och 
 artefakten **iphone-skarmbilder**. Om bygget misslyckas står felen överst på körningens sida.
 Med en Mac: `cd ios && python3 gen_ios.py && xcodegen generate && open App.xcodeproj`.
 
-**Provperiod och köp** fungerar som i Android-appen (två veckor, påminnelser, låst efter fyra veckor), men via
+**Flikar:** Konserter, Karta och Sparade, i båda apparna. Kartan har en markör per konserthus (MapKit på iPhone,
+MapLibre med kartbilder från OpenFreeMap på Android). *Nära mig* visar konserter inom 50 km; positionen frågas
+först när man trycker och lämnar aldrig telefonen. Stjärnan sparar en konsert i telefonen, med påminnelse som lokal
+notis kvällen före (kl. 18 i husets tidszon) och/eller två timmar före. Widgeten på iPhone visar de närmaste
+konserterna i ett valt land (små filer i `data/widget/<land>.json`, som hämtaren skriver varje natt); på Android
+visar den sparade konserter, annars de närmaste på de valda husen.
+
+**Husens positioner** ligger i `data/hus-koordinater.json` och läggs in i datafilen av `scraper/run.py` (lat, lon och
+`approx` när bara ortens position är känd). Filen byggs med `python3 scraper/geocode_houses.py` (OpenStreetMap via
+Nominatim, en fråga per sekund) när nya hus läggs till; hämtningen varje natt frågar inte Nominatim.
+Texterna för de nya funktionerna på 18 språk finns i `gen_strings_features.py`
+(`python3 gen_strings_features.py android/app/src/main/res`), och iPhone-appen läser samma filer.
+
+**Provperiod och köp:** tre dygn från första öppningen, en påminnelse det sista dygnet, därefter låst tills appen köps. Det sker via
 App Store (StoreKit 2, `ios/App/Shop.swift`). Första öppningen sparas också i iPhonens nyckelring, så provperioden
-börjar inte om om appen installeras om. "Återställ köp" finns på låssidan och under Om appen, eftersom Apple kräver det.
+börjar inte om om appen installeras om. Raden överst i listan visar hur många dygn som är kvar och öppnar *Lås upp appen* (status, vad som låses, pris, köp och
+"Återställ köp"), som också nås under Om appen. Köpet ska alltid gå att nå, inte bara på låssidan: Apple avslog operaappen enligt
+5.6 när låsningen inte syntes under granskningen. Anteckningar till granskaren finns i `ios/anteckningar-till-granskningen.txt`.
 
 **Lägga ut i App Store** (kräver Apple Developer Program, 99 USD/år):
 1. Skapa appen i App Store Connect med bundle-id:t ovan.
 2. Under *Köp inom appen* skapa två icke förbrukningsbara produkter: `eu_concerts_unlock_app` (priset, ca 1 € plus moms) och
-   `eu_concerts_trial_14_days` med priset 0 och namnet "14-day Trial". Den senare är hur Apple vill att en tidsbegränsad
+   `eu_concerts_3_day_trial` med priset 0 och namnet "3-day Trial" (namnet måste stämma med provperiodens längd). Den senare är hur Apple vill att en tidsbegränsad
    provperiod före ett engångsköp ska se ut (App Review Guidelines 3.1.1); välkomstrutan startar den.
 3. Signering och uppladdning till TestFlight läggs till i byggflödet när kontot finns.
 

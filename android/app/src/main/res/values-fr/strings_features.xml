@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skapad av gen_strings_features.py; ändra där. -->
+<resources>
+    <string name="tab_list">Concerts</string>
+    <string name="tab_map">Carte</string>
+    <string name="tab_saved">Enregistrés</string>
+    <string name="near_me">Près de moi</string>
+    <string name="locating">Localisation …</string>
+    <string name="location_denied">L\'application n\'a pas accès à votre position. Vous pouvez le modifier dans les réglages du téléphone.</string>
+    <string name="within_km">%1$s dans un rayon de %2$d km</string>
+    <string name="save">Enregistrer et me le rappeler</string>
+    <string name="unsave">Retirer des enregistrés</string>
+    <string name="saved_upcoming">À venir</string>
+    <string name="saved_past">Passés</string>
+    <string name="saved_clear_past">Effacer</string>
+    <string name="saved_empty_title">Aucun concert enregistré</string>
+    <string name="saved_empty_text">Enregistrez avec l\'étoile les concerts que vous voulez entendre. Ils sont réunis ici, et vous recevez un rappel avant qu\'ils commencent.</string>
+    <string name="saved_help">Touchez l\'étoile d\'un concert pour l\'enregistrer. Le rappel arrive sous forme de notification sur le téléphone.</string>
+    <string name="reminder">Rappel</string>
+    <string name="reminder_off">Aucun rappel</string>
+    <string name="reminder_evening">La veille au soir (18 h)</string>
+    <string name="reminder_two_hours">Deux heures avant</string>
+    <string name="reminder_both">La veille au soir et deux heures avant</string>
+    <string name="reminder_tomorrow">Demain</string>
+    <string name="reminder_tomorrow_at">Demain à %1$s</string>
+    <string name="reminder_starts_at">Commence à %1$s · %2$s</string>
+    <string name="reminder_channel">Rappels</string>
+    <string name="notifications_off">Les notifications sont désactivées pour l\'application. Ouvrir les réglages</string>
+    <string name="remove">Retirer</string>
+    <string name="map_none">Aucun concert localisé sur la carte</string>
+    <string name="map_houses">Salles de concert sur la carte : %1$d</string>
+    <string name="map_approx">L\'emplacement est approximatif (la ville de %1$s).</string>
+    <string name="about_features">Enregistrez des concerts avec l\'étoile et vous recevez un rappel avant qu\'ils commencent. La carte montre où se trouvent les salles de concert, et Près de moi affiche les concerts dans un rayon de 50 km. Votre position n\'est utilisée que sur le téléphone ; elle n\'est ni enregistrée ni envoyée.</string>
+    <string name="about_osm">Données cartographiques : © contributeurs d\'OpenStreetMap (ODbL)</string>
+    <string name="widget_next">Prochains concerts</string>
+    <string name="widget_saved">Concerts enregistrés</string>
+    <string name="widget_none">Aucun concert à venir</string>
+    <string name="widget_description">Les prochains concerts dans le pays de votre choix.</string>
+    <string name="widget_country">Pays</string>
+</resources>

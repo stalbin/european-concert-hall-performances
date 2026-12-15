@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skapad av gen_strings_features.py; ändra där. -->
+<resources>
+    <string name="tab_list">Concerten</string>
+    <string name="tab_map">Kaart</string>
+    <string name="tab_saved">Bewaard</string>
+    <string name="near_me">In de buurt</string>
+    <string name="locating">Locatie zoeken …</string>
+    <string name="location_denied">De app heeft geen toegang tot je locatie. Je kunt dit wijzigen in de instellingen van de telefoon.</string>
+    <string name="within_km">%1$s binnen %2$d km</string>
+    <string name="save">Bewaren en herinneren</string>
+    <string name="unsave">Verwijderen uit bewaard</string>
+    <string name="saved_upcoming">Binnenkort</string>
+    <string name="saved_past">Eerder</string>
+    <string name="saved_clear_past">Wissen</string>
+    <string name="saved_empty_title">Geen bewaarde concerten</string>
+    <string name="saved_empty_text">Bewaar de concerten die je wilt horen met de ster. Ze worden hier verzameld en je krijgt een herinnering voordat ze beginnen.</string>
+    <string name="saved_help">Tik op de ster bij een concert om het te bewaren. De herinnering komt als melding op de telefoon.</string>
+    <string name="reminder">Herinnering</string>
+    <string name="reminder_off">Geen herinnering</string>
+    <string name="reminder_evening">De avond ervoor (18.00 uur)</string>
+    <string name="reminder_two_hours">Twee uur ervoor</string>
+    <string name="reminder_both">De avond ervoor en twee uur ervoor</string>
+    <string name="reminder_tomorrow">Morgen</string>
+    <string name="reminder_tomorrow_at">Morgen om %1$s</string>
+    <string name="reminder_starts_at">Begint om %1$s · %2$s</string>
+    <string name="reminder_channel">Herinneringen</string>
+    <string name="notifications_off">Meldingen staan uit voor de app. Instellingen openen</string>
+    <string name="remove">Verwijderen</string>
+    <string name="map_none">Geen concerten met een locatie op de kaart</string>
+    <string name="map_houses">Concertzalen op de kaart: %1$d</string>
+    <string name="map_approx">De locatie is bij benadering (de stad %1$s).</string>
+    <string name="about_features">Bewaar concerten met de ster en je krijgt een herinnering voordat ze beginnen. De kaart laat zien waar de concertzalen liggen, en In de buurt toont concerten binnen 50 km. Je locatie wordt alleen op de telefoon gebruikt en niet opgeslagen of verstuurd.</string>
+    <string name="about_osm">Kaartgegevens: © OpenStreetMap-bijdragers (ODbL)</string>
+    <string name="widget_next">Volgende concerten</string>
+    <string name="widget_saved">Bewaarde concerten</string>
+    <string name="widget_none">Geen komende concerten</string>
+    <string name="widget_description">De volgende concerten in een land naar keuze.</string>
+    <string name="widget_country">Land</string>
+</resources>

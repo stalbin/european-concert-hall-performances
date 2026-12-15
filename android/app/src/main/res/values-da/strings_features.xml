@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skapad av gen_strings_features.py; ändra där. -->
+<resources>
+    <string name="tab_list">Koncerter</string>
+    <string name="tab_map">Kort</string>
+    <string name="tab_saved">Gemte</string>
+    <string name="near_me">Nær mig</string>
+    <string name="locating">Finder position …</string>
+    <string name="location_denied">Appen har ikke adgang til din position. Det kan ændres i telefonens indstillinger.</string>
+    <string name="within_km">%1$s inden for %2$d km</string>
+    <string name="save">Gem og påmind mig</string>
+    <string name="unsave">Fjern fra gemte</string>
+    <string name="saved_upcoming">Kommende</string>
+    <string name="saved_past">Tidligere</string>
+    <string name="saved_clear_past">Ryd</string>
+    <string name="saved_empty_title">Ingen gemte koncerter</string>
+    <string name="saved_empty_text">Gem de koncerter, du vil høre, med stjernen. De samles her, og du får en påmindelse, før de begynder.</string>
+    <string name="saved_help">Tryk på stjernen ved en koncert for at gemme den. Påmindelsen kommer som en notifikation på telefonen.</string>
+    <string name="reminder">Påmindelse</string>
+    <string name="reminder_off">Ingen påmindelse</string>
+    <string name="reminder_evening">Aftenen før (kl. 18)</string>
+    <string name="reminder_two_hours">To timer før</string>
+    <string name="reminder_both">Aftenen før og to timer før</string>
+    <string name="reminder_tomorrow">I morgen</string>
+    <string name="reminder_tomorrow_at">I morgen kl. %1$s</string>
+    <string name="reminder_starts_at">Begynder kl. %1$s · %2$s</string>
+    <string name="reminder_channel">Påmindelser</string>
+    <string name="notifications_off">Notifikationer er slået fra for appen. Åbn indstillinger</string>
+    <string name="remove">Fjern</string>
+    <string name="map_none">Ingen koncerter med sted på kortet</string>
+    <string name="map_houses">Koncerthuse på kortet: %1$d</string>
+    <string name="map_approx">Stedet er omtrentligt (byen %1$s).</string>
+    <string name="about_features">Gem koncerter med stjernen, så får du en påmindelse, før de begynder. Kortet viser, hvor koncerthusene ligger, og Nær mig viser koncerter inden for 50 km. Din position bruges kun på telefonen og gemmes eller sendes ikke.</string>
+    <string name="about_osm">Kortdata: © OpenStreetMap-bidragydere (ODbL)</string>
+    <string name="widget_next">Næste koncerter</string>
+    <string name="widget_saved">Gemte koncerter</string>
+    <string name="widget_none">Ingen kommende koncerter</string>
+    <string name="widget_description">De næste koncerter i et land, du vælger.</string>
+    <string name="widget_country">Land</string>
+</resources>

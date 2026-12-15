@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skapad av gen_strings_features.py; ändra där. -->
+<resources>
+    <string name="tab_list">Concertos</string>
+    <string name="tab_map">Mapa</string>
+    <string name="tab_saved">Guardados</string>
+    <string name="near_me">Perto de mim</string>
+    <string name="locating">A localizar …</string>
+    <string name="location_denied">A app não tem acesso à sua localização. Pode alterar isto nas definições do telemóvel.</string>
+    <string name="within_km">%1$s num raio de %2$d km</string>
+    <string name="save">Guardar e lembrar-me</string>
+    <string name="unsave">Remover dos guardados</string>
+    <string name="saved_upcoming">Próximos</string>
+    <string name="saved_past">Anteriores</string>
+    <string name="saved_clear_past">Limpar</string>
+    <string name="saved_empty_title">Nenhum concerto guardado</string>
+    <string name="saved_empty_text">Guarde com a estrela os concertos que quer ouvir. Ficam reunidos aqui e recebe um lembrete antes de começarem.</string>
+    <string name="saved_help">Toque na estrela de um concerto para o guardar. O lembrete chega como notificação no telemóvel.</string>
+    <string name="reminder">Lembrete</string>
+    <string name="reminder_off">Sem lembrete</string>
+    <string name="reminder_evening">Na véspera à noite (18h)</string>
+    <string name="reminder_two_hours">Duas horas antes</string>
+    <string name="reminder_both">Na véspera à noite e duas horas antes</string>
+    <string name="reminder_tomorrow">Amanhã</string>
+    <string name="reminder_tomorrow_at">Amanhã às %1$s</string>
+    <string name="reminder_starts_at">Começa às %1$s · %2$s</string>
+    <string name="reminder_channel">Lembretes</string>
+    <string name="notifications_off">As notificações estão desativadas para a app. Abrir definições</string>
+    <string name="remove">Remover</string>
+    <string name="map_none">Nenhum concerto com local no mapa</string>
+    <string name="map_houses">Salas de concertos no mapa: %1$d</string>
+    <string name="map_approx">A localização é aproximada (a cidade de %1$s).</string>
+    <string name="about_features">Guarde concertos com a estrela e recebe um lembrete antes de começarem. O mapa mostra onde ficam as salas de concertos, e Perto de mim mostra concertos num raio de 50 km. A sua localização só é usada no telemóvel e não é guardada nem enviada.</string>
+    <string name="about_osm">Dados do mapa: © contribuidores do OpenStreetMap (ODbL)</string>
+    <string name="widget_next">Próximos concertos</string>
+    <string name="widget_saved">Concertos guardados</string>
+    <string name="widget_none">Nenhum concerto agendado</string>
+    <string name="widget_description">Os próximos concertos no país que escolher.</string>
+    <string name="widget_country">País</string>
+</resources>

@@ -96,13 +96,17 @@ jobs:
           shoot butik/1-list 25
           shoot butik/2-city 15 -filter.city "London"
           shoot butik/3-houses 15 -shot houses
+          shoot butik/5-map 15 -tab map
+          shoot butik/6-saved 15 -tab saved -shotSaved 4
+          shoot butik/7-near 15 -shotNear 1
           xcrun simctl ui "$UDID" appearance dark
           shoot butik/4-dark 15
           xcrun simctl ui "$UDID" appearance light
-          # App Store-granskningen av köpen (eu_concerts_unlock_app: låssidan, eu_concerts_trial_14_days: välkomstrutan).
+          # App Store-granskningen av köpen (eu_concerts_unlock_app: låssidan, eu_concerts_3_day_trial: välkomstrutan).
           # Simulatorn har inga produkter, så ett exempelpris visas (ändra om priset i App Store Connect ändras)
           shoot kop/unlock-locked-en 12 -shot locked -shotPrice '€0.99'
           shoot kop/trial-welcome-en 12 -shot welcome -shotPrice '€0.99'
+          shoot kop/unlock-sheet-en 15 -shot unlock -shotPrice '€0.99'
           for f in screenshots/*/*.png; do
             echo "$f $(sips -g pixelWidth -g pixelHeight "$f" | awk '/pixel/ {printf "%s ", $2}')"
           done

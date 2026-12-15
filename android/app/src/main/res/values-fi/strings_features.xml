@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skapad av gen_strings_features.py; ändra där. -->
+<resources>
+    <string name="tab_list">Konsertit</string>
+    <string name="tab_map">Kartta</string>
+    <string name="tab_saved">Tallennetut</string>
+    <string name="near_me">Lähelläni</string>
+    <string name="locating">Haetaan sijaintia …</string>
+    <string name="location_denied">Sovelluksella ei ole pääsyä sijaintiisi. Voit muuttaa tämän puhelimen asetuksista.</string>
+    <string name="within_km">%1$s %2$d km:n säteellä</string>
+    <string name="save">Tallenna ja muistuta</string>
+    <string name="unsave">Poista tallennetuista</string>
+    <string name="saved_upcoming">Tulevat</string>
+    <string name="saved_past">Aiemmat</string>
+    <string name="saved_clear_past">Tyhjennä</string>
+    <string name="saved_empty_title">Ei tallennettuja konsertteja</string>
+    <string name="saved_empty_text">Tallenna konsertit, jotka haluat kuulla, tähdellä. Ne kootaan tänne, ja saat muistutuksen ennen alkua.</string>
+    <string name="saved_help">Tallenna konsertti napauttamalla sen tähteä. Muistutus tulee ilmoituksena puhelimeen.</string>
+    <string name="reminder">Muistutus</string>
+    <string name="reminder_off">Ei muistutusta</string>
+    <string name="reminder_evening">Edellisenä iltana (klo 18)</string>
+    <string name="reminder_two_hours">Kaksi tuntia ennen</string>
+    <string name="reminder_both">Edellisenä iltana ja kaksi tuntia ennen</string>
+    <string name="reminder_tomorrow">Huomenna</string>
+    <string name="reminder_tomorrow_at">Huomenna klo %1$s</string>
+    <string name="reminder_starts_at">Alkaa klo %1$s · %2$s</string>
+    <string name="reminder_channel">Muistutukset</string>
+    <string name="notifications_off">Ilmoitukset ovat pois päältä tältä sovellukselta. Avaa asetukset</string>
+    <string name="remove">Poista</string>
+    <string name="map_none">Kartalla ei ole konsertteja, joilla on sijainti</string>
+    <string name="map_houses">Konserttitaloja kartalla: %1$d</string>
+    <string name="map_approx">Sijainti on likimääräinen (kaupunki %1$s).</string>
+    <string name="about_features">Tallenna konsertteja tähdellä, niin saat muistutuksen ennen niiden alkua. Kartta näyttää, missä konserttitalot ovat, ja Lähelläni näyttää konsertit 50 km:n säteellä. Sijaintiasi käytetään vain puhelimessa, eikä sitä tallenneta tai lähetetä.</string>
+    <string name="about_osm">Karttatiedot: © OpenStreetMapin tekijät (ODbL)</string>
+    <string name="widget_next">Seuraavat konsertit</string>
+    <string name="widget_saved">Tallennetut konsertit</string>
+    <string name="widget_none">Ei tulevia konsertteja</string>
+    <string name="widget_description">Seuraavat konsertit valitsemassasi maassa.</string>
+    <string name="widget_country">Maa</string>
+</resources>
