@@ -1,10 +1,16 @@
 import AppIntents
+import CoreLocation
 import SwiftUI
 import WidgetKit
 
-// Widget för hemskärmen: de närmaste konserterna i ett valt land.
-// Datan är en liten fil per land som hämtaren skriver varje natt (data/widget/<land>.json bredvid datafilen),
-// så widgeten behöver inte ladda hela spelschemat. Senast hämtade fil sparas, så widgeten visar något även utan nät.
+// Widget för hemskärmen: konserterna inom 50 km från där telefonen är (om appen fått tillgång till positionen via
+// Nära mig), annars de närmaste konserterna i ett valt land.
+// Datan är en liten fil per land som hämtaren skriver varje natt (data/widget/<land>.json bredvid datafilen) och en
+// lista över husens positioner (data/widget/_houses.json), så widgeten behöver inte ladda hela spelschemat.
+// Senast hämtade filer sparas, så widgeten visar något även utan nät. Positionen används bara i telefonen.
+
+/// Radien för konserterna nära telefonen (samma som Nära mig i appen).
+private let widgetNearKm: Double = 50
 
 /// Länderna som har konserthus i appen (landskoder som i datafilen).
 private let countryCodes = ["AD", "AT", "BA", "BE", "CH", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FO", "FR", "GB", "GR",
@@ -46,6 +52,66 @@ struct SelectCountry: WidgetConfigurationIntent {
 
     @Parameter(title: "Country")
     var country: CountryEntity?
+
+    /// Visa konserterna nära där telefonen är, när positionen finns; annars landet ovan.
+    @Parameter(title: "Near me", default: true)
+    var nearMe: Bool
+}
+
+/// Telefonens position för widgeten. Kräver att appen har fått tillgång till positionen (Nära mig); frågar aldrig själv.
+@MainActor
+final class WidgetLocator: NSObject, CLLocationManagerDelegate {
+    private let manager = CLLocationManager()
+    private var waiting: CheckedContinuation<CLLocation?, Never>?
+
+    override init() {
+        super.init()
+        manager.delegate = self
+        manager.desiredAccuracy = kCLLocationAccuracyKilometer
+    }
+
+    /// Skapar en hämtare på huvudtråden (där platstjänstens svar kommer) och väntar på positionen.
+    static func current() async -> CLLocation? {
+        await WidgetLocator().locate()
+    }
+
+    func locate() async -> CLLocation? {
+        guard manager.isAuthorizedForWidgetUpdates else { return nil }
+        if let l = manager.location, -l.timestamp.timeIntervalSinceNow < 30 * 60 { return l }
+        let fresh: CLLocation? = await withCheckedContinuation { c in
+            waiting = c
+            manager.requestLocation()
+            Task { @MainActor in
+                try? await Task.sleep(nanoseconds: 10_000_000_000)
+                self.finish(nil)
+            }
+        }
+        return fresh ?? manager.location
+    }
+
+    private func finish(_ l: CLLocation?) {
+        waiting?.resume(returning: l)
+        waiting = nil
+    }
+
+    nonisolated func locationManager(_ m: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
+        let l = locations.last
+        Task { @MainActor in self.finish(l) }
+    }
+
+    nonisolated func locationManager(_ m: CLLocationManager, didFailWithError error: Error) {
+        Task { @MainActor in self.finish(nil) }
+    }
+}
+
+private struct HousePlace: Codable {
+    let c: String
+    let lat: Double
+    let lon: Double
+}
+
+private struct HousesFile: Codable {
+    let houses: [HousePlace]
 }
 
 struct WidgetPerformance: Codable, Hashable {
@@ -56,6 +122,13 @@ struct WidgetPerformance: Codable, Hashable {
     let house: String?
     let city: String?
     let tz: String?
+    let lat: Double?
+    let lon: Double?
+
+    func km(from l: CLLocation) -> Double? {
+        guard let lat, let lon else { return nil }
+        return CLLocation(latitude: lat, longitude: lon).distance(from: l) / 1000
+    }
 
     /// Starten i husets tidszon; utan klockslag: midnatt.
     var start: Date? {
@@ -76,33 +149,73 @@ private struct WidgetFile: Codable {
 struct PerformanceEntry: TimelineEntry {
     let date: Date
     let country: String
+    /// true = konserterna nära telefonen, false = konserterna i landet
+    let near: Bool
     let items: [WidgetPerformance]
 }
 
 struct Provider: AppIntentTimelineProvider {
     func placeholder(in context: Context) -> PerformanceEntry {
-        PerformanceEntry(date: Date(), country: defaultCountry, items: Self.sample)
+        PerformanceEntry(date: Date(), country: defaultCountry, near: false, items: Self.sample)
     }
 
     func snapshot(for configuration: SelectCountry, in context: Context) async -> PerformanceEntry {
         let c = configuration.country?.id ?? defaultCountry
-        let list = context.isPreview ? (cached(c) ?? Self.sample) : await load(c)
-        return PerformanceEntry(date: Date(), country: c, items: upcoming(list))
+        if context.isPreview {
+            return PerformanceEntry(date: Date(), country: c, near: false, items: upcoming(cached(c) ?? Self.sample))
+        }
+        let (near, list) = await choose(configuration)
+        return PerformanceEntry(date: Date(), country: c, near: near, items: upcoming(list))
     }
 
     func timeline(for configuration: SelectCountry, in context: Context) async -> Timeline<PerformanceEntry> {
         let c = configuration.country?.id ?? defaultCountry
-        let list = await load(c)
+        let (near, list) = await choose(configuration)
         let now = Date()
         // Ett läge nu och ett när var och en av de närmaste föreställningarna har börjat, så att den försvinner
-        var entries = [PerformanceEntry(date: now, country: c, items: upcoming(list, at: now))]
+        var entries = [PerformanceEntry(date: now, country: c, near: near, items: upcoming(list, at: now))]
         for p in upcoming(list, at: now).prefix(4) {
             if let s = p.start, s > now {
                 let t = s.addingTimeInterval(60)
-                entries.append(PerformanceEntry(date: t, country: c, items: upcoming(list, at: t)))
+                entries.append(PerformanceEntry(date: t, country: c, near: near, items: upcoming(list, at: t)))
             }
         }
-        return Timeline(entries: entries, policy: .after(now.addingTimeInterval(4 * 3600)))
+        // Nära mig: titta efter oftare, så att widgeten följer med när man reser
+        return Timeline(entries: entries, policy: .after(now.addingTimeInterval((near || configuration.nearMe ? 1 : 4) * 3600)))
+    }
+
+    /// Konserterna nära telefonen om det går och det finns några, annars konserterna i det valda landet.
+    private func choose(_ configuration: SelectCountry) async -> (Bool, [WidgetPerformance]) {
+        if configuration.nearMe, let here = await WidgetLocator.current() {
+            let list = await loadNear(here)
+            if !upcoming(list).isEmpty { return (true, list) }
+        }
+        return (false, await load(configuration.country?.id ?? defaultCountry))
+    }
+
+    /// Konserterna inom widgetNearKm: husen i närheten ger vilka länders filer som behövs (även över gränsen).
+    private func loadNear(_ here: CLLocation) async -> [WidgetPerformance] {
+        let places = await loadHouses()
+        let countries = Set(places.filter {
+            CLLocation(latitude: $0.lat, longitude: $0.lon).distance(from: here) <= widgetNearKm * 1000
+        }.map(\.c))
+        var all: [WidgetPerformance] = []
+        for c in countries.sorted() { all += await load(c) }
+        return all.filter { ($0.km(from: here) ?? .infinity) <= widgetNearKm }
+            .sorted { ($0.start ?? .distantFuture) < ($1.start ?? .distantFuture) }
+    }
+
+    private func loadHouses() async -> [HousePlace] {
+        let key = "widget._houses"
+        if let url = url("_houses"),
+           case let (data, resp)? = try? await URLSession.shared.data(for: URLRequest(url: url, timeoutInterval: 15)),
+           (resp as? HTTPURLResponse)?.statusCode == 200,
+           let file = try? JSONDecoder().decode(HousesFile.self, from: data) {
+            UserDefaults.standard.set(data, forKey: key)
+            return file.houses
+        }
+        guard let d = UserDefaults.standard.data(forKey: key) else { return [] }
+        return (try? JSONDecoder().decode(HousesFile.self, from: d))?.houses ?? []
     }
 
     /// Filen ligger bredvid appens datafil: .../data/forestallningar.json → .../data/widget/DE.json
@@ -136,11 +249,11 @@ struct Provider: AppIntentTimelineProvider {
 
     static let sample = [
         WidgetPerformance(id: "1", title: "La traviata", date: day(0), time: "19:30", house: "Wiener Staatsoper",
-                          city: "Wien", tz: "Europe/Vienna"),
+                          city: "Wien", tz: "Europe/Vienna", lat: nil, lon: nil),
         WidgetPerformance(id: "2", title: "Der Rosenkavalier", date: day(1), time: "18:00", house: "Bayerische Staatsoper",
-                          city: "München", tz: "Europe/Berlin"),
+                          city: "München", tz: "Europe/Berlin", lat: nil, lon: nil),
         WidgetPerformance(id: "3", title: "Swan Lake", date: day(2), time: "19:00", house: "Semperoper", city: "Dresden",
-                          tz: "Europe/Berlin"),
+                          tz: "Europe/Berlin", lat: nil, lon: nil),
     ]
 
     private static func day(_ n: Int) -> String {
@@ -168,8 +281,8 @@ struct OperaWidgetView: View {
         let rows = entry.items.prefix(family == .systemSmall ? 1 : family == .systemMedium ? 3 : 7)
         VStack(alignment: .leading, spacing: family == .systemSmall ? 4 : 6) {
             HStack(spacing: 4) {
-                Image(systemName: "music.note")
-                Text(countryName(entry.country)).lineLimit(1)
+                Image(systemName: entry.near ? "location.fill" : "music.note")
+                Text(entry.near ? W("widget_near") : countryName(entry.country)).lineLimit(1)
             }
             .font(.caption.weight(.semibold))
             .foregroundStyle(.white.opacity(0.9))

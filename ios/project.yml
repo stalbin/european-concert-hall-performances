@@ -52,6 +52,8 @@ targets:
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         DataURL: $(DATA_URL)
+        # Widgeten får använda positionen som appen redan fått tillgång till (Nära mig); den frågar aldrig själv.
+        NSWidgetWantsLocation: true
         NSExtension:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension
     settings:

@@ -6,6 +6,10 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.launch
+import se.operaappen.app.data.PhoneLocation
+import se.operaappen.app.widget.OperaWidget
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -90,6 +94,13 @@ class MainActivity : ComponentActivity() {
         ) {
             store.lastReminderMs = now
             showReminder.value = true
+        }
+        // Widgeten följer med: har appen fått tillgång till positionen (via Nära mig) hämtas den när appen öppnas,
+        // så att widgeten visar konserterna där man är. Frågar aldrig om lov härifrån.
+        if (PhoneLocation.allowed(this)) {
+            lifecycleScope.launch {
+                if (PhoneLocation.current(applicationContext) != null) OperaWidget.refresh(applicationContext)
+            }
         }
     }
 

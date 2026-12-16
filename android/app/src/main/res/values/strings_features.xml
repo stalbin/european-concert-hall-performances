@@ -30,11 +30,12 @@
     <string name="map_none">No concerts with a location on the map</string>
     <string name="map_houses">Concert halls on the map: %1$d</string>
     <string name="map_approx">The location is approximate (the city of %1$s).</string>
-    <string name="about_features">Save concerts with the star and you get a reminder before they start. The map shows where the concert halls are, and Near me shows concerts within 50 km. Your location is used only on the phone and is not saved or sent anywhere.</string>
+    <string name="about_features">Save concerts with the star and you get a reminder before they start. The map shows where the concert halls are, and Near me and the widget show concerts within 50 km. Your location is used and kept only on the phone and is never sent anywhere.</string>
     <string name="about_osm">Map data: © OpenStreetMap contributors (ODbL)</string>
     <string name="widget_next">Next concerts</string>
     <string name="widget_saved">Saved concerts</string>
     <string name="widget_none">No upcoming concerts</string>
-    <string name="widget_description">The next concerts in a country you choose.</string>
+    <string name="widget_description">Concerts within 50 km of where you are, otherwise in a country you choose.</string>
     <string name="widget_country">Country</string>
+    <string name="widget_near">Concerts near you</string>
 </resources>

@@ -73,6 +73,8 @@ OUT = Path(__file__).resolve().parent.parent / "data" / "forestallningar.json"
 
 COORDS = Path(__file__).resolve().parent.parent / "data" / "hus-koordinater.json"
 WIDGET_DIR = Path(__file__).resolve().parent.parent / "data" / "widget"
+# Så många konserter per land i widgetfilerna: räcker för både landet och för "nära mig" i större städer.
+WIDGET_PER_COUNTRY = 80
 
 
 def load_coords() -> dict:
@@ -84,8 +86,10 @@ def load_coords() -> dict:
 
 
 def write_widget_files(perfs: list[dict], houses: list[dict], generated: str) -> None:
-    """Små filer för iPhone-appens widget: de 25 närmaste konserterna per land (data/widget/<land>.json),
-    så att widgeten bara hämtar några kB i stället för hela datafilen."""
+    """Små filer för iPhone-appens widget: de närmaste konserterna per land (data/widget/<land>.json) med husets
+    position, och en lista över husen med land och position (data/widget/_houses.json). Widgeten hittar med
+    listan vilka hus som ligger inom NEAR_KM från telefonen och hämtar bara de ländernas filer, några kB i
+    stället för hela datafilen. Positionen stannar i telefonen; filerna är desamma för alla."""
     WIDGET_DIR.mkdir(parents=True, exist_ok=True)
     by_id = {h["id"]: h for h in houses}
     groups: dict[str, list[dict]] = {}
@@ -94,15 +98,20 @@ def write_widget_files(perfs: list[dict], houses: list[dict], generated: str) ->
         if not h:
             continue
         rows = groups.setdefault(h["country"], [])
-        if len(rows) < 25:
+        if len(rows) < WIDGET_PER_COUNTRY:
             rows.append({k: v for k, v in {
                 "id": p["id"], "title": p["title"], "date": p["date"], "time": p.get("time") or "",
                 "house": h["name"], "city": p.get("city") or h["city"], "genre": p.get("genre", ""), "tz": h["tz"],
-            }.items() if v})
-    for c in set(groups) | {f.stem for f in WIDGET_DIR.glob("*.json")}:
+                "lat": h.get("lat"), "lon": h.get("lon"),
+            }.items() if v not in (None, "")})
+    for c in set(groups) | {f.stem for f in WIDGET_DIR.glob("*.json") if not f.stem.startswith("_")}:
         (WIDGET_DIR / f"{c}.json").write_text(
             json.dumps({"generated": generated, "events": groups.get(c, [])}, ensure_ascii=False, separators=(",", ":")),
             encoding="utf-8")
+    places = [{"c": h["country"], "lat": h["lat"], "lon": h["lon"]}
+              for h in houses if h.get("lat") is not None and h.get("lon") is not None]
+    (WIDGET_DIR / "_houses.json").write_text(
+        json.dumps({"generated": generated, "houses": places}, separators=(",", ":")), encoding="utf-8")
 
 
 def load_previous() -> dict:

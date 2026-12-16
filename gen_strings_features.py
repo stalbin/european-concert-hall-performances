@@ -288,6 +288,72 @@ T = {
        "Seçtiğiniz bir ülkedeki sıradaki konserler.", "Ülke"),
 }
 
+# Widgeten följer med: rubrik när den visar konserter nära telefonen, beskrivning i widgetgalleriet (iPhone) och
+# texten under Om appen (positionen används och sparas bara i telefonen). Ersätter motsvarande texter ovan.
+WIDGET_LOC = {
+ "en": ("Concerts near you",
+        "Save concerts with the star and you get a reminder before they start. The map shows where the concert halls are, and Near me and the widget show concerts within 50 km. Your location is used and kept only on the phone and is never sent anywhere.",
+        "Concerts within 50 km of where you are, otherwise in a country you choose."),
+ "sv": ("Konserter nära dig",
+        "Spara konserter med stjärnan så får du en påminnelse innan de börjar. Kartan visar var konserthusen ligger, och Nära mig och widgeten visar konserter inom 50 km. Din position används och sparas bara i telefonen och skickas aldrig någonstans.",
+        "Konserterna inom 50 km från där du är, annars i ett land du väljer."),
+ "da": ("Koncerter nær dig",
+        "Gem koncerter med stjernen, så får du en påmindelse, før de begynder. Kortet viser, hvor koncertsalene ligger, og Nær mig og widgetten viser koncerter inden for 50 km. Din position bruges og gemmes kun på telefonen og sendes aldrig nogen steder hen.",
+        "Koncerterne inden for 50 km fra, hvor du er, ellers i et land, du vælger."),
+ "nb": ("Konserter nær deg",
+        "Lagre konserter med stjernen, så får du en påminnelse før de begynner. Kartet viser hvor konserthusene ligger, og Nær meg og widgeten viser konserter innenfor 50 km. Posisjonen din brukes og lagres bare på telefonen og sendes aldri noe sted.",
+        "Konsertene innenfor 50 km fra der du er, ellers i et land du velger."),
+ "nn": ("Konsertar nær deg",
+        "Lagre konsertar med stjerna, så får du ei påminning før dei byrjar. Kartet viser kvar konserthusa ligg, og Nær meg og widgeten viser konsertar innanfor 50 km. Posisjonen din blir brukt og lagra berre på telefonen og blir aldri send nokon stad.",
+        "Konsertane innanfor 50 km frå der du er, elles i eit land du vel."),
+ "fi": ("Konsertit lähelläsi",
+        "Tallenna konsertit tähdellä, niin saat muistutuksen ennen niiden alkua. Kartta näyttää konserttitalojen sijainnit, ja Lähelläni sekä widget näyttävät konsertit 50 km:n säteellä. Sijaintiasi käytetään ja säilytetään vain puhelimessa, eikä sitä lähetetä minnekään.",
+        "Konsertit 50 km:n säteellä sijainnistasi, muuten valitsemassasi maassa."),
+ "is": ("Tónleikar nálægt þér",
+        "Vistaðu tónleika með stjörnunni og þú færð áminningu áður en þeir hefjast. Kortið sýnir hvar tónleikahúsin eru, og Nálægt mér og græjan sýna tónleika í innan við 50 km fjarlægð. Staðsetningin þín er aðeins notuð og geymd í símanum og aldrei send neitt.",
+        "Tónleikar í innan við 50 km frá þér, annars í landi sem þú velur."),
+ "de": ("Konzerte in deiner Nähe",
+        "Merke Konzerte mit dem Stern, dann bekommst du vor Beginn eine Erinnerung. Die Karte zeigt, wo die Konzerthäuser liegen, und In meiner Nähe und das Widget zeigen Konzerte im Umkreis von 50 km. Dein Standort wird nur auf dem Handy verwendet und gespeichert und nie irgendwohin gesendet.",
+        "Konzerte im Umkreis von 50 km um deinen Standort, sonst in einem Land deiner Wahl."),
+ "fr": ("Concerts près de vous",
+        "Enregistrez des concerts avec l'étoile et recevez un rappel avant qu'ils commencent. La carte montre où se trouvent les salles, et Près de moi et le widget affichent les concerts à moins de 50 km. Votre position est utilisée et conservée uniquement sur le téléphone et n'est jamais envoyée.",
+        "Les concerts à moins de 50 km de vous, sinon dans un pays de votre choix."),
+ "it": ("Concerti vicino a te",
+        "Salva i concerti con la stella e ricevi un promemoria prima che inizino. La mappa mostra dove si trovano le sale, e Vicino a me e il widget mostrano i concerti entro 50 km. La tua posizione viene usata e conservata solo sul telefono e non viene mai inviata.",
+        "I concerti entro 50 km da dove sei, altrimenti in un paese che scegli."),
+ "es": ("Conciertos cerca de ti",
+        "Guarda conciertos con la estrella y recibirás un aviso antes de que empiecen. El mapa muestra dónde están los auditorios, y Cerca de mí y el widget muestran conciertos a menos de 50 km. Tu ubicación solo se usa y se guarda en el teléfono y nunca se envía.",
+        "Los conciertos a menos de 50 km de donde estás, si no, en un país que elijas."),
+ "pt": ("Concertos perto de si",
+        "Guarde concertos com a estrela e receba um lembrete antes de começarem. O mapa mostra onde ficam as salas, e Perto de mim e o widget mostram concertos num raio de 50 km. A sua localização só é usada e guardada no telemóvel e nunca é enviada.",
+        "Os concertos num raio de 50 km de onde está, senão num país que escolher."),
+ "nl": ("Concerten bij jou in de buurt",
+        "Bewaar concerten met de ster en je krijgt een herinnering voordat ze beginnen. De kaart toont waar de concertzalen liggen, en In de buurt en de widget tonen concerten binnen 50 km. Je locatie wordt alleen op de telefoon gebruikt en bewaard en nooit verstuurd.",
+        "Concerten binnen 50 km van waar je bent, anders in een land naar keuze."),
+ "pl": ("Koncerty w pobliżu",
+        "Zapisuj koncerty gwiazdką, a dostaniesz przypomnienie przed ich rozpoczęciem. Mapa pokazuje, gdzie są sale koncertowe, a W pobliżu i widżet pokazują koncerty w promieniu 50 km. Twoja lokalizacja jest używana i przechowywana tylko w telefonie i nigdy nie jest nigdzie wysyłana.",
+        "Koncerty w promieniu 50 km od miejsca, w którym jesteś, a w przeciwnym razie w wybranym kraju."),
+ "cs": ("Koncerty ve vašem okolí",
+        "Ukládejte koncerty hvězdičkou a dostanete připomínku, než začnou. Mapa ukazuje, kde koncertní sály jsou, a V okolí a widget ukazují koncerty do 50 km. Vaše poloha se používá a ukládá jen v telefonu a nikam se neodesílá.",
+        "Koncerty do 50 km od místa, kde jste, jinak v zemi, kterou si vyberete."),
+ "hu": ("Koncertek a közeledben",
+        "Mentse a koncerteket a csillaggal, és kezdés előtt emlékeztetőt kap. A térkép mutatja, hol vannak a koncerttermek, A közelemben és a widget pedig az 50 km-en belüli koncerteket. A helyzetét csak a telefon használja és tárolja, és soha nem küldi el sehová.",
+        "Az 50 km-en belüli koncertek, egyébként a választott ország koncertjei."),
+ "ru": ("Концерты рядом с вами",
+        "Сохраняйте концерты звёздочкой и получайте напоминание перед началом. Карта показывает, где находятся концертные залы, а «Рядом» и виджет показывают концерты в радиусе 50 км. Ваше местоположение используется и хранится только в телефоне и никуда не отправляется.",
+        "Концерты в радиусе 50 км от вас, иначе – в выбранной стране."),
+ "tr": ("Yakınınızdaki konserler",
+        "Konserleri yıldızla kaydedin, başlamadan önce hatırlatma alın. Harita konser salonlarının yerini gösterir; Yakınımda ve widget 50 km içindeki konserleri gösterir. Konumunuz yalnızca telefonda kullanılır ve saklanır, hiçbir yere gönderilmez.",
+        "Bulunduğunuz yere 50 km mesafedeki konserler, yoksa seçtiğiniz bir ülkedekiler."),
+}
+assert set(WIDGET_LOC) == set(T)
+KEYS = KEYS + ["widget_near"]
+for _l, (_near, _about, _desc) in WIDGET_LOC.items():
+    _v = list(T[_l])
+    _v[KEYS.index("about_features")] = _about
+    _v[KEYS.index("widget_description")] = _desc
+    T[_l] = tuple(_v) + (_near,)
+
 FOLDERS = {"en": "values", "sv": "values-sv", "da": "values-da", "nb": "values-nb", "nn": "values-nn", "no": "values-no",
            "fi": "values-fi", "is": "values-is", "de": "values-de", "fr": "values-fr", "it": "values-it", "es": "values-es",
            "pt": "values-pt", "nl": "values-nl", "pl": "values-pl", "cs": "values-cs", "hu": "values-hu", "ru": "values-ru",

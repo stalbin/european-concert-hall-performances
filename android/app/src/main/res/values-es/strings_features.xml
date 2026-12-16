@@ -30,11 +30,12 @@
     <string name="map_none">No hay conciertos con lugar en el mapa</string>
     <string name="map_houses">Salas de conciertos en el mapa: %1$d</string>
     <string name="map_approx">La ubicación es aproximada (la ciudad de %1$s).</string>
-    <string name="about_features">Guarda conciertos con la estrella y recibes un recordatorio antes de que empiecen. El mapa muestra dónde están las salas de conciertos, y Cerca de mí muestra conciertos a menos de 50 km. Tu ubicación solo se usa en el teléfono y no se guarda ni se envía.</string>
+    <string name="about_features">Guarda conciertos con la estrella y recibirás un aviso antes de que empiecen. El mapa muestra dónde están los auditorios, y Cerca de mí y el widget muestran conciertos a menos de 50 km. Tu ubicación solo se usa y se guarda en el teléfono y nunca se envía.</string>
     <string name="about_osm">Datos del mapa: © colaboradores de OpenStreetMap (ODbL)</string>
     <string name="widget_next">Próximos conciertos</string>
     <string name="widget_saved">Conciertos guardados</string>
     <string name="widget_none">No hay próximos conciertos</string>
-    <string name="widget_description">Los próximos conciertos en el país que elijas.</string>
+    <string name="widget_description">Los conciertos a menos de 50 km de donde estás, si no, en un país que elijas.</string>
     <string name="widget_country">País</string>
+    <string name="widget_near">Conciertos cerca de ti</string>
 </resources>

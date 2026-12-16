@@ -30,11 +30,12 @@
     <string name="map_none">Ingen koncerter med sted på kortet</string>
     <string name="map_houses">Koncerthuse på kortet: %1$d</string>
     <string name="map_approx">Stedet er omtrentligt (byen %1$s).</string>
-    <string name="about_features">Gem koncerter med stjernen, så får du en påmindelse, før de begynder. Kortet viser, hvor koncerthusene ligger, og Nær mig viser koncerter inden for 50 km. Din position bruges kun på telefonen og gemmes eller sendes ikke.</string>
+    <string name="about_features">Gem koncerter med stjernen, så får du en påmindelse, før de begynder. Kortet viser, hvor koncertsalene ligger, og Nær mig og widgetten viser koncerter inden for 50 km. Din position bruges og gemmes kun på telefonen og sendes aldrig nogen steder hen.</string>
     <string name="about_osm">Kortdata: © OpenStreetMap-bidragydere (ODbL)</string>
     <string name="widget_next">Næste koncerter</string>
     <string name="widget_saved">Gemte koncerter</string>
     <string name="widget_none">Ingen kommende koncerter</string>
-    <string name="widget_description">De næste koncerter i et land, du vælger.</string>
+    <string name="widget_description">Koncerterne inden for 50 km fra, hvor du er, ellers i et land, du vælger.</string>
     <string name="widget_country">Land</string>
+    <string name="widget_near">Koncerter nær dig</string>
 </resources>

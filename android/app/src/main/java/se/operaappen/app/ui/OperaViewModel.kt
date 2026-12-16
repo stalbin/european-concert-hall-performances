@@ -324,6 +324,7 @@ class OperaViewModel(app: Application) : AndroidViewModel(app) {
             val l = PhoneLocation.current(getApplication())
             _state.update { it.copy(near = l, locating = false, locationDenied = l == null && it.locationDenied) }
             recompute("near")
+            if (l != null) OperaWidget.refresh(getApplication())
         }
     }
 

@@ -30,11 +30,12 @@
     <string name="map_none">Kartalla ei ole konsertteja, joilla on sijainti</string>
     <string name="map_houses">Konserttitaloja kartalla: %1$d</string>
     <string name="map_approx">Sijainti on likimääräinen (kaupunki %1$s).</string>
-    <string name="about_features">Tallenna konsertteja tähdellä, niin saat muistutuksen ennen niiden alkua. Kartta näyttää, missä konserttitalot ovat, ja Lähelläni näyttää konsertit 50 km:n säteellä. Sijaintiasi käytetään vain puhelimessa, eikä sitä tallenneta tai lähetetä.</string>
+    <string name="about_features">Tallenna konsertit tähdellä, niin saat muistutuksen ennen niiden alkua. Kartta näyttää konserttitalojen sijainnit, ja Lähelläni sekä widget näyttävät konsertit 50 km:n säteellä. Sijaintiasi käytetään ja säilytetään vain puhelimessa, eikä sitä lähetetä minnekään.</string>
     <string name="about_osm">Karttatiedot: © OpenStreetMapin tekijät (ODbL)</string>
     <string name="widget_next">Seuraavat konsertit</string>
     <string name="widget_saved">Tallennetut konsertit</string>
     <string name="widget_none">Ei tulevia konsertteja</string>
-    <string name="widget_description">Seuraavat konsertit valitsemassasi maassa.</string>
+    <string name="widget_description">Konsertit 50 km:n säteellä sijainnistasi, muuten valitsemassasi maassa.</string>
     <string name="widget_country">Maa</string>
+    <string name="widget_near">Konsertit lähelläsi</string>
 </resources>

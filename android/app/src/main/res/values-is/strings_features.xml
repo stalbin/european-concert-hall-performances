@@ -30,11 +30,12 @@
     <string name="map_none">Engir tónleikar með staðsetningu á kortinu</string>
     <string name="map_houses">Tónlistarhús á kortinu: %1$d</string>
     <string name="map_approx">Staðsetningin er áætluð (borgin %1$s).</string>
-    <string name="about_features">Vistaðu tónleika með stjörnunni og þú færð áminningu áður en þeir hefjast. Kortið sýnir hvar tónlistarhúsin eru og Nálægt mér sýnir tónleika innan 50 km. Staðsetningin þín er aðeins notuð í símanum og er hvorki vistuð né send.</string>
+    <string name="about_features">Vistaðu tónleika með stjörnunni og þú færð áminningu áður en þeir hefjast. Kortið sýnir hvar tónleikahúsin eru, og Nálægt mér og græjan sýna tónleika í innan við 50 km fjarlægð. Staðsetningin þín er aðeins notuð og geymd í símanum og aldrei send neitt.</string>
     <string name="about_osm">Kortagögn: © OpenStreetMap-framlagsaðilar (ODbL)</string>
     <string name="widget_next">Næstu tónleikar</string>
     <string name="widget_saved">Vistaðir tónleikar</string>
     <string name="widget_none">Engir væntanlegir tónleikar</string>
-    <string name="widget_description">Næstu tónleikar í landi sem þú velur.</string>
+    <string name="widget_description">Tónleikar í innan við 50 km frá þér, annars í landi sem þú velur.</string>
     <string name="widget_country">Land</string>
+    <string name="widget_near">Tónleikar nálægt þér</string>
 </resources>

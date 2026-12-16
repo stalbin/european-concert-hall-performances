@@ -30,11 +30,12 @@
     <string name="map_none">Ingen konsertar med stad på kartet</string>
     <string name="map_houses">Konserthus på kartet: %1$d</string>
     <string name="map_approx">Staden er omtrentleg (byen %1$s).</string>
-    <string name="about_features">Lagre konsertar med stjerna, så får du ei påminning før dei byrjar. Kartet viser kvar konserthusa ligg, og Nær meg viser konsertar innanfor 50 km. Posisjonen din vert berre brukt på telefonen og vert ikkje lagra eller send.</string>
+    <string name="about_features">Lagre konsertar med stjerna, så får du ei påminning før dei byrjar. Kartet viser kvar konserthusa ligg, og Nær meg og widgeten viser konsertar innanfor 50 km. Posisjonen din blir brukt og lagra berre på telefonen og blir aldri send nokon stad.</string>
     <string name="about_osm">Kartdata: © OpenStreetMap-bidragsytarar (ODbL)</string>
     <string name="widget_next">Neste konsertar</string>
     <string name="widget_saved">Lagra konsertar</string>
     <string name="widget_none">Ingen komande konsertar</string>
-    <string name="widget_description">Dei neste konsertane i eit land du vel.</string>
+    <string name="widget_description">Konsertane innanfor 50 km frå der du er, elles i eit land du vel.</string>
     <string name="widget_country">Land</string>
+    <string name="widget_near">Konsertar nær deg</string>
 </resources>

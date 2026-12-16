@@ -30,11 +30,12 @@
     <string name="map_none">Haritada konumu olan konser yok</string>
     <string name="map_houses">Haritadaki konser salonları: %1$d</string>
     <string name="map_approx">Konum yaklaşıktır (%1$s şehri).</string>
-    <string name="about_features">Konserleri yıldızla kaydedin, başlamadan önce hatırlatma alın. Harita konser salonlarının yerini gösterir, Yakınımda ise 50 km içindeki konserleri gösterir. Konumunuz yalnızca telefonda kullanılır; kaydedilmez ve gönderilmez.</string>
+    <string name="about_features">Konserleri yıldızla kaydedin, başlamadan önce hatırlatma alın. Harita konser salonlarının yerini gösterir; Yakınımda ve widget 50 km içindeki konserleri gösterir. Konumunuz yalnızca telefonda kullanılır ve saklanır, hiçbir yere gönderilmez.</string>
     <string name="about_osm">Harita verileri: © OpenStreetMap katkıda bulunanlar (ODbL)</string>
     <string name="widget_next">Sıradaki konserler</string>
     <string name="widget_saved">Kaydedilen konserler</string>
     <string name="widget_none">Yaklaşan konser yok</string>
-    <string name="widget_description">Seçtiğiniz bir ülkedeki sıradaki konserler.</string>
+    <string name="widget_description">Bulunduğunuz yere 50 km mesafedeki konserler, yoksa seçtiğiniz bir ülkedekiler.</string>
     <string name="widget_country">Ülke</string>
+    <string name="widget_near">Yakınınızdaki konserler</string>
 </resources>

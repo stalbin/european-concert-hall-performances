@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Säkerhetskopian (Android 11 och äldre): allt utom den senast sparade positionen, som bara ska finnas i telefonen. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="senaste_position.xml" />
+</full-backup-content>

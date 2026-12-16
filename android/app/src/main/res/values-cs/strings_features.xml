@@ -30,11 +30,12 @@
     <string name="map_none">Žádné koncerty s místem na mapě</string>
     <string name="map_houses">Koncertní sály na mapě: %1$d</string>
     <string name="map_approx">Poloha je přibližná (město %1$s).</string>
-    <string name="about_features">Ukládejte koncerty hvězdičkou a před začátkem dostanete připomínku. Mapa ukazuje, kde jsou koncertní sály, a V okolí ukazuje koncerty do 50 km. Vaše poloha se používá jen v telefonu a neukládá se ani neodesílá.</string>
+    <string name="about_features">Ukládejte koncerty hvězdičkou a dostanete připomínku, než začnou. Mapa ukazuje, kde koncertní sály jsou, a V okolí a widget ukazují koncerty do 50 km. Vaše poloha se používá a ukládá jen v telefonu a nikam se neodesílá.</string>
     <string name="about_osm">Mapová data: © přispěvatelé OpenStreetMap (ODbL)</string>
     <string name="widget_next">Nejbližší koncerty</string>
     <string name="widget_saved">Uložené koncerty</string>
     <string name="widget_none">Žádné nadcházející koncerty</string>
-    <string name="widget_description">Nejbližší koncerty ve zvolené zemi.</string>
+    <string name="widget_description">Koncerty do 50 km od místa, kde jste, jinak v zemi, kterou si vyberete.</string>
     <string name="widget_country">Země</string>
+    <string name="widget_near">Koncerty ve vašem okolí</string>
 </resources>

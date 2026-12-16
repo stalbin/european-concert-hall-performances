@@ -30,11 +30,12 @@
     <string name="map_none">Nincs helyszínnel rendelkező koncert a térképen</string>
     <string name="map_houses">Koncerttermek a térképen: %1$d</string>
     <string name="map_approx">A hely csak megközelítő (%1$s városa).</string>
-    <string name="about_features">Mentsd el a koncerteket csillaggal, és kezdés előtt emlékeztetőt kapsz. A térkép megmutatja, hol vannak a koncerttermek, A közelemben pedig az 50 km-en belüli koncerteket mutatja. A tartózkodási helyedet csak a telefon használja, nem menti és nem küldi el.</string>
+    <string name="about_features">Mentse a koncerteket a csillaggal, és kezdés előtt emlékeztetőt kap. A térkép mutatja, hol vannak a koncerttermek, A közelemben és a widget pedig az 50 km-en belüli koncerteket. A helyzetét csak a telefon használja és tárolja, és soha nem küldi el sehová.</string>
     <string name="about_osm">Térképadatok: © OpenStreetMap közreműködők (ODbL)</string>
     <string name="widget_next">Következő koncertek</string>
     <string name="widget_saved">Mentett koncertek</string>
     <string name="widget_none">Nincs közelgő koncert</string>
-    <string name="widget_description">A következő koncertek egy általad választott országban.</string>
+    <string name="widget_description">Az 50 km-en belüli koncertek, egyébként a választott ország koncertjei.</string>
     <string name="widget_country">Ország</string>
+    <string name="widget_near">Koncertek a közeledben</string>
 </resources>

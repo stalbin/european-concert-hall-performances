@@ -34,6 +34,11 @@ import se.operaappen.app.MainActivity
 import se.operaappen.app.R
 import se.operaappen.app.data.Favorites
 import se.operaappen.app.data.FilterPrefs
+import se.operaappen.app.data.NEAR_KM
+import se.operaappen.app.data.Performance
+import se.operaappen.app.data.PhoneLocation
+import se.operaappen.app.data.distanceLabel
+import se.operaappen.app.data.km
 import se.operaappen.app.data.Repository
 import se.operaappen.app.data.SavedPerformance
 import java.time.LocalDate
@@ -49,29 +54,42 @@ private val ACCENT = Color(0xFFF2C6A0)
 private data class WidgetRow(val title: String, val date: LocalDate, val time: String, val place: String)
 
 /**
- * Widget för hemskärmen: de sparade föreställningarna, eller (om inga är sparade) de närmaste föreställningarna
- * i de hus som valts i appen. Läser appens senast hämtade data i telefonen, så den behöver inget eget nät.
+ * Widget för hemskärmen. I första hand konserterna inom [NEAR_KM] km från där telefonen är (om appen har fått
+ * tillgång till positionen via Nära mig), annars de sparade konserterna, annars de närmaste konserterna i de hus
+ * som valts i appen. Läser appens senast hämtade data i telefonen, så den behöver inget eget nät.
  */
 class OperaWidget : GlanceAppWidget() {
     override suspend fun provideGlance(context: Context, id: GlanceId) {
         val locale = context.resources.configuration.locales[0] ?: Locale.getDefault()
         val lang = locale.language
         val now = ZonedDateTime.now()
-        val saved = Favorites.get(context).upcoming().filter { it.start().isAfter(now.minusMinutes(30)) }
-        val (title, rows) = if (saved.isNotEmpty()) {
-            context.getString(R.string.widget_saved) to saved.map { it.row(lang) }
-        } else {
-            val houses = FilterPrefs(context).houses
-            val s = Repository(context).cached()
-            val list = s?.performances.orEmpty().filter { p ->
-                val h = s?.houseById?.get(p.houseId)
-                (houses.isEmpty() || p.houseId in houses) && p.status != "installt" &&
-                    SavedPerformance(p, "", h?.tz.orEmpty()).start().isAfter(now)
-            }.take(5).map { p ->
-                val h = s?.houseById?.get(p.houseId)
-                WidgetRow(p.titleFor(lang), p.date, p.time, h?.nameFor(lang).orEmpty())
+        val s = Repository(context).cached()
+        fun upcoming(p: Performance): Boolean {
+            val h = s?.houseById?.get(p.houseId)
+            return p.status != "installt" && SavedPerformance(p, "", h?.tz.orEmpty()).start().isAfter(now)
+        }
+        val here = PhoneLocation.forWidget(context)
+        val near = if (here != null && s != null) {
+            val dist = s.houses.mapNotNull { h -> h.km(here)?.takeIf { it <= NEAR_KM }?.let { h.id to it } }.toMap()
+            s.performances.filter { it.houseId in dist && upcoming(it) }.take(5).map { p ->
+                val h = s.houseById[p.houseId]
+                WidgetRow(p.titleFor(lang), p.date, p.time,
+                    listOfNotNull(h?.nameFor(lang), dist[p.houseId]?.let { distanceLabel(it, locale) }).joinToString(" · "))
             }
-            context.getString(R.string.widget_next) to list
+        } else emptyList()
+        val saved = Favorites.get(context).upcoming().filter { it.start().isAfter(now.minusMinutes(30)) }
+        val (title, rows) = when {
+            near.isNotEmpty() -> context.getString(R.string.widget_near) to near
+            saved.isNotEmpty() -> context.getString(R.string.widget_saved) to saved.map { it.row(lang) }
+            else -> {
+                val houses = FilterPrefs(context).houses
+                val list = s?.performances.orEmpty().filter { p -> (houses.isEmpty() || p.houseId in houses) && upcoming(p) }
+                    .take(5).map { p ->
+                        val h = s?.houseById?.get(p.houseId)
+                        WidgetRow(p.titleFor(lang), p.date, p.time, h?.nameFor(lang).orEmpty())
+                    }
+                context.getString(R.string.widget_next) to list
+            }
         }
         val fmt = DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM).withLocale(locale)
         val labels = Triple(context.getString(R.string.today), context.getString(R.string.tomorrow), context.getString(R.string.widget_none))

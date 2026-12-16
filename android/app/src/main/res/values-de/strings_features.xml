@@ -30,11 +30,12 @@
     <string name="map_none">Keine Konzerte mit Ort auf der Karte</string>
     <string name="map_houses">Konzerthäuser auf der Karte: %1$d</string>
     <string name="map_approx">Der Ort ist ungefähr (die Stadt %1$s).</string>
-    <string name="about_features">Speichere Konzerte mit dem Stern, dann bekommst du eine Erinnerung, bevor sie beginnen. Die Karte zeigt, wo die Konzerthäuser liegen, und In meiner Nähe zeigt Konzerte im Umkreis von 50 km. Dein Standort wird nur auf dem Telefon verwendet und weder gespeichert noch gesendet.</string>
+    <string name="about_features">Merke Konzerte mit dem Stern, dann bekommst du vor Beginn eine Erinnerung. Die Karte zeigt, wo die Konzerthäuser liegen, und In meiner Nähe und das Widget zeigen Konzerte im Umkreis von 50 km. Dein Standort wird nur auf dem Handy verwendet und gespeichert und nie irgendwohin gesendet.</string>
     <string name="about_osm">Kartendaten: © OpenStreetMap-Mitwirkende (ODbL)</string>
     <string name="widget_next">Nächste Konzerte</string>
     <string name="widget_saved">Gespeicherte Konzerte</string>
     <string name="widget_none">Keine kommenden Konzerte</string>
-    <string name="widget_description">Die nächsten Konzerte in einem Land deiner Wahl.</string>
+    <string name="widget_description">Konzerte im Umkreis von 50 km um deinen Standort, sonst in einem Land deiner Wahl.</string>
     <string name="widget_country">Land</string>
+    <string name="widget_near">Konzerte in deiner Nähe</string>
 </resources>

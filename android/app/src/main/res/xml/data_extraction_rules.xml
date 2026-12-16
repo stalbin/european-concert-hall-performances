@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Säkerhetskopia och flytt till ny telefon (Android 12 och senare): allt utom den senast sparade positionen. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="senaste_position.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="senaste_position.xml" />
+    </device-transfer>
+</data-extraction-rules>

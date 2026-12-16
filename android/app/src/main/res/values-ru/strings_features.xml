@@ -30,11 +30,12 @@
     <string name="map_none">Нет концертов с местом на карте</string>
     <string name="map_houses">Концертные залы на карте: %1$d</string>
     <string name="map_approx">Место указано приблизительно (город %1$s).</string>
-    <string name="about_features">Сохраняйте концерты звёздочкой, и перед началом вы получите напоминание. Карта показывает, где находятся концертные залы, а «Рядом со мной» — концерты в радиусе 50 км. Ваше местоположение используется только на телефоне, не сохраняется и никуда не отправляется.</string>
+    <string name="about_features">Сохраняйте концерты звёздочкой и получайте напоминание перед началом. Карта показывает, где находятся концертные залы, а «Рядом» и виджет показывают концерты в радиусе 50 км. Ваше местоположение используется и хранится только в телефоне и никуда не отправляется.</string>
     <string name="about_osm">Данные карты: © участники OpenStreetMap (ODbL)</string>
     <string name="widget_next">Ближайшие концерты</string>
     <string name="widget_saved">Сохранённые концерты</string>
     <string name="widget_none">Нет предстоящих концертов</string>
-    <string name="widget_description">Ближайшие концерты в выбранной стране.</string>
+    <string name="widget_description">Концерты в радиусе 50 км от вас, иначе – в выбранной стране.</string>
     <string name="widget_country">Страна</string>
+    <string name="widget_near">Концерты рядом с вами</string>
 </resources>
