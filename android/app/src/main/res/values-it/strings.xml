@@ -70,6 +70,9 @@
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Il prezzo unico è di soli %1$s.</string>
     <string name="welcome_price_approx">Il prezzo unico è di soli 1 € circa più IVA, nella tua valuta locale.</string>
+    <string name="read_more">Leggi di più</string>
+    <string name="show_less">Mostra meno</string>
+    <string name="website">Sito web</string>
     <string name="fmt_day">EEEE d MMMM</string>
     <string name="fmt_day_year">EEEE d MMMM yyyy</string>
     <string name="fmt_short">d MMM</string>
@@ -98,7 +101,4 @@
         <item quantity="one">Il periodo di prova è terminato. Senza acquisto l\'app smetterà di funzionare tra %d giorno.</item>
         <item quantity="other">Il periodo di prova è terminato. Senza acquisto l\'app smetterà di funzionare tra %d giorni.</item>
     </plurals>
-    <string name="read_more">Leggi di più</string>
-    <string name="show_less">Mostra meno</string>
-    <string name="website">Sito web</string>
 </resources>

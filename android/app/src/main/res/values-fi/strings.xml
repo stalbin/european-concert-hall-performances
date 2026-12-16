@@ -70,6 +70,9 @@
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Edullinen kertahinta on %1$s.</string>
     <string name="welcome_price_approx">Edullinen kertahinta on noin 1 € + arvonlisävero paikallisessa valuutassasi.</string>
+    <string name="read_more">Lue lisää</string>
+    <string name="show_less">Näytä vähemmän</string>
+    <string name="website">Verkkosivu</string>
     <string name="fmt_day">cccc d. MMMM</string>
     <string name="fmt_day_year">cccc d. MMMM yyyy</string>
     <string name="fmt_short">d. MMM</string>
@@ -98,7 +101,4 @@
         <item quantity="one">Kokeilujakso on päättynyt. Ilman ostoa sovellus lakkaa toimimasta %d päivän kuluttua.</item>
         <item quantity="other">Kokeilujakso on päättynyt. Ilman ostoa sovellus lakkaa toimimasta %d päivän kuluttua.</item>
     </plurals>
-    <string name="read_more">Lue lisää</string>
-    <string name="show_less">Näytä vähemmän</string>
-    <string name="website">Verkkosivu</string>
 </resources>

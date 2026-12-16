@@ -330,25 +330,7 @@ T["hu"] = dict(app_name="European Opera Performances", cd_search_open="Előadás
  n_houses=("%d operaház", "%d operaház"), n_selected=("%d kiválasztva", "%d kiválasztva"), n_performances=("%d előadás", "%d előadás"),
  n_countries=("%d ország", "%d ország"))
 
-T["ru"] = dict(app_name="European Opera Performances", cd_search_open="Поиск спектаклей", cd_search_close="Закрыть поиск", cd_about="О приложении",
- no_performances="Нет спектаклей.", retry="Повторить", city_placeholder="Город", cd_all_cities="Все города", from_today="С сегодняшнего дня",
- from_date="С %1$s", date_show="Показать", date_title="Показать спектакли с", search_placeholder="Поиск спектакля или театра",
- cd_clear_search="Очистить поиск", all_houses="Все оперные театры", nothing_matches="Подходящих спектаклей нет.", show_all="Показать все",
- today="Сегодня", tomorrow="Завтра", status_sold_out="Билеты проданы", status_cancelled="Отменён", status_few_left="Мало билетов",
- footer="Обновлено %1$s. Спектакли загружаются раз в день с сайтов театров – перед покупкой билетов всегда уточняйте время и место в театре.",
- unknown="неизвестно", choose_houses="Выбрать оперные театры", none_selected_hint="Ничего не выбрано = показаны все театры.",
- country_ru="Российская Федерация", season_summer="летний фестиваль", season_project="независимая оперная труппа", season_district="региональная опера",
- none_right_now="сейчас нет", close="Закрыть", about_title="О European Opera Performances",
- about_text="Спектакли оперных театров и фестивалей всей Европы – включая Турцию и Российскую Федерацию – в одном месте, начиная с сегодняшнего дня. Нажмите на спектакль, чтобы узнать больше на сайте театра.",
- updated="Обновлено %1$s", error_no_data="Не удалось загрузить спектакли. Проверьте подключение к интернету и повторите попытку.",
- error_offline="Нет подключения – показаны последние загруженные спектакли.",
- note_premiere="Премьера", note_period="Идёт %1$s", note_other_organizer="Другой организатор",
- genre_opera="Опера", genre_operetta="Оперетта", genre_dance="Балет/танец", genre_musical="Мюзикл", genre_concert="Концерт",
- genre_children="Детям и юношеству", genre_other="Другое", tap_for_info="Нажмите, чтобы узнать больше", tickets="Билеты",
- n_houses=("%d оперный театр", "%d оперных театра", "%d оперных театров", "%d оперного театра"),
- n_selected=("%d выбран", "%d выбрано", "%d выбрано", "%d выбрано"),
- n_performances=("%d спектакль", "%d спектакля", "%d спектаклей", "%d спектакля"),
- n_countries=("%d страна", "%d страны", "%d стран", "%d страны"))
+T["uk"] = dict(app_name='European Concert Halls', cd_search_open='Пошук концертів', cd_search_close='Закрити пошук', cd_about='Про застосунок', no_performances='Немає концертів.', retry='Спробувати ще раз', city_placeholder='Місто', cd_all_cities='Усі міста', from_today='Від сьогодні', from_date='З %1$s', date_show='Показати', date_title='Показати концерти з', search_placeholder='Пошук концерту або концертного залу', cd_clear_search='Очистити пошук', all_houses='Усі концертні зали', nothing_matches='Немає відповідних концертів.', show_all='Показати все', today='Сьогодні', tomorrow='Завтра', status_sold_out='Квитки розпродано', status_cancelled='Скасовано', status_few_left='Залишилося мало квитків', footer='Оновлено %1$s. Концерти завантажуються раз на добу із сайтів концертних залів – перед купівлею квитків завжди уточнюйте час і місце проведення в концертному залі.', unknown='невідомо', choose_houses='Вибрати концертні зали', none_selected_hint='Нічого не вибрано = показано всі концертні зали.', country_ru='Російська Федерація', season_summer='фестиваль', season_project='незалежна оперна трупа', season_district='регіональна опера', none_right_now='зараз немає', close='Закрити', about_title='Про European Concert Halls', about_text='Концерти в концертних залах, оркестрів, джаз-клубів і музичних фестивалів з усієї Європи – оркестрова та камерна музика, сольні концерти, хорова музика, опера в концертному виконанні та джаз – зібрані в одному місці, починаючи від сьогодні. Торкніться концерту, щоб дізнатися більше на сайті концертного залу.', updated='Оновлено %1$s', error_no_data='Не вдалося завантажити концерти. Перевірте підключення до інтернету й спробуйте ще раз.', error_offline='Немає з’єднання – показано останні завантажені концерти.', note_premiere='Прем’єра', note_period='Триває %1$s', note_other_organizer='Інший організатор', genre_opera='Опера', genre_operetta='Оперета', genre_dance='Балет/танець', genre_musical='Мюзикл', genre_concert='Концерт', genre_children='Для дітей і молоді', genre_other='Інше', tap_for_info='Торкніться, щоб дізнатися більше', tickets='Квитки', n_houses=('%d концертний зал', '%d концертні зали', '%d концертних залів', '%d концертного залу'), n_selected=('Вибрано: %d', 'Вибрано: %d', 'Вибрано: %d', 'Вибрано: %d'), n_performances=('%d концерт', '%d концерти', '%d концертів', '%d концерту'), n_countries=('%d країна', '%d країни', '%d країн', '%d країни'))
 
 T["tr"] = dict(app_name="European Opera Performances", cd_search_open="Gösteri ara", cd_search_close="Aramayı kapat", cd_about="Uygulama hakkında",
  no_performances="Gösteri yok.", retry="Tekrar dene", city_placeholder="Şehir", cd_all_cities="Tüm şehirler", from_today="Bugünden itibaren",
@@ -369,7 +351,7 @@ T["tr"] = dict(app_name="European Opera Performances", cd_search_open="Gösteri 
  n_countries=("%d ülke", "%d ülke"))
 
 # Synlig upplysning om att appen gäller de större husen
-COVERAGE = {'en': 'Covers the larger opera houses and festivals – not every stage in Europe. More are added over time.', 'sv': 'Omfattar de större operahusen och festivalerna – inte alla scener i Europa. Fler läggs till efter hand.', 'da': 'Omfatter de større operahuse og festivaler – ikke alle scener i Europa. Flere kommer til løbende.', 'nb': 'Omfatter de større operahusene og festivalene – ikke alle scener i Europa. Flere legges til etter hvert.', 'nn': 'Omfattar dei større operahusa og festivalane – ikkje alle scener i Europa. Fleire kjem til etter kvart.', 'fi': 'Mukana ovat suurimmat oopperatalot ja festivaalit – eivät kaikki Euroopan näyttämöt. Lisää tulee vähitellen.', 'is': 'Nær yfir stærri óperuhús og hátíðir – ekki öll svið í Evrópu. Fleiri bætast við smám saman.', 'de': 'Enthält die größeren Opernhäuser und Festivals – nicht jede Bühne Europas. Weitere kommen nach und nach hinzu.', 'fr': "Couvre les principales maisons d'opéra et festivals – pas toutes les scènes d'Europe. D'autres s'ajoutent au fil du temps.", 'it': "Comprende i principali teatri d'opera e festival – non tutti i palcoscenici d'Europa. Altri verranno aggiunti col tempo.", 'es': 'Incluye los principales teatros de ópera y festivales, no todos los escenarios de Europa. Se irán añadiendo más.', 'pt': 'Inclui os principais teatros de ópera e festivais – não todos os palcos da Europa. Outros serão acrescentados com o tempo.', 'nl': 'Bevat de grotere operahuizen en festivals – niet elk podium in Europa. Er komen er geleidelijk meer bij.', 'pl': 'Obejmuje większe teatry operowe i festiwale – nie wszystkie sceny w Europie. Kolejne będą stopniowo dodawane.', 'cs': 'Zahrnuje větší operní domy a festivaly – ne všechny scény v Evropě. Další budou postupně přibývat.', 'hu': 'A nagyobb operaházakat és fesztiválokat tartalmazza – nem Európa összes színpadát. Továbbiak folyamatosan bekerülnek.', 'ru': 'Охватывает крупные оперные театры и фестивали – не все сцены Европы. Со временем будут добавляться новые.', 'tr': "Büyük opera binalarını ve festivalleri kapsar – Avrupa'daki tüm sahneleri değil. Zamanla yenileri eklenecek."}
+COVERAGE = {'en': 'Covers the larger opera houses and festivals – not every stage in Europe. More are added over time.', 'sv': 'Omfattar de större operahusen och festivalerna – inte alla scener i Europa. Fler läggs till efter hand.', 'da': 'Omfatter de større operahuse og festivaler – ikke alle scener i Europa. Flere kommer til løbende.', 'nb': 'Omfatter de større operahusene og festivalene – ikke alle scener i Europa. Flere legges til etter hvert.', 'nn': 'Omfattar dei større operahusa og festivalane – ikkje alle scener i Europa. Fleire kjem til etter kvart.', 'fi': 'Mukana ovat suurimmat oopperatalot ja festivaalit – eivät kaikki Euroopan näyttämöt. Lisää tulee vähitellen.', 'is': 'Nær yfir stærri óperuhús og hátíðir – ekki öll svið í Evrópu. Fleiri bætast við smám saman.', 'de': 'Enthält die größeren Opernhäuser und Festivals – nicht jede Bühne Europas. Weitere kommen nach und nach hinzu.', 'fr': "Couvre les principales maisons d'opéra et festivals – pas toutes les scènes d'Europe. D'autres s'ajoutent au fil du temps.", 'it': "Comprende i principali teatri d'opera e festival – non tutti i palcoscenici d'Europa. Altri verranno aggiunti col tempo.", 'es': 'Incluye los principales teatros de ópera y festivales, no todos los escenarios de Europa. Se irán añadiendo más.', 'pt': 'Inclui os principais teatros de ópera e festivais – não todos os palcos da Europa. Outros serão acrescentados com o tempo.', 'nl': 'Bevat de grotere operahuizen en festivals – niet elk podium in Europa. Er komen er geleidelijk meer bij.', 'pl': 'Obejmuje większe teatry operowe i festiwale – nie wszystkie sceny w Europie. Kolejne będą stopniowo dodawane.', 'cs': 'Zahrnuje větší operní domy a festivaly – ne všechny scény v Evropě. Další budou postupně přibývat.', 'hu': 'A nagyobb operaházakat és fesztiválokat tartalmazza – nem Európa összes színpadát. Továbbiak folyamatosan bekerülnek.', "uk": 'Охоплює великі оперні театри та фестивалі – не всі сцени Європи. Згодом додаватимуться нові.', 'tr': "Büyük opera binalarını ve festivalleri kapsar – Avrupa'daki tüm sahneleri değil. Zamanla yenileri eklenecek."}
 KEYS = KEYS + ["coverage_note"]
 for _l, _t in COVERAGE.items():
     T[_l]["coverage_note"] = _t
@@ -392,7 +374,7 @@ UNREACHABLE = {
     "pl": "Kalendarzy niektórych teatrów operowych nie da się obecnie odczytać automatycznie, dlatego ich spektakli brakuje w aplikacji.",
     "cs": "Kalendáře některých operních domů zatím nelze načíst automaticky, proto jejich představení v aplikaci chybí.",
     "hu": "Néhány operaház műsornaptárát jelenleg nem lehet automatikusan beolvasni, ezért az előadásaik hiányoznak az alkalmazásból.",
-    "ru": "Афиши некоторых оперных театров пока невозможно считать автоматически, поэтому их спектаклей нет в приложении.",
+    "uk": 'Афіші деяких оперних театрів наразі неможливо зчитати автоматично, тому їхніх вистав немає в застосунку.',
     "tr": "Bazı opera binalarının takvimleri şu anda otomatik olarak okunamıyor, bu yüzden gösterileri uygulamada yer almıyor.",
 }
 KEYS = KEYS + ["unreachable_note"]
@@ -417,7 +399,7 @@ CALENDAR = {
     "pl": ("Dodaj do kalendarza", "Nie znaleziono aplikacji kalendarza w telefonie."),
     "cs": ("Přidat do kalendáře", "V telefonu nebyla nalezena žádná aplikace kalendáře."),
     "hu": ("Hozzáadás a naptárhoz", "Nem található naptáralkalmazás a telefonon."),
-    "ru": ("Добавить в календарь", "На телефоне не найдено приложение календаря."),
+    "uk": ('Додати в календар', 'На телефоні не знайдено застосунку календаря.'),
     "tr": ("Takvime ekle", "Telefonda takvim uygulaması bulunamadı."),
 }
 KEYS = KEYS + ["add_to_calendar", "no_calendar_app"]
@@ -630,19 +612,7 @@ C = {
    coverage_note="Nagyobb koncerttermek és fesztiválok válogatása – nem Európa összes színpada. Továbbiak folyamatosan kerülnek be.",
    unreachable_note="Néhány koncertterem műsorát jelenleg nem lehet automatikusan beolvasni, ezért koncertjeik hiányoznak az alkalmazásból.",
    genres=("Zenekari", "Kamarazene", "Szólóest", "Kórus és ének", "Opera", "Jazz", "Család", "Egyéb")),
- "ru": dict(cd_search_open="Поиск концертов", no_performances="Нет концертов.", date_title="Показать концерты с",
-   search_placeholder="Поиск концерта или зала", all_houses="Все концертные залы", nothing_matches="Подходящих концертов нет.",
-   footer="Обновлено %1$s. Концерты загружаются раз в сутки с сайтов концертных залов – перед покупкой билетов всегда уточняйте время и место в зале.",
-   choose_houses="Выбрать концертные залы", none_selected_hint="Ничего не выбрано = показаны все залы.", season_summer="фестиваль",
-   about_title="О приложении European Concert Halls",
-   about_text="Концерты концертных залов, оркестров, джаз-клубов и музыкальных фестивалей всей Европы – симфоническая и камерная музыка, сольные концерты, хоровая музыка, опера в концертном исполнении и джаз – в одном месте, начиная с сегодняшнего дня. Нажмите на концерт, чтобы узнать больше на сайте зала.",
-   error_no_data="Не удалось загрузить концерты. Проверьте подключение к интернету и попробуйте ещё раз.",
-   error_offline="Нет подключения – показаны последние загруженные концерты.",
-   n_houses=("%d концертный зал", "%d концертных зала", "%d концертных залов", "%d концертного зала"),
-   n_performances=("%d концерт", "%d концерта", "%d концертов", "%d концерта"),
-   coverage_note="Включает подборку крупных концертных залов и фестивалей – не все сцены Европы. Со временем добавляются новые.",
-   unreachable_note="Афиши некоторых концертных залов пока невозможно считать автоматически, поэтому их концертов нет в приложении.",
-   genres=("Оркестр", "Камерная музыка", "Сольный концерт", "Хор и вокал", "Опера", "Джаз", "Для всей семьи", "Другое")),
+ "uk": dict(cd_search_open='Пошук концертів', no_performances='Немає концертів.', date_title='Показати концерти з', search_placeholder='Пошук концерту або концертного залу', all_houses='Усі концертні зали', nothing_matches='Немає відповідних концертів.', footer='Оновлено %1$s. Концерти завантажуються раз на добу із сайтів концертних залів – перед купівлею квитків завжди уточнюйте час і місце проведення в концертному залі.', choose_houses='Вибрати концертні зали', none_selected_hint='Нічого не вибрано = показано всі концертні зали.', season_summer='фестиваль', about_title='Про European Concert Halls', about_text='Концерти в концертних залах, оркестрів, джаз-клубів і музичних фестивалів з усієї Європи – оркестрова та камерна музика, сольні концерти, хорова музика, опера в концертному виконанні та джаз – зібрані в одному місці, починаючи від сьогодні. Торкніться концерту, щоб дізнатися більше на сайті концертного залу.', error_no_data='Не вдалося завантажити концерти. Перевірте підключення до інтернету й спробуйте ще раз.', error_offline='Немає з’єднання – показано останні завантажені концерти.', n_houses=('%d концертний зал', '%d концертні зали', '%d концертних залів', '%d концертного залу'), n_performances=('%d концерт', '%d концерти', '%d концертів', '%d концерту'), coverage_note='Охоплює добірку великих концертних залів і фестивалів – не всі сцени Європи. Згодом додаватимуться нові.', unreachable_note='Афіші деяких концертних залів наразі неможливо зчитати автоматично, тому їхніх концертів немає в застосунку.', genres=('Оркестрова музика', 'Камерна музика', 'Сольний концерт', 'Хор і вокал', 'Опера', 'Джаз', 'Для всієї родини', 'Інше')),
  "tr": dict(cd_search_open="Konser ara", no_performances="Konser yok.", date_title="Şu tarihten itibaren konserleri göster",
    search_placeholder="Konser veya konser salonu ara", all_houses="Tüm konser salonları", nothing_matches="Eşleşen konser yok.",
    footer="Güncellendi: %1$s. Konserler, konser salonlarının web sitelerinden günde bir kez alınır – bilet almadan önce saati ve yeri her zaman salondan kontrol edin.",
@@ -819,18 +789,7 @@ PAY = {
         ("A próbaidőszak %d nap múlva lejár.", "A próbaidőszak %d nap múlva lejár."),
         ("A próbaidőszak lejárt. Vásárlás nélkül az alkalmazás %d nap múlva leáll.",
          "A próbaidőszak lejárt. Vásárlás nélkül az alkalmazás %d nap múlva leáll.")),
- "ru": ("Пробный период", "Разблокируйте European Concert Halls навсегда разовой покупкой.", "Купить", "Купить за %1$s", "Позже",
-        "Пробный период закончился",
-        "Купите приложение, чтобы и дальше видеть концерты. Это разовая оплата, покупка действует навсегда и привязана к вашему аккаунту Google.",
-        "Уже купили? Проверить снова", "Спасибо за покупку!",
-        "Покупка ожидает подтверждения оплаты. Приложение разблокируется, как только она завершится.",
-        "Покупки сейчас недоступны. Проверьте, что Google Play установлен и есть подключение к интернету, и повторите попытку.",
-        ("Пробный период закончится через %d день.", "Пробный период закончится через %d дня.",
-         "Пробный период закончится через %d дней.", "Пробный период закончится через %d дня."),
-        ("Пробный период закончился. Без покупки приложение перестанет работать через %d день.",
-         "Пробный период закончился. Без покупки приложение перестанет работать через %d дня.",
-         "Пробный период закончился. Без покупки приложение перестанет работать через %d дней.",
-         "Пробный период закончился. Без покупки приложение перестанет работать через %d дня.")),
+ "uk": ('Пробний період', 'Розблокуйте European Concert Halls назавжди разовою покупкою.', 'Купити', 'Купити за %1$s', 'Пізніше', 'Пробний період завершився', 'Купіть застосунок, щоб і далі бачити концерти. Це разовий платіж: покупка діє назавжди й прив’язана до вашого облікового запису Google.', 'Уже купили? Перевірити ще раз', 'Дякуємо за покупку!', 'Покупка очікує підтвердження оплати. Застосунок розблокується, щойно її буде завершено.', 'Покупки зараз недоступні. Перевірте, чи встановлено Google Play і чи є підключення до інтернету, і спробуйте ще раз.', ('Пробний період завершиться через %d день.', 'Пробний період завершиться через %d дні.', 'Пробний період завершиться через %d днів.', 'Пробний період завершиться через %d дня.'), ('Пробний період завершився. Без покупки застосунок перестане працювати через %d день.', 'Пробний період завершився. Без покупки застосунок перестане працювати через %d дні.', 'Пробний період завершився. Без покупки застосунок перестане працювати через %d днів.', 'Пробний період завершився. Без покупки застосунок перестане працювати через %d дня.')),
  "tr": ("Deneme süresi", "European Concert Halls'un kilidini tek seferlik bir satın alma ile kalıcı olarak açın.", "Satın al",
         "%1$s karşılığında satın al", "Daha sonra",
         "Deneme süresi sona erdi",
@@ -869,7 +828,7 @@ WELCOME = {
  "pl": ("Witamy!", "Możesz wypróbować European Concert Halls przez trzy dni. Potem aplikację można odblokować na stałe jednorazowym zakupem w Google Play. Dzień przed końcem okresu próbnego otrzymasz przypomnienie.", "OK"),
  "cs": ("Vítejte!", "European Concert Halls můžete vyzkoušet tři dny. Poté lze aplikaci natrvalo odemknout jednorázovým nákupem v Google Play. Den před koncem zkušební doby dostanete připomenutí.", "OK"),
  "hu": ("Üdvözöljük!", "A(z) European Concert Halls alkalmazást három napig kipróbálhatja. Ezután az alkalmazás egyszeri vásárlással véglegesen feloldható a Google Playen. A próbaidőszak vége előtti napon emlékeztetőt kap.", "OK"),
- "ru": ("Добро пожаловать!", "Вы можете пробовать European Concert Halls в течение трёх дней. После этого приложение можно разблокировать навсегда разовой покупкой в Google Play. За день до окончания пробного периода вы получите напоминание.", "OK"),
+ "uk": ('Вітаємо!', 'Ви можете випробувати European Concert Halls протягом трьох днів. Після цього застосунок можна розблокувати назавжди разовою покупкою в Google Play. За день до завершення пробного періоду ви отримаєте нагадування.', 'OK'),
  "tr": ("Hoş geldiniz!", "European Concert Halls uygulamasını üç gün boyunca deneyebilirsiniz. Ardından uygulamanın kilidi Google Play'de tek seferlik bir satın alımla kalıcı olarak açılabilir. Deneme süresi bitmeden bir gün önce bir hatırlatma alırsınız.", "Tamam"),
 }
 KEYS = KEYS + WELCOME_KEYS
@@ -880,8 +839,8 @@ for _l, _v in WELCOME.items():
 # Datummönster (java.time) per språk: veckodag + dag + månad, med och utan år; kort form
 
 # Priset i välkomstrutan: det riktiga priset från Google Play, annars ett ungefärligt pris.
-WELCOME_PRICE = {'en': 'The low one-time price is %1$s.', 'sv': 'Det låga engångspriset är %1$s.', 'da': 'Den lave engangspris er %1$s.', 'nb': 'Den lave engangsprisen er %1$s.', 'nn': 'Den låge eingongsprisen er %1$s.', 'fi': 'Edullinen kertahinta on %1$s.', 'is': 'Lága eingreiðsluverðið er %1$s.', 'de': 'Der niedrige Einmalpreis beträgt %1$s.', 'fr': 'Le prix unique est de seulement %1$s.', 'it': 'Il prezzo unico è di soli %1$s.', 'es': 'El precio único es de solo %1$s.', 'pt': 'O preço único é de apenas %1$s.', 'nl': 'De lage eenmalige prijs is %1$s.', 'pl': 'Niska jednorazowa cena to %1$s.', 'cs': 'Nízká jednorázová cena je %1$s.', 'hu': 'Az alacsony egyszeri ár %1$s.', 'ru': 'Низкая разовая цена – %1$s.', 'tr': 'Düşük tek seferlik fiyat: %1$s.'}
-WELCOME_PRICE_APPROX = {'en': 'The low one-time price is about €1 plus VAT, in your local currency.', 'sv': 'Det låga engångspriset är cirka 1 € plus moms, i din lokala valuta.', 'da': 'Den lave engangspris er ca. 1 € plus moms, i din lokale valuta.', 'nb': 'Den lave engangsprisen er ca. 1 € pluss mva., i din lokale valuta.', 'nn': 'Den låge eingongsprisen er ca. 1 € pluss mva., i den lokale valutaen din.', 'fi': 'Edullinen kertahinta on noin 1 € + arvonlisävero paikallisessa valuutassasi.', 'is': 'Lága eingreiðsluverðið er um 1 € auk virðisaukaskatts, í þínum gjaldmiðli.', 'de': 'Der niedrige Einmalpreis beträgt etwa 1 € zuzüglich Mehrwertsteuer, in deiner Landeswährung.', 'fr': 'Le prix unique est de seulement 1 € HT environ, dans votre monnaie locale.', 'it': 'Il prezzo unico è di soli 1 € circa più IVA, nella tua valuta locale.', 'es': 'El precio único es de solo 1 € aproximadamente más IVA, en tu moneda local.', 'pt': 'O preço único é de apenas cerca de 1 € mais IVA, na sua moeda local.', 'nl': 'De lage eenmalige prijs is ongeveer € 1 exclusief btw, in je eigen valuta.', 'pl': 'Niska jednorazowa cena to około 1 € plus VAT, w Twojej walucie.', 'cs': 'Nízká jednorázová cena je přibližně 1 € bez DPH, v místní měně.', 'hu': 'Az alacsony egyszeri ár körülbelül 1 € + áfa, a helyi pénznemben.', 'ru': 'Низкая разовая цена – около 1 € плюс НДС, в вашей местной валюте.', 'tr': 'Düşük tek seferlik fiyat: yaklaşık 1 € + KDV, yerel para biriminizde.'}
+WELCOME_PRICE = {'en': 'The low one-time price is %1$s.', 'sv': 'Det låga engångspriset är %1$s.', 'da': 'Den lave engangspris er %1$s.', 'nb': 'Den lave engangsprisen er %1$s.', 'nn': 'Den låge eingongsprisen er %1$s.', 'fi': 'Edullinen kertahinta on %1$s.', 'is': 'Lága eingreiðsluverðið er %1$s.', 'de': 'Der niedrige Einmalpreis beträgt %1$s.', 'fr': 'Le prix unique est de seulement %1$s.', 'it': 'Il prezzo unico è di soli %1$s.', 'es': 'El precio único es de solo %1$s.', 'pt': 'O preço único é de apenas %1$s.', 'nl': 'De lage eenmalige prijs is %1$s.', 'pl': 'Niska jednorazowa cena to %1$s.', 'cs': 'Nízká jednorázová cena je %1$s.', 'hu': 'Az alacsony egyszeri ár %1$s.', "uk": 'Низька разова ціна – %1$s.', 'tr': 'Düşük tek seferlik fiyat: %1$s.'}
+WELCOME_PRICE_APPROX = {'en': 'The low one-time price is about €1 plus VAT, in your local currency.', 'sv': 'Det låga engångspriset är cirka 1 € plus moms, i din lokala valuta.', 'da': 'Den lave engangspris er ca. 1 € plus moms, i din lokale valuta.', 'nb': 'Den lave engangsprisen er ca. 1 € pluss mva., i din lokale valuta.', 'nn': 'Den låge eingongsprisen er ca. 1 € pluss mva., i den lokale valutaen din.', 'fi': 'Edullinen kertahinta on noin 1 € + arvonlisävero paikallisessa valuutassasi.', 'is': 'Lága eingreiðsluverðið er um 1 € auk virðisaukaskatts, í þínum gjaldmiðli.', 'de': 'Der niedrige Einmalpreis beträgt etwa 1 € zuzüglich Mehrwertsteuer, in deiner Landeswährung.', 'fr': 'Le prix unique est de seulement 1 € HT environ, dans votre monnaie locale.', 'it': 'Il prezzo unico è di soli 1 € circa più IVA, nella tua valuta locale.', 'es': 'El precio único es de solo 1 € aproximadamente más IVA, en tu moneda local.', 'pt': 'O preço único é de apenas cerca de 1 € mais IVA, na sua moeda local.', 'nl': 'De lage eenmalige prijs is ongeveer € 1 exclusief btw, in je eigen valuta.', 'pl': 'Niska jednorazowa cena to około 1 € plus VAT, w Twojej walucie.', 'cs': 'Nízká jednorázová cena je přibližně 1 € bez DPH, v místní měně.', 'hu': 'Az alacsony egyszeri ár körülbelül 1 € + áfa, a helyi pénznemben.', "uk": 'Низька разова ціна – близько 1 € плюс ПДВ у вашій місцевій валюті.', 'tr': 'Düşük tek seferlik fiyat: yaklaşık 1 € + KDV, yerel para biriminizde.'}
 KEYS = KEYS + ["welcome_price", "welcome_price_approx"]
 for _l in WELCOME_PRICE_APPROX:
     T[_l]["welcome_price"] = WELCOME_PRICE[_l]
@@ -905,13 +864,38 @@ FMTS = {
     "pl": ("EEEE, d MMMM", "EEEE, d MMMM yyyy", "d MMM", "d MMM yyyy"),
     "cs": ("EEEE d. MMMM", "EEEE d. MMMM yyyy", "d. MMM", "d. MMM yyyy"),
     "hu": ("MMMM d., EEEE", "yyyy. MMMM d., EEEE", "MMM d.", "yyyy. MMM d."),
-    "ru": ("EEEE, d MMMM", "EEEE, d MMMM yyyy", "d MMM", "d MMM yyyy"),
+    "uk": ('EEEE, d MMMM', "EEEE, d MMMM yyyy 'р'.", 'd MMM', "d MMM yyyy 'р'."),
     "tr": ("d MMMM EEEE", "d MMMM yyyy EEEE", "d MMM", "d MMM yyyy"),
 }
 
+# Läs mer / Visa mindre / Hemsida i kortet (fanns tidigare bara handskrivna i strings.xml).
+DETAIL = {
+    "en": ('Read more', 'Show less', 'Website'),
+    "sv": ('Läs mer', 'Visa mindre', 'Hemsida'),
+    "da": ('Læs mere', 'Vis mindre', 'Hjemmeside'),
+    "nb": ('Les mer', 'Vis mindre', 'Nettside'),
+    "nn": ('Les meir', 'Vis mindre', 'Nettstad'),
+    "fi": ('Lue lisää', 'Näytä vähemmän', 'Verkkosivu'),
+    "is": ('Lesa meira', 'Sýna minna', 'Vefsíða'),
+    "de": ('Mehr lesen', 'Weniger', 'Website'),
+    "fr": ('Lire la suite', 'Réduire', 'Site web'),
+    "it": ('Leggi di più', 'Mostra meno', 'Sito web'),
+    "es": ('Leer más', 'Ver menos', 'Sitio web'),
+    "pt": ('Ler mais', 'Mostrar menos', 'Site'),
+    "nl": ('Lees meer', 'Minder', 'Website'),
+    "pl": ('Czytaj więcej', 'Zwiń', 'Strona'),
+    "cs": ('Číst více', 'Zobrazit méně', 'Web'),
+    "hu": ('Tovább', 'Kevesebb', 'Weboldal'),
+    "tr": ('Devamını oku', 'Daha az', 'Web sitesi'),
+    "uk": ('Детальніше', 'Згорнути', 'Вебсайт'),
+}
+KEYS = KEYS + ["read_more", "show_less", "website"]
+for _l, (_a, _b, _c) in DETAIL.items():
+    T[_l].update(read_more=_a, show_less=_b, website=_c)
+
 FOLDERS = {"en": "values", "sv": "values-sv", "da": "values-da", "nb": "values-nb", "nn": "values-nn", "no": "values-no",
            "fi": "values-fi", "is": "values-is", "de": "values-de", "fr": "values-fr", "it": "values-it", "es": "values-es",
-           "pt": "values-pt", "nl": "values-nl", "pl": "values-pl", "cs": "values-cs", "hu": "values-hu", "ru": "values-ru",
+           "pt": "values-pt", "nl": "values-nl", "pl": "values-pl", "cs": "values-cs", "hu": "values-hu", "uk": 'values-uk',
            "tr": "values-tr"}
 
 

@@ -70,6 +70,9 @@
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">De lage eenmalige prijs is %1$s.</string>
     <string name="welcome_price_approx">De lage eenmalige prijs is ongeveer € 1 exclusief btw, in je eigen valuta.</string>
+    <string name="read_more">Lees meer</string>
+    <string name="show_less">Minder</string>
+    <string name="website">Website</string>
     <string name="fmt_day">EEEE d MMMM</string>
     <string name="fmt_day_year">EEEE d MMMM yyyy</string>
     <string name="fmt_short">d MMM</string>
@@ -98,7 +101,4 @@
         <item quantity="one">De proefperiode is voorbij. Zonder aankoop werkt de app over %d dag niet meer.</item>
         <item quantity="other">De proefperiode is voorbij. Zonder aankoop werkt de app over %d dagen niet meer.</item>
     </plurals>
-    <string name="read_more">Lees meer</string>
-    <string name="show_less">Minder</string>
-    <string name="website">Website</string>
 </resources>

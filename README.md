@@ -79,7 +79,7 @@ Datum och klockslag gäller alltid husets lokala tid. "Från idag" räknas i hus
 ## Språk
 
 Appen finns på 18 språk (engelska, svenska, danska, norska bokmål och nynorska, finska, isländska, tyska, franska, italienska,
-spanska, portugisiska, nederländska, polska, tjeckiska, ungerska, ryska, turkiska) och följer telefonens språk.
+spanska, portugisiska, nederländska, polska, tjeckiska, ungerska, ukrainska, turkiska) och följer telefonens språk.
 Strängarna genereras med `python3 gen_strings.py android/app/src/main/res`.
 Butikstexterna (17 Play-språk) skrivs med `python3 play-store/listing.py` till `play-store/LISTING.md`.
 Skriv inte "gratis"/"free" i texterna: appen kan bli betald.

@@ -70,6 +70,9 @@
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Den låge eingongsprisen er %1$s.</string>
     <string name="welcome_price_approx">Den låge eingongsprisen er ca. 1 € pluss mva., i den lokale valutaen din.</string>
+    <string name="read_more">Les meir</string>
+    <string name="show_less">Vis mindre</string>
+    <string name="website">Nettstad</string>
     <string name="fmt_day">EEEE d. MMMM</string>
     <string name="fmt_day_year">EEEE d. MMMM yyyy</string>
     <string name="fmt_short">d. MMM</string>
@@ -98,7 +101,4 @@
         <item quantity="one">Prøveperioden er over. Utan kjøp sluttar appen å verke om %d dag.</item>
         <item quantity="other">Prøveperioden er over. Utan kjøp sluttar appen å verke om %d dagar.</item>
     </plurals>
-    <string name="read_more">Les meir</string>
-    <string name="show_less">Vis mindre</string>
-    <string name="website">Nettstad</string>
 </resources>

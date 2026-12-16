@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skapad av gen_strings_features.py; ändra där. -->
+<resources>
+    <string name="tab_list">Концерти</string>
+    <string name="tab_map">Карта</string>
+    <string name="tab_saved">Збережені</string>
+    <string name="near_me">Поруч зі мною</string>
+    <string name="locating">Визначаю місцезнаходження …</string>
+    <string name="location_denied">Застосунок не має доступу до вашого місцезнаходження. Це можна змінити в налаштуваннях телефона.</string>
+    <string name="within_km">%1$s у радіусі %2$d км</string>
+    <string name="save">Зберегти й нагадати</string>
+    <string name="unsave">Прибрати зі збережених</string>
+    <string name="saved_upcoming">Майбутні</string>
+    <string name="saved_past">Минулі</string>
+    <string name="saved_clear_past">Очистити</string>
+    <string name="saved_empty_title">Немає збережених концертів</string>
+    <string name="saved_empty_text">Позначайте зірочкою концерти, які хочете послухати. Вони збираються тут, а перед початком ви отримаєте нагадування.</string>
+    <string name="saved_help">Торкніться зірочки біля концерту, щоб зберегти його. Нагадування надійде сповіщенням на телефон.</string>
+    <string name="reminder">Нагадування</string>
+    <string name="reminder_off">Без нагадування</string>
+    <string name="reminder_evening">Напередодні ввечері (о 18:00)</string>
+    <string name="reminder_two_hours">За дві години</string>
+    <string name="reminder_both">Напередодні ввечері та за дві години</string>
+    <string name="reminder_tomorrow">Завтра</string>
+    <string name="reminder_tomorrow_at">Завтра о %1$s</string>
+    <string name="reminder_starts_at">Початок о %1$s · %2$s</string>
+    <string name="reminder_channel">Нагадування</string>
+    <string name="notifications_off">Сповіщення для застосунку вимкнено. Відкрити налаштування</string>
+    <string name="remove">Прибрати</string>
+    <string name="map_none">Немає концертів із місцем на карті</string>
+    <string name="map_houses">Концертні зали на карті: %1$d</string>
+    <string name="map_approx">Місце вказано приблизно (місто %1$s).</string>
+    <string name="about_features">Зберігайте концерти зірочкою й отримуйте нагадування перед початком. Карта показує, де розташовані концертні зали, а «Поруч зі мною» та віджет показують концерти в радіусі 50 км. Ваше місцезнаходження використовується й зберігається лише на телефоні та ніколи нікуди не надсилається.</string>
+    <string name="about_osm">Дані карти: © учасники OpenStreetMap (ODbL)</string>
+    <string name="widget_next">Найближчі концерти</string>
+    <string name="widget_saved">Збережені концерти</string>
+    <string name="widget_none">Немає майбутніх концертів</string>
+    <string name="widget_description">Концерти в радіусі 50 км від вас, інакше – у вибраній країні.</string>
+    <string name="widget_country">Країна</string>
+    <string name="widget_near">Концерти поруч із вами</string>
+</resources>

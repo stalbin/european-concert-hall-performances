@@ -70,6 +70,9 @@
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Der niedrige Einmalpreis beträgt %1$s.</string>
     <string name="welcome_price_approx">Der niedrige Einmalpreis beträgt etwa 1 € zuzüglich Mehrwertsteuer, in deiner Landeswährung.</string>
+    <string name="read_more">Mehr lesen</string>
+    <string name="show_less">Weniger</string>
+    <string name="website">Website</string>
     <string name="fmt_day">EEEE, d. MMMM</string>
     <string name="fmt_day_year">EEEE, d. MMMM yyyy</string>
     <string name="fmt_short">d. MMM</string>
@@ -98,7 +101,4 @@
         <item quantity="one">Der Testzeitraum ist abgelaufen. Ohne Kauf funktioniert die App in %d Tag nicht mehr.</item>
         <item quantity="other">Der Testzeitraum ist abgelaufen. Ohne Kauf funktioniert die App in %d Tagen nicht mehr.</item>
     </plurals>
-    <string name="read_more">Mehr lesen</string>
-    <string name="show_less">Weniger</string>
-    <string name="website">Website</string>
 </resources>

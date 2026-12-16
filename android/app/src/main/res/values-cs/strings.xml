@@ -70,6 +70,9 @@
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Nízká jednorázová cena je %1$s.</string>
     <string name="welcome_price_approx">Nízká jednorázová cena je přibližně 1 € bez DPH, v místní měně.</string>
+    <string name="read_more">Číst více</string>
+    <string name="show_less">Zobrazit méně</string>
+    <string name="website">Web</string>
     <string name="fmt_day">EEEE d. MMMM</string>
     <string name="fmt_day_year">EEEE d. MMMM yyyy</string>
     <string name="fmt_short">d. MMM</string>
@@ -110,7 +113,4 @@
         <item quantity="many">Zkušební období skončilo. Bez nákupu aplikace přestane fungovat za %d dne.</item>
         <item quantity="other">Zkušební období skončilo. Bez nákupu aplikace přestane fungovat za %d dní.</item>
     </plurals>
-    <string name="read_more">Číst více</string>
-    <string name="show_less">Zobrazit méně</string>
-    <string name="website">Web</string>
 </resources>

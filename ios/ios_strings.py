@@ -50,9 +50,7 @@ IOS = {
  "hu": ("Vásárolja meg az alkalmazást, hogy tovább használhassa. A vásárlás egyszeri fizetés, véglegesen érvényes, és Apple ID-jával a többi eszközén is visszaállítható.",
         "A vásárlás most nem érhető el. Ellenőrizze, hogy van-e internetkapcsolat, és be van-e jelentkezve az App Store-ba, majd próbálja újra.",
         "Kéthetes próbaidőszak indítása", "Vásárlás visszaállítása", "Ehhez az Apple ID-hoz nem található korábbi vásárlás."),
- "ru": ("Купите приложение, чтобы продолжить им пользоваться. Покупка — разовый платёж, действует навсегда и восстанавливается с вашим Apple ID на других устройствах.",
-        "Покупки сейчас недоступны. Проверьте подключение к интернету и вход в App Store, затем повторите попытку.",
-        "Начать двухнедельный пробный период", "Восстановить покупку", "Для этого Apple ID не найдено предыдущих покупок."),
+ "uk": ('Придбайте застосунок, щоб і далі ним користуватися. Покупка — це разовий платіж, діє назавжди й відновлюється з вашим Apple ID на інших пристроях.', 'Покупки зараз недоступні. Перевірте підключення до інтернету та вхід в App Store, а потім спробуйте ще раз.', 'Почати двотижневий пробний період', 'Відновити покупку', 'Для цього Apple ID не знайдено попередніх покупок.'),
  "tr": ("Kullanmaya devam etmek için uygulamayı satın alın. Satın alma tek seferlik bir ödemedir, kalıcıdır ve diğer cihazlarınızda Apple Kimliğinizle geri yüklenir.",
         "Satın alma şu anda kullanılamıyor. İnternete bağlı olduğunuzu ve App Store'da oturum açtığınızı kontrol edip tekrar deneyin.",
         "İki haftalık deneme süresini başlat", "Satın almayı geri yükle", "Bu Apple Kimliği için daha önce yapılmış bir satın alma bulunamadı."),
@@ -65,7 +63,7 @@ for _l, _v in IOS.items():
 
 # iPhone: provperioden är tre dygn (Android har kvar två veckor tills vidare). Knappen och välkomsttexten
 # skrivs över här; {app} ersätts med appens namn. Skriv inte "gratis"/"free".
-_TWO_DAY = {'en': 'Start the three-day trial', 'sv': 'Starta provperioden på tre dygn', 'da': 'Start prøveperioden på tre dage', 'nb': 'Start prøveperioden på tre dager', 'nn': 'Start prøveperioden på tre dagar', 'fi': 'Aloita kolmen päivän kokeilujakso', 'is': 'Hefja þriggja daga prufutímabil', 'de': 'Dreitägigen Testzeitraum starten', 'fr': "Commencer l'essai de trois jours", 'es': 'Empezar la prueba de tres días', 'pt': 'Começar o período de teste de três dias', 'it': 'Inizia la prova di tre giorni', 'nl': 'Start de proefperiode van drie dagen', 'pl': 'Rozpocznij trzydniowy okres próbny', 'cs': 'Spustit třídenní zkušební dobu', 'hu': 'Háromnapos próbaidőszak indítása', 'tr': 'Üç günlük deneme süresini başlat', 'ru': 'Начать трёхдневный пробный период'}
+_TWO_DAY = {'en': 'Start the three-day trial', 'sv': 'Starta provperioden på tre dygn', 'da': 'Start prøveperioden på tre dage', 'nb': 'Start prøveperioden på tre dager', 'nn': 'Start prøveperioden på tre dagar', 'fi': 'Aloita kolmen päivän kokeilujakso', 'is': 'Hefja þriggja daga prufutímabil', 'de': 'Dreitägigen Testzeitraum starten', 'fr': "Commencer l'essai de trois jours", 'es': 'Empezar la prueba de tres días', 'pt': 'Começar o período de teste de três dias', 'it': 'Inizia la prova di tre giorni', 'nl': 'Start de proefperiode van drie dagen', 'pl': 'Rozpocznij trzydniowy okres próbny', 'cs': 'Spustit třídenní zkušební dobu', 'hu': 'Háromnapos próbaidőszak indítása', 'tr': 'Üç günlük deneme süresini başlat', "uk": 'Почати триденний пробний період'}
 IOS = {l: (v[0], v[1], _TWO_DAY.get(l, v[2]), v[3], v[4]) for l, v in IOS.items()}
 
 IOS_WELCOME = {
@@ -86,7 +84,7 @@ IOS_WELCOME = {
     "cs": "{app} můžete vyzkoušet tři dny. Poté lze aplikaci natrvalo odemknout jednorázovým nákupem v App Storu. Den před koncem zkušební doby dostanete připomenutí.",
     "hu": "A(z) {app} alkalmazást három napig kipróbálhatja. Ezután az alkalmazás egyszeri vásárlással véglegesen feloldható az App Store-ban. A próbaidőszak vége előtti napon emlékeztetőt kap.",
     "tr": "{app} uygulamasını üç gün boyunca deneyebilirsiniz. Ardından uygulamanın kilidi App Store'da tek seferlik bir satın alımla kalıcı olarak açılabilir. Deneme süresi bitmeden bir gün önce bir hatırlatma alırsınız.",
-    "ru": "Вы можете пробовать {app} в течение трёх дней. После этого приложение можно разблокировать навсегда разовой покупкой в App Store. За день до окончания пробного периода вы получите напоминание.",
+    "uk": 'Ви можете користуватися {app} протягом трьох днів. Після цього застосунок можна розблокувати назавжди разовою покупкою в App Store. За день до завершення пробного періоду ви отримаєте нагадування.',
 }
 
 # Apple (5.6, 3.1.1): det ska framgå före och under provperioden vad som händer när den slutar, och köpet ska
@@ -108,7 +106,7 @@ IOS_UNLOCK = {
  "pl": ("Odblokuj aplikację", "Po zakończeniu okresu próbnego lista koncertów zostaje zablokowana do czasu zakupu aplikacji. Nic nie jest pobierane automatycznie."),
  "cs": ("Odemknout aplikaci", "Po skončení zkušební doby se seznam koncertů uzamkne, dokud aplikaci nekoupíte. Nic se automaticky neúčtuje."),
  "hu": ("Az alkalmazás feloldása", "A próbaidőszak végén a koncertek listája zárolva lesz, amíg meg nem vásárolja az alkalmazást. Semmit nem terhelünk automatikusan."),
- "ru": ("Разблокировать приложение", "Когда пробный период закончится, список концертов будет заблокирован до покупки приложения. Ничего не списывается автоматически."),
+ "uk": ('Розблокувати застосунок', 'Коли пробний період завершиться, список концертів буде заблоковано до покупки застосунку. Нічого не списується автоматично.'),
  "tr": ("Uygulamanın kilidini aç", "Deneme süresi bittiğinde, satın alana kadar konser listesi kilitlenir. Otomatik olarak hiçbir ücret alınmaz."),
 }
 IOS_UNLOCK_KEYS = ["unlock_title", "trial_lock_note"]
@@ -134,6 +132,6 @@ IOS_LOCATION_USAGE = {
  "pl": "Twoja lokalizacja służy do pokazywania koncertów w pobliżu. Jest używana tylko w telefonie i nie jest zapisywana.",
  "cs": "Vaše poloha slouží k zobrazení koncertů ve vašem okolí. Používá se jen v telefonu a neukládá se.",
  "hu": "A tartózkodási helyét a közeli koncertek megjelenítéséhez használjuk. Csak a telefonon használjuk, és nem tároljuk.",
- "ru": "Ваше местоположение используется, чтобы показывать концерты рядом с вами. Оно используется только на телефоне и не сохраняется.",
+ "uk": 'Ваше місцезнаходження використовується, щоб показувати концерти поруч із вами. Воно використовується лише на телефоні й не зберігається.',
  "tr": "Konumunuz yakınınızdaki konserleri göstermek için kullanılır. Yalnızca telefonda kullanılır ve saklanmaz.",
 }

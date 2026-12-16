@@ -70,6 +70,9 @@
     <string name="welcome_ok">Í lagi</string>
     <string name="welcome_price">Lága eingreiðsluverðið er %1$s.</string>
     <string name="welcome_price_approx">Lága eingreiðsluverðið er um 1 € auk virðisaukaskatts, í þínum gjaldmiðli.</string>
+    <string name="read_more">Lesa meira</string>
+    <string name="show_less">Sýna minna</string>
+    <string name="website">Vefsíða</string>
     <string name="fmt_day">EEEE d. MMMM</string>
     <string name="fmt_day_year">EEEE d. MMMM yyyy</string>
     <string name="fmt_short">d. MMM</string>
@@ -98,7 +101,4 @@
         <item quantity="one">Prufutímanum er lokið. Án kaupa hættir appið að virka eftir %d dag.</item>
         <item quantity="other">Prufutímanum er lokið. Án kaupa hættir appið að virka eftir %d daga.</item>
     </plurals>
-    <string name="read_more">Lesa meira</string>
-    <string name="show_less">Sýna minna</string>
-    <string name="website">Vefsíða</string>
 </resources>

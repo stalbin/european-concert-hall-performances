@@ -70,6 +70,9 @@
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Az alacsony egyszeri ár %1$s.</string>
     <string name="welcome_price_approx">Az alacsony egyszeri ár körülbelül 1 € + áfa, a helyi pénznemben.</string>
+    <string name="read_more">Tovább</string>
+    <string name="show_less">Kevesebb</string>
+    <string name="website">Weboldal</string>
     <string name="fmt_day">MMMM d., EEEE</string>
     <string name="fmt_day_year">yyyy. MMMM d., EEEE</string>
     <string name="fmt_short">MMM d.</string>
@@ -98,7 +101,4 @@
         <item quantity="one">A próbaidőszak lejárt. Vásárlás nélkül az alkalmazás %d nap múlva leáll.</item>
         <item quantity="other">A próbaidőszak lejárt. Vásárlás nélkül az alkalmazás %d nap múlva leáll.</item>
     </plurals>
-    <string name="read_more">Tovább</string>
-    <string name="show_less">Kevesebb</string>
-    <string name="website">Weboldal</string>
 </resources>

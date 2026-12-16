@@ -70,6 +70,9 @@
     <string name="welcome_ok">Tamam</string>
     <string name="welcome_price">Düşük tek seferlik fiyat: %1$s.</string>
     <string name="welcome_price_approx">Düşük tek seferlik fiyat: yaklaşık 1 € + KDV, yerel para biriminizde.</string>
+    <string name="read_more">Devamını oku</string>
+    <string name="show_less">Daha az</string>
+    <string name="website">Web sitesi</string>
     <string name="fmt_day">d MMMM EEEE</string>
     <string name="fmt_day_year">d MMMM yyyy EEEE</string>
     <string name="fmt_short">d MMM</string>
@@ -98,7 +101,4 @@
         <item quantity="one">Deneme süresi sona erdi. Satın alınmazsa uygulama %d gün sonra çalışmayı durduracak.</item>
         <item quantity="other">Deneme süresi sona erdi. Satın alınmazsa uygulama %d gün sonra çalışmayı durduracak.</item>
     </plurals>
-    <string name="read_more">Devamını oku</string>
-    <string name="show_less">Daha az</string>
-    <string name="website">Web sitesi</string>
 </resources>

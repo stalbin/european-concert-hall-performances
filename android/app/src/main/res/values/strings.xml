@@ -70,6 +70,9 @@
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">The low one-time price is %1$s.</string>
     <string name="welcome_price_approx">The low one-time price is about €1 plus VAT, in your local currency.</string>
+    <string name="read_more">Read more</string>
+    <string name="show_less">Show less</string>
+    <string name="website">Website</string>
     <string name="fmt_day">EEEE d MMMM</string>
     <string name="fmt_day_year">EEEE d MMMM yyyy</string>
     <string name="fmt_short">d MMM</string>
@@ -98,7 +101,4 @@
         <item quantity="one">The trial period has ended. Without a purchase the app stops working in %d day.</item>
         <item quantity="other">The trial period has ended. Without a purchase the app stops working in %d days.</item>
     </plurals>
-    <string name="read_more">Read more</string>
-    <string name="show_less">Show less</string>
-    <string name="website">Website</string>
 </resources>

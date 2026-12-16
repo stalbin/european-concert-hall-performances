@@ -70,6 +70,9 @@
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Niska jednorazowa cena to %1$s.</string>
     <string name="welcome_price_approx">Niska jednorazowa cena to około 1 € plus VAT, w Twojej walucie.</string>
+    <string name="read_more">Czytaj więcej</string>
+    <string name="show_less">Zwiń</string>
+    <string name="website">Strona</string>
     <string name="fmt_day">EEEE, d MMMM</string>
     <string name="fmt_day_year">EEEE, d MMMM yyyy</string>
     <string name="fmt_short">d MMM</string>
@@ -110,7 +113,4 @@
         <item quantity="many">Okres próbny dobiegł końca. Bez zakupu aplikacja przestanie działać za %d dni.</item>
         <item quantity="other">Okres próbny dobiegł końca. Bez zakupu aplikacja przestanie działać za %d dnia.</item>
     </plurals>
-    <string name="read_more">Czytaj więcej</string>
-    <string name="show_less">Zwiń</string>
-    <string name="website">Strona</string>
 </resources>

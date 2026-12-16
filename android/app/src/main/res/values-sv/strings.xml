@@ -70,6 +70,9 @@
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Det låga engångspriset är %1$s.</string>
     <string name="welcome_price_approx">Det låga engångspriset är cirka 1 € plus moms, i din lokala valuta.</string>
+    <string name="read_more">Läs mer</string>
+    <string name="show_less">Visa mindre</string>
+    <string name="website">Hemsida</string>
     <string name="fmt_day">EEEE d MMMM</string>
     <string name="fmt_day_year">EEEE d MMMM yyyy</string>
     <string name="fmt_short">d MMM</string>
@@ -98,7 +101,4 @@
         <item quantity="one">Provperioden är slut. Utan köp slutar appen fungera om %d dag.</item>
         <item quantity="other">Provperioden är slut. Utan köp slutar appen fungera om %d dagar.</item>
     </plurals>
-    <string name="read_more">Läs mer</string>
-    <string name="show_less">Visa mindre</string>
-    <string name="website">Hemsida</string>
 </resources>

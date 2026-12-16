@@ -70,6 +70,9 @@
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Den lave engangspris er %1$s.</string>
     <string name="welcome_price_approx">Den lave engangspris er ca. 1 € plus moms, i din lokale valuta.</string>
+    <string name="read_more">Læs mere</string>
+    <string name="show_less">Vis mindre</string>
+    <string name="website">Hjemmeside</string>
     <string name="fmt_day">EEEE d. MMMM</string>
     <string name="fmt_day_year">EEEE d. MMMM yyyy</string>
     <string name="fmt_short">d. MMM</string>
@@ -98,7 +101,4 @@
         <item quantity="one">Prøveperioden er slut. Uden køb holder appen op med at virke om %d dag.</item>
         <item quantity="other">Prøveperioden er slut. Uden køb holder appen op med at virke om %d dage.</item>
     </plurals>
-    <string name="read_more">Læs mere</string>
-    <string name="show_less">Vis mindre</string>
-    <string name="website">Hjemmeside</string>
 </resources>

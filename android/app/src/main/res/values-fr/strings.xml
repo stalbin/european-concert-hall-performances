@@ -70,6 +70,9 @@
     <string name="welcome_ok">OK</string>
     <string name="welcome_price">Le prix unique est de seulement %1$s.</string>
     <string name="welcome_price_approx">Le prix unique est de seulement 1 € HT environ, dans votre monnaie locale.</string>
+    <string name="read_more">Lire la suite</string>
+    <string name="show_less">Réduire</string>
+    <string name="website">Site web</string>
     <string name="fmt_day">EEEE d MMMM</string>
     <string name="fmt_day_year">EEEE d MMMM yyyy</string>
     <string name="fmt_short">d MMM</string>
@@ -98,7 +101,4 @@
         <item quantity="one">La période d\'essai est terminée. Sans achat, l\'application cessera de fonctionner dans %d jour.</item>
         <item quantity="other">La période d\'essai est terminée. Sans achat, l\'application cessera de fonctionner dans %d jours.</item>
     </plurals>
-    <string name="read_more">Lire la suite</string>
-    <string name="show_less">Réduire</string>
-    <string name="website">Site web</string>
 </resources>
