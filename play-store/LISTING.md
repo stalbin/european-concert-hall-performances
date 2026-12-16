@@ -14,7 +14,7 @@ gjorda av `gen_icon/play_graphics.py`. Skärmbilder från telefonen (minst 2) la
 - Samlar eller delar appen användardata? **Nej.** Appen hämtar en offentlig datafil och sparar filterval och sparade
   konserter lokalt. Positionen (Nära mig) används bara i telefonen för att räkna avstånd och lämnar den aldrig,
   så den räknas inte som insamlad. Om Play frågar varför appen har positionsbehörighet: "Visa konserter
-  inom 50 km (Nära mig). Positionen behandlas bara på enheten och sparas eller skickas inte."
+  inom 50 km (Nära mig). Positionen behandlas bara på enheten och skickas aldrig; widgeten använder den senaste positionen, avrundad till ca 1 km och sparad bara i telefonen."
 - Notiser: används bara för påminnelser om konserter som användaren själv har sparat.
 - Kartbilderna (Android) hämtas från OpenFreeMap; ingen position skickas, bara vilket kartområde som visas.
 - Krypteras data under överföring? **Ja** (https till raw.githubusercontent.com).
@@ -37,7 +37,7 @@ European Concert Halls
 Concerts at Europe's concert halls, jazz clubs and festivals – in one list.
 ```
 
-**Fullständig beskrivning** (1911 tecken)
+**Fullständig beskrivning** (1958 tecken)
 
 ```
 Find out what is on at Europe's concert halls, orchestras, jazz clubs and music festivals – all in one place, from today onwards.
@@ -53,7 +53,7 @@ European Concert Halls gathers the programmes of concert halls and festivals all
 • Map with all the concert halls – tap one to see what is on there
 • Near me: concerts within 50 km of where you are; your location stays on the phone
 • Save concerts with the star and get a reminder the evening before or two hours before
-• Home screen widget with the next concerts
+• Home screen widget with the concerts near you (within 50 km), or in a country you choose
 • Times are always local; when a hall is in another time zone than your phone, the zone is shown
 • Sold-out and cancelled concerts are marked when the concert hall publishes it
 • Works offline with the most recently downloaded list
@@ -80,7 +80,7 @@ European Concert Halls
 Konserter på Europas konserthus, jazzklubbar och festivaler – i en lista.
 ```
 
-**Fullständig beskrivning** (1843 tecken)
+**Fullständig beskrivning** (1880 tecken)
 
 ```
 Se vad som spelas på Europas konserthus, hos orkestrarna, på jazzklubbarna och musikfestivalerna – samlat på ett ställe, från idag och framåt.
@@ -96,7 +96,7 @@ European Concert Halls samlar programmen från konserthus och festivaler i hela 
 • Karta med alla konserthus – tryck på ett för att se vad som spelas där
 • Nära mig: konserter inom 50 km från där du är; positionen stannar i telefonen
 • Spara konserter med stjärnan och få en påminnelse kvällen före eller två timmar före
-• Widget för hemskärmen med de närmaste konserterna
+• Widget för hemskärmen med konserterna nära dig (inom 50 km) eller i ett land du väljer
 • Tiderna är alltid lokala; ligger huset i en annan tidszon än telefonen visas tidszonen
 • Utsålda och inställda konserter markeras när konserthuset publicerar det
 • Fungerar utan nät med den senast hämtade listan
@@ -123,7 +123,7 @@ European Concert Halls
 Koncerter i Europas koncerthuse, jazzklubber og festivaler – i én liste.
 ```
 
-**Fullständig beskrivning** (1831 tecken)
+**Fullständig beskrivning** (1877 tecken)
 
 ```
 Se, hvad der spiller i Europas koncerthuse, hos orkestrene, på jazzklubberne og musikfestivalerne – samlet ét sted, fra i dag og frem.
@@ -139,7 +139,7 @@ European Concert Halls samler programmerne fra koncerthuse og festivaler i hele 
 • Kort med alle koncerthusene – tryk på et for at se, hvad der spiller der
 • Nær mig: koncerter inden for 50 km fra, hvor du er; din position bliver på telefonen
 • Gem koncerter med stjernen og få en påmindelse aftenen før eller to timer før
-• Widget til startskærmen med de næste koncerter
+• Widget til startskærmen med koncerterne nær dig (inden for 50 km) eller i et land, du vælger
 • Tiderne er altid lokale; ligger huset i en anden tidszone end telefonen, vises tidszonen
 • Udsolgte og aflyste koncerter markeres, når koncerthuset offentliggør det
 • Virker uden net med den senest hentede liste
@@ -166,7 +166,7 @@ European Concert Halls
 Konserter i Europas konserthus, jazzklubber og festivaler – i én liste.
 ```
 
-**Fullständig beskrivning** (1805 tecken)
+**Fullständig beskrivning** (1847 tecken)
 
 ```
 Se hva som spilles i Europas konserthus, hos orkestrene, på jazzklubbene og musikkfestivalene – samlet på ett sted, fra i dag og fremover.
@@ -182,7 +182,7 @@ European Concert Halls samler programmene fra konserthus og festivaler i hele Eu
 • Kart med alle konserthusene – trykk på ett for å se hva som spilles der
 • Nær meg: konserter innenfor 50 km fra der du er; posisjonen blir på telefonen
 • Lagre konserter med stjernen og få en påminnelse kvelden før eller to timer før
-• Widget for startskjermen med de neste konsertene
+• Widget for startskjermen med konsertene nær deg (innenfor 50 km) eller i et land du velger
 • Tidene er alltid lokale; ligger huset i en annen tidssone enn telefonen, vises tidssonen
 • Utsolgte og avlyste konserter markeres når konserthuset publiserer det
 • Virker uten nett med den sist hentede listen
@@ -209,7 +209,7 @@ European Concert Halls
 Konsertit Euroopan konserttitaloissa, jazzklubeilla ja festivaaleilla.
 ```
 
-**Fullständig beskrivning** (2037 tecken)
+**Fullständig beskrivning** (2089 tecken)
 
 ```
 Katso, mitä Euroopan konserttitaloissa, orkestereilla, jazzklubeilla ja musiikkifestivaaleilla on ohjelmassa – kaikki yhdessä paikassa tästä päivästä eteenpäin.
@@ -225,7 +225,7 @@ European Concert Halls kokoaa konserttitalojen ja festivaalien ohjelmat koko Eur
 • Kartta, jossa ovat kaikki konserttitalot – napauta taloa nähdäksesi sen ohjelman
 • Lähelläni: konsertit 50 km:n säteellä sijainnistasi; sijainti pysyy puhelimessa
 • Tallenna konsertteja tähdellä ja saat muistutuksen edellisenä iltana tai kaksi tuntia ennen
-• Aloitusnäytön widget, jossa näkyvät seuraavat konsertit
+• Aloitusnäytön widget, jossa näkyvät lähelläsi (50 km:n säteellä) tai valitsemassasi maassa olevat konsertit
 • Ajat ovat aina paikallisia; jos talo on eri aikavyöhykkeellä kuin puhelin, aikavyöhyke näytetään
 • Loppuunmyydyt ja peruutetut konsertit merkitään, kun konserttitalo julkaisee tiedon
 • Toimii ilman verkkoa viimeksi ladatulla listalla
@@ -252,7 +252,7 @@ European Concert Halls
 Tónleikar í tónlistarhúsum, djassklúbbum og á hátíðum Evrópu – á einum lista.
 ```
 
-**Fullständig beskrivning** (1881 tecken)
+**Fullständig beskrivning** (1925 tecken)
 
 ```
 Sjáðu hvað er á dagskrá í tónlistarhúsum Evrópu, hjá hljómsveitum, á djassklúbbum og tónlistarhátíðum – allt á einum stað, frá deginum í dag og áfram.
@@ -268,7 +268,7 @@ European Concert Halls safnar saman dagskrá tónlistarhúsa og hátíða um all
 • Kort með öllum tónlistarhúsunum – ýttu á eitt til að sjá hvað er á dagskrá þar
 • Nálægt mér: tónleikar innan 50 km frá þér; staðsetningin verður eftir í símanum
 • Vistaðu tónleika með stjörnunni og fáðu áminningu kvöldið áður eða tveimur tímum áður
-• Græja á heimaskjáinn með næstu tónleikum
+• Græja á heimaskjáinn með tónleikum nálægt þér (innan 50 km) eða í landi sem þú velur
 • Tímar eru alltaf staðartímar; sé húsið á öðru tímabelti en síminn er tímabeltið sýnt
 • Uppseldir og aflýstir tónleikar eru merktir þegar tónlistarhúsið birtir það
 • Virkar án nettengingar með síðast sótta listanum
@@ -295,7 +295,7 @@ European Concert Halls
 Konzerte in Europas Konzerthäusern, Jazzclubs und Festivals – in einer Liste.
 ```
 
-**Fullständig beskrivning** (2055 tecken)
+**Fullständig beskrivning** (2115 tecken)
 
 ```
 Sehen Sie, was in Europas Konzerthäusern, bei den Orchestern, in Jazzclubs und bei Musikfestivals auf dem Programm steht – an einem Ort, ab heute.
@@ -311,7 +311,7 @@ European Concert Halls bündelt die Programme von Konzerthäusern und Festivals 
 • Karte mit allen Konzerthäusern – tippe auf eines, um zu sehen, was dort gespielt wird
 • In meiner Nähe: Konzerte im Umkreis von 50 km; dein Standort bleibt auf dem Telefon
 • Speichere Konzerte mit dem Stern und erhalte eine Erinnerung am Abend vorher oder zwei Stunden vorher
-• Widget für den Startbildschirm mit den nächsten Konzerten
+• Widget für den Startbildschirm mit den Konzerten in deiner Nähe (im Umkreis von 50 km) oder in einem Land deiner Wahl
 • Uhrzeiten sind immer Ortszeit; liegt ein Haus in einer anderen Zeitzone als das Telefon, wird die Zeitzone angezeigt
 • Ausverkaufte und abgesagte Konzerte werden markiert, wenn das Konzerthaus es veröffentlicht
 • Funktioniert offline mit der zuletzt geladenen Liste
@@ -338,7 +338,7 @@ European Concert Halls
 Les concerts des salles, clubs de jazz et festivals d'Europe – en une liste.
 ```
 
-**Fullständig beskrivning** (2172 tecken)
+**Fullständig beskrivning** (2225 tecken)
 
 ```
 Découvrez l'affiche des salles de concert, des orchestres, des clubs de jazz et des festivals de musique d'Europe – réunie en un seul endroit, à partir d'aujourd'hui.
@@ -354,7 +354,7 @@ European Concert Halls rassemble les programmes de salles de concert et de festi
 • Carte de toutes les salles de concert – touchez-en une pour voir ce qui s'y joue
 • Près de moi : les concerts dans un rayon de 50 km ; votre position reste sur le téléphone
 • Enregistrez des concerts avec l'étoile et recevez un rappel la veille au soir ou deux heures avant
-• Widget pour l'écran d'accueil avec les prochains concerts
+• Widget pour l'écran d'accueil avec les concerts près de vous (à moins de 50 km) ou dans le pays de votre choix
 • Les horaires sont toujours en heure locale ; si la salle est dans un autre fuseau que votre téléphone, le fuseau est indiqué
 • Les concerts complets et annulés sont signalés lorsque la salle le publie
 • Fonctionne hors ligne avec la dernière liste téléchargée
@@ -381,7 +381,7 @@ European Concert Halls
 I concerti di sale, jazz club e festival d'Europa – in un'unica lista.
 ```
 
-**Fullständig beskrivning** (1984 tecken)
+**Fullständig beskrivning** (2028 tecken)
 
 ```
 Scopri il cartellone delle sale da concerto, delle orchestre, dei jazz club e dei festival musicali d'Europa – tutto in un unico posto, da oggi in poi.
@@ -397,7 +397,7 @@ European Concert Halls riunisce i programmi di sale da concerto e festival di tu
 • Mappa con tutte le sale da concerto – toccane una per vedere cosa va in scena
 • Vicino a me: concerti entro 50 km da dove sei; la tua posizione resta sul telefono
 • Salva i concerti con la stella e ricevi un promemoria la sera prima o due ore prima
-• Widget per la schermata Home con i prossimi concerti
+• Widget per la schermata Home con i concerti vicino a te (entro 50 km) o in un paese a tua scelta
 • Gli orari sono sempre locali; se la sala è in un altro fuso orario rispetto al telefono, il fuso viene indicato
 • I concerti esauriti e annullati sono segnalati quando la sala lo pubblica
 • Funziona offline con l'ultima lista scaricata
@@ -424,7 +424,7 @@ European Concert Halls
 Conciertos en salas, clubes de jazz y festivales de Europa, en una lista.
 ```
 
-**Fullständig beskrivning** (2054 tecken)
+**Fullständig beskrivning** (2100 tecken)
 
 ```
 Descubre qué hay en cartel en las salas de conciertos, orquestas, clubes de jazz y festivales de música de Europa, todo en un mismo lugar, a partir de hoy.
@@ -440,7 +440,7 @@ European Concert Halls reúne la programación de salas de conciertos y festival
 • Mapa con todas las salas de conciertos: toca una para ver qué se programa allí
 • Cerca de mí: conciertos a menos de 50 km de donde estás; tu ubicación se queda en el teléfono
 • Guarda conciertos con la estrella y recibe un recordatorio la tarde anterior o dos horas antes
-• Widget para la pantalla de inicio con los próximos conciertos
+• Widget para la pantalla de inicio con los conciertos cerca de ti (a menos de 50 km) o en el país que elijas
 • Las horas son siempre locales; si la sala está en otra zona horaria que tu teléfono, se indica la zona
 • Los conciertos agotados y cancelados se marcan cuando la sala lo publica
 • Funciona sin conexión con la última lista descargada
@@ -467,7 +467,7 @@ European Concert Halls
 Concertos em salas, clubes de jazz e festivais da Europa – numa só lista.
 ```
 
-**Fullständig beskrivning** (1981 tecken)
+**Fullständig beskrivning** (2030 tecken)
 
 ```
 Veja o que está em cartaz nas salas de concertos, orquestras, clubes de jazz e festivais de música da Europa – tudo num só lugar, a partir de hoje.
@@ -483,7 +483,7 @@ European Concert Halls reúne a programação de salas de concertos e festivais 
 • Mapa com todas as salas de concertos – toque numa para ver o que está programado
 • Perto de mim: concertos num raio de 50 km; a sua localização fica no telemóvel
 • Guarde concertos com a estrela e receba um lembrete na véspera à noite ou duas horas antes
-• Widget para o ecrã principal com os próximos concertos
+• Widget para o ecrã principal com os concertos perto de si (num raio de 50 km) ou num país à sua escolha
 • As horas são sempre locais; se a sala estiver noutro fuso horário que o telemóvel, o fuso é indicado
 • Concertos esgotados e cancelados são assinalados quando a sala o publica
 • Funciona sem ligação com a última lista transferida
@@ -510,7 +510,7 @@ European Concert Halls
 Concerten in Europese concertzalen, jazzclubs en festivals – in één lijst.
 ```
 
-**Fullständig beskrivning** (1975 tecken)
+**Fullständig beskrivning** (2027 tecken)
 
 ```
 Zie wat er speelt in de concertzalen, bij de orkesten, in jazzclubs en op muziekfestivals van Europa – op één plek, vanaf vandaag.
@@ -526,7 +526,7 @@ European Concert Halls bundelt de programma's van concertzalen en festivals in h
 • Kaart met alle concertzalen – tik op een zaal om te zien wat er speelt
 • In de buurt: concerten binnen 50 km van waar je bent; je locatie blijft op de telefoon
 • Bewaar concerten met de ster en krijg een herinnering de avond ervoor of twee uur ervoor
-• Widget voor het beginscherm met de volgende concerten
+• Widget voor het beginscherm met de concerten bij jou in de buurt (binnen 50 km) of in een land naar keuze
 • Tijden zijn altijd lokaal; ligt een zaal in een andere tijdzone dan je telefoon, dan staat de tijdzone erbij
 • Uitverkochte en geannuleerde concerten worden gemarkeerd als de zaal dat publiceert
 • Werkt offline met de laatst opgehaalde lijst
@@ -553,7 +553,7 @@ European Concert Halls
 Koncerty w salach, klubach jazzowych i na festiwalach w całej Europie.
 ```
 
-**Fullständig beskrivning** (1931 tecken)
+**Fullständig beskrivning** (1969 tecken)
 
 ```
 Sprawdź, co grają europejskie sale koncertowe, orkiestry, kluby jazzowe i festiwale muzyczne – wszystko w jednym miejscu, od dziś.
@@ -569,7 +569,7 @@ European Concert Halls zbiera programy sal koncertowych i festiwali z całej Eur
 • Mapa wszystkich sal koncertowych – dotknij sali, aby zobaczyć, co w niej grają
 • W pobliżu: koncerty w promieniu 50 km od Ciebie; Twoja lokalizacja zostaje w telefonie
 • Zapisuj koncerty gwiazdką i dostawaj przypomnienie wieczorem dzień wcześniej lub dwie godziny wcześniej
-• Widżet na ekran główny z najbliższymi koncertami
+• Widżet na ekran główny z koncertami w pobliżu (w promieniu 50 km) lub w wybranym kraju
 • Godziny są zawsze lokalne; gdy sala leży w innej strefie czasowej niż telefon, strefa jest pokazywana
 • Koncerty wyprzedane i odwołane są oznaczane, gdy sala to opublikuje
 • Działa offline z ostatnio pobraną listą
@@ -596,7 +596,7 @@ European Concert Halls
 Koncerty v evropských sálech, jazzových klubech a na festivalech – v jednom.
 ```
 
-**Fullständig beskrivning** (1823 tecken)
+**Fullständig beskrivning** (1858 tecken)
 
 ```
 Podívejte se, co hrají evropské koncertní sály, orchestry, jazzové kluby a hudební festivaly – vše na jednom místě, ode dneška.
@@ -612,7 +612,7 @@ European Concert Halls shromažďuje programy koncertních sálů a festivalů z
 • Mapa všech koncertních sálů – klepnutím na sál uvidíte, co se v něm hraje
 • V okolí: koncerty do 50 km od vás; vaše poloha zůstává v telefonu
 • Ukládejte koncerty hvězdičkou a dostanete připomínku večer předem nebo dvě hodiny předem
-• Widget na plochu s nejbližšími koncerty
+• Widget na plochu s koncerty ve vašem okolí (do 50 km) nebo ve zvolené zemi
 • Časy jsou vždy místní; leží-li sál v jiném časovém pásmu než telefon, pásmo se zobrazí
 • Vyprodané a zrušené koncerty jsou označeny, když je sál zveřejní
 • Funguje bez připojení s naposledy staženým seznamem
@@ -639,7 +639,7 @@ European Concert Halls
 Koncertek Európa koncerttermeiben, jazzklubjaiban és fesztiváljain.
 ```
 
-**Fullständig beskrivning** (2023 tecken)
+**Fullständig beskrivning** (2074 tecken)
 
 ```
 Nézze meg, mit játszanak Európa koncerttermeiben, zenekarainál, jazzklubjaiban és zenei fesztiváljain – egy helyen, mától kezdve.
@@ -655,7 +655,7 @@ A European Concert Halls összegyűjti a koncerttermek és fesztiválok műsorá
 • Térkép az összes koncertteremmel – koppints egyre, és látod, mit játszanak ott
 • A közelemben: koncertek 50 km-en belül; a tartózkodási helyed a telefonon marad
 • Mentsd el a koncerteket csillaggal, és kapj emlékeztetőt előző este vagy két órával előtte
-• Kezdőképernyő-widget a következő koncertekkel
+• Kezdőképernyő-widget a közeledben (50 km-en belül) vagy a választott országban lévő koncertekkel
 • Az időpontok mindig helyi idő szerint értendők; ha a terem más időzónában van, mint a telefon, az időzóna is látszik
 • A teltházas és elmaradó koncertek jelölve vannak, ha a koncertterem közzéteszi
 • Kapcsolat nélkül is működik a legutóbb letöltött listával
@@ -725,7 +725,7 @@ European Concert Halls
 Avrupa'nın konser salonları, caz kulüpleri ve festivallerindeki konserler.
 ```
 
-**Fullständig beskrivning** (1947 tecken)
+**Fullständig beskrivning** (1992 tecken)
 
 ```
 Avrupa'nın konser salonlarında, orkestralarında, caz kulüplerinde ve müzik festivallerinde neler olduğunu görün – bugünden itibaren tek bir yerde.
@@ -741,7 +741,7 @@ European Concert Halls, Avrupa'nın dört bir yanındaki konser salonlarının v
 • Tüm konser salonlarının haritası – ne çaldığını görmek için birine dokunun
 • Yakınımda: bulunduğunuz yere 50 km içindeki konserler; konumunuz telefonda kalır
 • Konserleri yıldızla kaydedin, önceki akşam veya iki saat önce hatırlatma alın
-• Sıradaki konserleri gösteren ana ekran widget'ı
+• Yakınınızdaki (50 km içinde) veya seçtiğiniz ülkedeki konserleri gösteren ana ekran widget'ı
 • Saatler her zaman yereldir; salon telefonunuzdan farklı bir saat dilimindeyse saat dilimi gösterilir
 • Tükenen ve iptal edilen konserler, salon yayımladığında işaretlenir
 • En son indirilen listeyle çevrimdışı çalışır
