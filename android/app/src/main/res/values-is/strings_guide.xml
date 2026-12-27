@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genererad av gen_strings_guide.py: bruksanvisningen. Ändra där, inte här. -->
+<resources>
+    <string name="guide_title">Svona notar þú European Concert Halls</string>
+    <string name="guide_h1">Leit</string>
+    <string name="guide_t1">Ýttu á stækkunarglerið efst til að leita: „Leita að tónleikum eða tónlistarhúsi“. Í reitnum „Staður“ velur þú borg og hnappurinn „Frá deginum í dag“ sýnir viðburði frá síðari dagsetningu.</string>
+    <string name="guide_h2">Síur</string>
+    <string name="guide_t2">„Nálægt mér“ sýnir hvað er í gangi nálægt þér. Með „Öll tónlistarhús“ velur þú ákveðna staði; ef ekkert er valið birtist allt. Hnapparnir við hliðina sýna aðeins eina tegund viðburða.</string>
+    <string name="guide_h3">Listinn</string>
+    <string name="guide_t3">Flipinn „Tónleikar“ er raðaður eftir dögum. Hvert spjald sýnir titil, stað, borg og tíma og merki eins og „Uppselt“ eða „Fáir miðar eftir“. „Miðar“ og „Vefsíða“ opna síður skipuleggjandans.</string>
+    <string name="guide_h4">Vista og fá áminningar</string>
+    <string name="guide_t4">Ýttu á stjörnuna til að vista viðburð. Vistaðir viðburðir safnast undir „Vistað“, þar sem þú velur líka hvenær áminningin kemur sem tilkynning. Dagatalstáknið bætir viðburðinum í dagatalið þitt.</string>
+    <string name="guide_h5">Kort og græja</string>
+    <string name="guide_t5">Flipinn „Kort“ sýnir staðina á korti. Græja appsins á heimaskjánum sýnir hvað er í gangi nálægt þér eða í landi sem þú velur.</string>
+    <string name="guide_h6">Uppfærslur</string>
+    <string name="guide_t6">Viðburðirnir eru sóttir á hverjum degi af vefsíðum skipuleggjenda. Dragðu listann niður til að uppfæra. Án nettengingar birtast þeir sem síðast voru sóttir. Athugaðu alltaf tíma og stað hjá skipuleggjanda áður en þú kaupir miða. Þessar leiðbeiningar finnur þú alltaf undir (i).</string>
+</resources>

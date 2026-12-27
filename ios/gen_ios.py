@@ -109,6 +109,10 @@ def gen_strings():
         feat = os.path.join(RES, folder, "strings_features.xml")
         if os.path.exists(feat):
             strings.update(read_strings(feat)[0])
+        # Bruksanvisningen (gen_strings_guide.py)
+        guide = os.path.join(RES, folder, "strings_guide.xml")
+        if os.path.exists(guide):
+            strings.update(read_strings(guide)[0])
         if "welcome_text" in strings:
             strings["welcome_text"] = ios_welcome(strings["welcome_text"], lang)
             # Två dygns provperiod på iPhone (se ios_strings.py)

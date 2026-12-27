@@ -91,6 +91,7 @@ struct ContentView: View {
         .tint(Color.appPrimary)
         .sheet(isPresented: $showHouses) { HouseSheet() }
         .sheet(isPresented: $showAbout) { AboutSheet() }
+        .onReceive(NotificationCenter.default.publisher(for: .showGuide)) { _ in showAbout = true }
         .sheet(isPresented: $showDate) {
             DateSheet(current: model.fromDate) { d in
                 model.setFromDate(d)

@@ -28,7 +28,7 @@ android {
         minSdk = 26
         targetSdk = 36
         versionCode = (System.getenv("VERSION_CODE") ?: "1").toInt()
-        versionName = "1.1"
+        versionName = "1.2"
         buildConfigField("String", "DATA_URL", "\"$dataUrl\"")
     }
 

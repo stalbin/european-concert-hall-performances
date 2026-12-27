@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genererad av gen_strings_guide.py: bruksanvisningen. Ändra där, inte här. -->
+<resources>
+    <string name="guide_title">Jak používat aplikaci European Concert Halls</string>
+    <string name="guide_h1">Hledání</string>
+    <string name="guide_t1">Klepnutím na lupu nahoře můžete hledat: „Hledat koncert nebo sál“. V poli „Město“ vyberete město a tlačítko „Od dneška“ zobrazí akce od pozdějšího data.</string>
+    <string name="guide_h2">Filtry</string>
+    <string name="guide_t2">„V okolí“ ukazuje, co se děje ve vašem okolí. V „Všechny koncertní sály“ můžete vybrat konkrétní místa; když není nic vybráno, zobrazí se vše. Tlačítka vedle zobrazí jen jeden druh akcí.</string>
+    <string name="guide_h3">Seznam</string>
+    <string name="guide_t3">Karta „Koncerty“ je seřazená podle dnů. Každá karta ukazuje název, místo, město a čas a označení jako „Vyprodáno“ nebo „Poslední vstupenky“. „Vstupenky“ a „Web“ otevřou stránky pořadatele.</string>
+    <string name="guide_h4">Uložení a připomenutí</string>
+    <string name="guide_t4">Klepnutím na hvězdičku akci uložíte. Uložené akce najdete v kartě „Uložené“, kde také zvolíte, kdy přijde připomenutí jako oznámení. Ikona kalendáře přidá akci do vašeho kalendáře.</string>
+    <string name="guide_h5">Mapa a widget</string>
+    <string name="guide_t5">Karta „Mapa“ ukazuje místa na mapě. Widget aplikace na ploše ukazuje, co se děje ve vašem okolí nebo ve zvolené zemi.</string>
+    <string name="guide_h6">Aktualizace</string>
+    <string name="guide_t6">Akce se každý den stahují z webů pořadatelů. Seznam obnovíte stažením dolů. Bez připojení se zobrazí naposledy stažené. Před koupí vstupenek si vždy ověřte čas a místo u pořadatele. Tento návod najdete vždy pod (i).</string>
+</resources>

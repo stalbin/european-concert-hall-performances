@@ -13,6 +13,7 @@ import se.operaappen.app.widget.OperaWidget
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import se.operaappen.app.data.Billing
 import se.operaappen.app.data.TrialPolicy
@@ -33,6 +34,8 @@ class MainActivity : ComponentActivity() {
     private val phase = mutableStateOf<TrialPolicy.Phase>(TrialPolicy.Phase.Quiet)
     private val showReminder = mutableStateOf(false)
     private val showWelcome = mutableStateOf(false)
+    /** Ökar när bruksanvisningen ska öppnas (OperaScreen visar då (i)-rutan). */
+    private val guideRequest = mutableIntStateOf(0)
     /** Fliken som öppnas: "saved" när man trycker på en påminnelse */
     private val tab = mutableStateOf("list")
 
@@ -44,6 +47,8 @@ class MainActivity : ComponentActivity() {
         // Första öppningen (även första gången efter en uppdatering från en version utan provperiod)
         showWelcome.value = !store.welcomeShown && phase.value !is TrialPolicy.Phase.Unlocked
         showReminder.value = savedInstanceState?.getBoolean("reminder") ?: false
+        // Den som redan sett välkomstrutan (i en version utan bruksanvisning) får bruksanvisningen en gång
+        if (savedInstanceState == null && !showWelcome.value && phase.value !is TrialPolicy.Phase.Locked) openGuideOnce()
         if (savedInstanceState == null) intent?.getStringExtra("tab")?.let { tab.value = it }
         enableEdgeToEdge()
         setContent {
@@ -66,9 +71,9 @@ class MainActivity : ComponentActivity() {
                 if (p is TrialPolicy.Phase.Locked) {
                     LockedScreen(price, onBuy = { billing.buy(this) }, onCheckAgain = { billing.refresh() })
                 } else {
-                    OperaScreen(viewModel, initialTab = tab.value)
+                    OperaScreen(viewModel, initialTab = tab.value, guideRequest = guideRequest.intValue)
                     if (showWelcome.value) {
-                        WelcomeDialog(price, onDismiss = { store.welcomeShown = true; showWelcome.value = false })
+                        WelcomeDialog(price, onDismiss = { store.welcomeShown = true; showWelcome.value = false; openGuideOnce() })
                     } else if (showReminder.value && (p is TrialPolicy.Phase.Reminder || p is TrialPolicy.Phase.Grace)) {
                         TrialReminderDialog(
                             p, price,
@@ -107,6 +112,14 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: android.content.Intent) {
         super.onNewIntent(intent)
         intent.getStringExtra("tab")?.let { tab.value = it }
+    }
+
+    /** Bruksanvisningen öppnas en gång efter välkomstrutan; sedan finns den under (i). */
+    private fun openGuideOnce() {
+        val prefs = getSharedPreferences("guide", MODE_PRIVATE)
+        if (prefs.getBoolean("shown", false)) return
+        prefs.edit().putBoolean("shown", true).apply()
+        guideRequest.intValue++
     }
 
     override fun onSaveInstanceState(outState: Bundle) {

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genererad av gen_strings_guide.py: bruksanvisningen. Ändra där, inte här. -->
+<resources>
+    <string name="guide_title">Cómo usar European Concert Halls</string>
+    <string name="guide_h1">Buscar</string>
+    <string name="guide_t1">Toca la lupa de arriba para buscar: «Buscar concierto o sala». En el campo «Ciudad» eliges una ciudad, y el botón «Desde hoy» muestra eventos a partir de una fecha posterior.</string>
+    <string name="guide_h2">Filtros</string>
+    <string name="guide_t2">«Cerca de mí» muestra lo que hay cerca de ti. En «Todas las salas de conciertos» puedes elegir recintos concretos; si no eliges nada, se muestra todo. Los botones de al lado muestran solo un tipo de evento.</string>
+    <string name="guide_h3">La lista</string>
+    <string name="guide_t3">La pestaña «Conciertos» está ordenada por día. Cada ficha muestra título, recinto, ciudad y hora, y etiquetas como «Agotado» o «Últimas entradas». «Entradas» y «Sitio web» abren las páginas del organizador.</string>
+    <string name="guide_h4">Guardar y recibir recordatorios</string>
+    <string name="guide_t4">Toca la estrella para guardar un evento. Los guardados se reúnen en «Guardados», donde también eliges cuándo llega el recordatorio como notificación. El icono del calendario añade el evento a tu calendario.</string>
+    <string name="guide_h5">Mapa y widget</string>
+    <string name="guide_t5">La pestaña «Mapa» muestra los recintos en un mapa. El widget de la aplicación en la pantalla de inicio muestra lo que hay cerca de ti o en el país que elijas.</string>
+    <string name="guide_h6">Actualización</string>
+    <string name="guide_t6">Los eventos se obtienen cada día de las webs de los organizadores. Desliza la lista hacia abajo para actualizarla. Sin conexión se muestran los últimos descargados. Comprueba siempre la hora y el lugar con el organizador antes de comprar entradas. Esta guía siempre está en (i).</string>
+</resources>

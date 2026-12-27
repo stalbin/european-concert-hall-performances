@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genererad av gen_strings_guide.py: bruksanvisningen. Ändra där, inte här. -->
+<resources>
+    <string name="guide_title">Slik bruker du European Concert Halls</string>
+    <string name="guide_h1">Søk</string>
+    <string name="guide_t1">Trykk på forstørrelsesglasset øverst for å søke: «Søk etter konsert eller konserthus». I feltet «Sted» velger du by, og knappen «Fra i dag» viser arrangementer fra en senere dato.</string>
+    <string name="guide_h2">Filtre</string>
+    <string name="guide_t2">«Nær meg» viser hva som skjer i nærheten av deg. «Alle konserthus» lar deg velge bestemte scener; er ingenting valgt, vises alt. Knappene ved siden av viser bare én type arrangementer.</string>
+    <string name="guide_h3">Listen</string>
+    <string name="guide_t3">Fanen «Konserter» er sortert etter dag. Hvert kort viser tittel, sted, by og tid, og merker som «Utsolgt» eller «Få billetter igjen». «Billetter» og «Nettside» åpner arrangørens sider.</string>
+    <string name="guide_h4">Lagre og få påminnelser</string>
+    <string name="guide_t4">Trykk på stjernen for å lagre et arrangement. De lagrede samles under «Lagrede», der du også velger når påminnelsen skal komme som varsel. Kalenderikonet legger arrangementet inn i kalenderen din.</string>
+    <string name="guide_h5">Kart og widget</string>
+    <string name="guide_t5">Fanen «Kart» viser scenene på et kart. Appens widget på startskjermen viser hva som skjer i nærheten av deg eller i et land du velger.</string>
+    <string name="guide_h6">Oppdatering</string>
+    <string name="guide_t6">Arrangementene hentes hver dag fra arrangørenes egne nettsider. Dra listen nedover for å oppdatere. Uten nett vises de sist hentede. Sjekk alltid tid og sted hos arrangøren før du kjøper billetter. Denne bruksanvisningen finner du alltid under (i).</string>
+</resources>

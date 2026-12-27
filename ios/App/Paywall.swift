@@ -131,10 +131,11 @@ struct RootView: View {
                     Task {
                         await shop.startTrial()
                         phase = store.phase()
+                        requestGuide()
                     }
                 }
             } else {
-                Button(L("welcome_ok"), role: .cancel) {}
+                Button(L("welcome_ok"), role: .cancel) { requestGuide() }
             }
         } message: {
             Text(welcomeMessage)
@@ -227,12 +228,34 @@ struct RootView: View {
             showWelcome = true
             return
         }
+        // Bruksanvisningen en gång för den som redan har sett välkomstrutan (före versionen med bruksanvisning)
+        if !UserDefaults.standard.bool(forKey: guideShownKey) && phase != .locked {
+            requestGuide()
+            return
+        }
         // Påminnelsen visas när appen öppnas, men inte igen om den visades för mindre än en halvtimme sedan.
         let now = store.now()
         if phase.nags && now - store.lastReminderMs > 30 * 60 * 1000 {
             store.lastReminderMs = now
             showReminder = true
         }
+    }
+}
+
+// MARK: - Bruksanvisningen
+
+/// Sparas när (i)-rutan med bruksanvisningen har visats.
+let guideShownKey = "guide.shown"
+
+extension Notification.Name {
+    /// Öppnar (i)-rutan med bruksanvisningen (ContentView lyssnar).
+    static let showGuide = Notification.Name("showGuide")
+}
+
+/// Öppnar bruksanvisningen strax efter att välkomstrutan har stängts (en ruta i taget).
+func requestGuide() {
+    DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
+        NotificationCenter.default.post(name: .showGuide, object: nil)
     }
 }
 

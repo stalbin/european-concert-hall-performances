@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genererad av gen_strings_guide.py: bruksanvisningen. Ändra där, inte här. -->
+<resources>
+    <string name="guide_title">Zo gebruik je European Concert Halls</string>
+    <string name="guide_h1">Zoeken</string>
+    <string name="guide_t1">Tik bovenaan op het vergrootglas om te zoeken: “Zoek concert of concertzaal”. In het veld “Plaats” kies je een stad, en de knop “Vanaf vandaag” toont evenementen vanaf een latere datum.</string>
+    <string name="guide_h2">Filters</string>
+    <string name="guide_t2">“In de buurt” toont wat er bij jou in de buurt te doen is. Met “Alle concertzalen” kies je bepaalde zalen; als niets is geselecteerd, zie je alles. De knoppen ernaast tonen maar één soort evenement.</string>
+    <string name="guide_h3">De lijst</string>
+    <string name="guide_t3">Het tabblad “Concerten” is per dag gesorteerd. Elke kaart toont titel, locatie, stad en tijd, en labels zoals “Uitverkocht” of “Laatste kaarten”. “Kaarten” en “Website” openen de pagina\'s van de organisator.</string>
+    <string name="guide_h4">Bewaren en herinneringen</string>
+    <string name="guide_t4">Tik op de ster om een evenement te bewaren. Bewaarde evenementen staan onder “Bewaard”, waar je ook kiest wanneer de herinnering als melding komt. Met het agendapictogram zet je het evenement in je agenda.</string>
+    <string name="guide_h5">Kaart en widget</string>
+    <string name="guide_t5">Het tabblad “Kaart” toont de zalen op een kaart. De widget van de app op je beginscherm toont wat er bij jou in de buurt of in een gekozen land te doen is.</string>
+    <string name="guide_h6">Updates</string>
+    <string name="guide_t6">De evenementen worden elke dag opgehaald van de websites van de organisatoren. Trek de lijst omlaag om te verversen. Zonder verbinding zie je de laatst opgehaalde. Controleer altijd tijd en plaats bij de organisator voordat je kaartjes koopt. Deze handleiding vind je altijd onder (i).</string>
+</resources>

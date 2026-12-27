@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genererad av gen_strings_guide.py: bruksanvisningen. Ändra där, inte här. -->
+<resources>
+    <string name="guide_title">Útmutató: European Concert Halls</string>
+    <string name="guide_h1">Keresés</string>
+    <string name="guide_t1">Koppintson a fenti nagyítóra a kereséshez: „Koncert vagy koncertterem keresése”. Ebben a mezőben választ várost: „Város”, ez a gomb pedig későbbi dátumtól mutatja az eseményeket: „Mától”.</string>
+    <string name="guide_h2">Szűrők</string>
+    <string name="guide_t2">„A közelemben”: azt mutatja, mi történik a közelében. „Minden koncertterem”: itt választhat bizonyos helyszíneket; ha semmi sincs kiválasztva, minden látszik. A mellettük lévő gombok csak egyféle eseményt mutatnak.</string>
+    <string name="guide_h3">A lista</string>
+    <string name="guide_t3">„Koncertek”: ez a lap napok szerint rendezett. Minden kártyán látszik a cím, a helyszín, a város és az időpont, valamint jelölések, például „Telt ház” vagy „Kevés jegy”. „Jegyek” és „Weboldal”: a szervező oldalait nyitják meg.</string>
+    <string name="guide_h4">Mentés és emlékeztetők</string>
+    <string name="guide_t4">Egy eseményt a csillagra koppintva menthet el. A mentettek itt gyűlnek: „Mentettek”; itt azt is kiválaszthatja, mikor kapjon értesítést emlékeztetőként. A naptár ikon felveszi az eseményt a naptárába.</string>
+    <string name="guide_h5">Térkép és widget</string>
+    <string name="guide_t5">„Térkép”: ez a lap térképen mutatja a helyszíneket. Az alkalmazás widgetje a kezdőképernyőn azt mutatja, mi történik a közelében vagy egy választott országban.</string>
+    <string name="guide_h6">Frissítés</string>
+    <string name="guide_t6">Az események minden nap a szervezők saját weboldalairól érkeznek. A lista lefelé húzásával frissíthet. Internet nélkül a legutóbb letöltöttek látszanak. Jegyvásárlás előtt mindig ellenőrizze az időpontot és a helyszínt a szervezőnél. Ezt az útmutatót mindig megtalálja az (i) alatt.</string>
+</resources>

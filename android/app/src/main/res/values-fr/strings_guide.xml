@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genererad av gen_strings_guide.py: bruksanvisningen. Ändra där, inte här. -->
+<resources>
+    <string name="guide_title">Comment utiliser European Concert Halls</string>
+    <string name="guide_h1">Recherche</string>
+    <string name="guide_t1">Touchez la loupe en haut pour rechercher : « Rechercher un concert ou une salle ». Dans le champ « Ville », vous choisissez une ville, et le bouton « À partir d\'aujourd\'hui » affiche les événements à partir d\'une date ultérieure.</string>
+    <string name="guide_h2">Filtres</string>
+    <string name="guide_t2">« Près de moi » affiche ce qui se passe près de chez vous. « Toutes les salles de concert » vous permet de choisir certains lieux ; si rien n\'est sélectionné, tout est affiché. Les boutons à côté n\'affichent qu\'un type d\'événement.</string>
+    <string name="guide_h3">La liste</string>
+    <string name="guide_t3">L\'onglet « Concerts » est classé par jour. Chaque fiche indique le titre, le lieu, la ville et l\'heure, ainsi que des mentions comme « Complet » ou « Dernières places ». « Billets » et « Site web » ouvrent les pages de l\'organisateur.</string>
+    <string name="guide_h4">Enregistrer et recevoir des rappels</string>
+    <string name="guide_t4">Touchez l\'étoile pour enregistrer un événement. Les événements enregistrés sont réunis sous « Enregistrés », où vous choisissez aussi quand le rappel arrive sous forme de notification. L\'icône de calendrier ajoute l\'événement à votre agenda.</string>
+    <string name="guide_h5">Carte et widget</string>
+    <string name="guide_t5">L\'onglet « Carte » montre les lieux sur une carte. Le widget de l\'application sur l\'écran d\'accueil affiche ce qui se passe près de chez vous ou dans un pays de votre choix.</string>
+    <string name="guide_h6">Mises à jour</string>
+    <string name="guide_t6">Les événements sont récupérés chaque jour sur les sites des organisateurs. Tirez la liste vers le bas pour l\'actualiser. Sans connexion, les derniers événements récupérés sont affichés. Vérifiez toujours l\'heure et le lieu auprès de l\'organisateur avant d\'acheter des billets. Ce guide se trouve toujours sous (i).</string>
+</resources>

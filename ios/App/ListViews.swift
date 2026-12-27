@@ -356,6 +356,15 @@ struct AboutSheet: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    // Bruksanvisningen (gen_strings_guide.py) överst, sedan "Om appen"
+                    ForEach(1...6, id: \.self) { i in
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(L("guide_h\(i)")).font(.headline)
+                            Text(L("guide_t\(i)")).font(.subheadline)
+                        }
+                    }
+                    Divider()
+                    Text(L("about_title")).font(.headline)
                     Text(L("about_text"))
                     Text(L("coverage_note")).foregroundStyle(Color.appPrimary)
                     Text(L("unreachable_note")).font(.subheadline)
@@ -378,7 +387,8 @@ struct AboutSheet: View {
                 .padding(20)
             }
             .sheet(isPresented: $showUnlock) { UnlockSheet() }
-            .navigationTitle(L("about_title"))
+            .onAppear { UserDefaults.standard.set(true, forKey: guideShownKey) }
+            .navigationTitle(L("guide_title"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) { Button(L("close")) { dismiss() } }

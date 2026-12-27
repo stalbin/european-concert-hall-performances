@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genererad av gen_strings_guide.py: bruksanvisningen. Ändra där, inte här. -->
+<resources>
+    <string name="guide_title">So funktioniert European Concert Halls</string>
+    <string name="guide_h1">Suche</string>
+    <string name="guide_t1">Tippen Sie oben auf die Lupe, um zu suchen: „Konzert oder Konzerthaus suchen“. Im Feld „Stadt“ wählen Sie eine Stadt, und die Schaltfläche „Ab heute“ zeigt Veranstaltungen ab einem späteren Datum.</string>
+    <string name="guide_h2">Filter</string>
+    <string name="guide_t2">„In meiner Nähe“ zeigt, was in Ihrer Nähe stattfindet. Unter „Alle Konzerthäuser“ wählen Sie bestimmte Spielstätten; ist nichts ausgewählt, wird alles angezeigt. Die Schaltflächen daneben zeigen nur eine Art von Veranstaltung.</string>
+    <string name="guide_h3">Die Liste</string>
+    <string name="guide_t3">Der Reiter „Konzerte“ ist nach Tagen sortiert. Jede Karte zeigt Titel, Spielstätte, Stadt und Uhrzeit sowie Hinweise wie „Ausverkauft“ oder „Wenige Karten“. „Karten“ und „Website“ öffnen die Seiten des Veranstalters.</string>
+    <string name="guide_h4">Speichern und erinnern</string>
+    <string name="guide_t4">Tippen Sie auf den Stern, um eine Veranstaltung zu speichern. Die gespeicherten finden Sie unter „Gespeichert“, wo Sie auch wählen, wann die Erinnerung als Mitteilung kommt. Das Kalendersymbol trägt die Veranstaltung in Ihren Kalender ein.</string>
+    <string name="guide_h5">Karte und Widget</string>
+    <string name="guide_t5">Der Reiter „Karte“ zeigt die Spielstätten auf einer Karte. Das Widget der App auf dem Startbildschirm zeigt, was in Ihrer Nähe oder in einem Land Ihrer Wahl stattfindet.</string>
+    <string name="guide_h6">Aktualisierung</string>
+    <string name="guide_t6">Die Veranstaltungen werden jeden Tag von den Websites der Veranstalter geladen. Ziehen Sie die Liste nach unten, um sie zu aktualisieren. Ohne Verbindung werden die zuletzt geladenen angezeigt. Prüfen Sie Zeit und Ort immer beim Veranstalter, bevor Sie Tickets kaufen. Diese Anleitung finden Sie jederzeit unter (i).</string>
+</resources>

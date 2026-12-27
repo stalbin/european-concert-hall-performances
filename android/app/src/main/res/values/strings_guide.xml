@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genererad av gen_strings_guide.py: bruksanvisningen. Ändra där, inte här. -->
+<resources>
+    <string name="guide_title">How to use European Concert Halls</string>
+    <string name="guide_h1">Search</string>
+    <string name="guide_t1">Tap the magnifying glass at the top to search: “Search concert or concert hall”. In the field “City” you choose a city, and the button “From today” shows events from a later date.</string>
+    <string name="guide_h2">Filters</string>
+    <string name="guide_t2">“Near me” shows what is on near you. “All concert halls” lets you choose particular venues; with nothing selected, everything is shown. The buttons next to them show only one kind of event.</string>
+    <string name="guide_h3">The list</string>
+    <string name="guide_t3">The tab “Concerts” is sorted by day. Each card shows the title, venue, city and time, and tags such as “Sold out” or “Few tickets left”. “Tickets” and “Website” open the venue\'s pages.</string>
+    <string name="guide_h4">Save and get reminders</string>
+    <string name="guide_t4">Tap the star to save an event. Saved events are collected under “Saved”, where you can also choose when you get a reminder as a notification. The calendar icon adds the event to your calendar.</string>
+    <string name="guide_h5">Map and widget</string>
+    <string name="guide_t5">The tab “Map” shows the venues on a map. The app\'s widget on your home screen shows what is on near you or in a country you choose.</string>
+    <string name="guide_h6">Updates</string>
+    <string name="guide_t6">The events are fetched every day from the venues\' own websites. Pull the list down to refresh. Without a connection, the most recently fetched events are shown. Always check the time and venue with the organiser before you buy tickets. You can always find this guide under (i).</string>
+</resources>

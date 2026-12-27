@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genererad av gen_strings_guide.py: bruksanvisningen. Ändra där, inte här. -->
+<resources>
+    <string name="guide_title">European Concert Halls nasıl kullanılır</string>
+    <string name="guide_h1">Arama</string>
+    <string name="guide_t1">Aramak için üstteki büyütece dokunun: “Konser veya konser salonu ara”. “Şehir” alanında şehir seçersiniz; “Bugünden itibaren” düğmesi etkinlikleri daha sonraki bir tarihten itibaren gösterir.</string>
+    <string name="guide_h2">Filtreler</string>
+    <string name="guide_t2">“Yakınımda” yakınınızda neler olduğunu gösterir. “Tüm konser salonları” bölümünde belirli mekânları seçebilirsiniz; hiçbir şey seçilmezse hepsi gösterilir. Yanlarındaki düğmeler yalnızca bir tür etkinliği gösterir.</string>
+    <string name="guide_h3">Liste</string>
+    <string name="guide_t3">“Konserler” sekmesi günlere göre sıralanır. Her kartta başlık, mekân, şehir ve saat ile “Tükendi” veya “Az bilet kaldı” gibi etiketler yer alır. “Biletler” ve “Web sitesi” düzenleyicinin sayfalarını açar.</string>
+    <string name="guide_h4">Kaydetme ve hatırlatmalar</string>
+    <string name="guide_t4">Bir etkinliği kaydetmek için yıldıza dokunun. Kaydedilenler “Kaydedilenler” sekmesinde toplanır; hatırlatmanın bildirim olarak ne zaman geleceğini de orada seçersiniz. Takvim simgesi etkinliği takviminize ekler.</string>
+    <string name="guide_h5">Harita ve widget</string>
+    <string name="guide_t5">“Harita” sekmesi mekânları haritada gösterir. Ana ekrandaki uygulama widget\'ı yakınınızda veya seçtiğiniz bir ülkede neler olduğunu gösterir.</string>
+    <string name="guide_h6">Güncelleme</string>
+    <string name="guide_t6">Etkinlikler her gün düzenleyicilerin kendi web sitelerinden alınır. Yenilemek için listeyi aşağı çekin. Bağlantı yokken en son alınanlar gösterilir. Bilet almadan önce saati ve yeri her zaman düzenleyiciden kontrol edin. Bu kılavuzu her zaman (i) altında bulabilirsiniz.</string>
+</resources>

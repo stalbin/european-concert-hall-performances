@@ -132,7 +132,8 @@ private fun updatedFmt(l: Locale) = DateTimeFormatter.ofLocalizedDateTime(Format
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
 @Composable
-fun OperaScreen(vm: OperaViewModel, initialTab: String = "list") {
+/** [guideRequest] ökar när bruksanvisningen ska öppnas (efter välkomstrutan); den visas överst i (i)-rutan. */
+fun OperaScreen(vm: OperaViewModel, initialTab: String = "list", guideRequest: Int = 0) {
     val state by vm.state.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val saved by vm.favorites.items.collectAsStateWithLifecycle()
@@ -142,6 +143,7 @@ fun OperaScreen(vm: OperaViewModel, initialTab: String = "list") {
     val snackbar = remember { SnackbarHostState() }
     var showHouses by rememberSaveable { mutableStateOf(false) }
     var showAbout by rememberSaveable { mutableStateOf(false) }
+    LaunchedEffect(guideRequest) { if (guideRequest > 0) showAbout = true }
     var showDate by rememberSaveable { mutableStateOf(false) }
     var searchOpen by rememberSaveable { mutableStateOf(false) }
     val listState = rememberLazyListState()
@@ -793,14 +795,30 @@ private fun HouseRow(h: House, checked: Boolean, onToggle: (String) -> Unit) {
     }
 }
 
+private val GUIDE = listOf(
+    R.string.guide_h1 to R.string.guide_t1, R.string.guide_h2 to R.string.guide_t2, R.string.guide_h3 to R.string.guide_t3,
+    R.string.guide_h4 to R.string.guide_t4, R.string.guide_h5 to R.string.guide_t5, R.string.guide_h6 to R.string.guide_t6,
+)
+
 @Composable
 private fun AboutDialog(schedule: Schedule?, onDismiss: () -> Unit) {
     AlertDialog(
         onDismissRequest = onDismiss,
         confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) } },
-        title = { Text(stringResource(R.string.about_title)) },
+        title = { Text(stringResource(R.string.guide_title)) },
         text = {
             Column(Modifier.verticalScroll(rememberScrollState())) {
+                // Bruksanvisningen (gen_strings_guide.py) överst, sedan "Om appen"
+                GUIDE.forEach { (h, t) ->
+                    Text(stringResource(h), style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
+                    Spacer(Modifier.height(2.dp))
+                    Text(stringResource(t), style = MaterialTheme.typography.bodyMedium)
+                    Spacer(Modifier.height(12.dp))
+                }
+                HorizontalDivider()
+                Spacer(Modifier.height(12.dp))
+                Text(stringResource(R.string.about_title), style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
+                Spacer(Modifier.height(4.dp))
                 Text(stringResource(R.string.about_text))
                 Spacer(Modifier.height(8.dp))
                 Text(stringResource(R.string.coverage_note), color = MaterialTheme.colorScheme.primary)

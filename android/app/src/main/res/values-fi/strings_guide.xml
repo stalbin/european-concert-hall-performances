@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genererad av gen_strings_guide.py: bruksanvisningen. Ändra där, inte här. -->
+<resources>
+    <string name="guide_title">Näin käytät sovellusta European Concert Halls</string>
+    <string name="guide_h1">Haku</string>
+    <string name="guide_t1">Hae napauttamalla ylhäällä olevaa suurennuslasia: ”Hae konserttia tai konserttitaloa”. Kentässä ”Paikkakunta” valitset kaupungin, ja painike ”Tästä päivästä” näyttää tapahtumat myöhemmästä päivästä alkaen.</string>
+    <string name="guide_h2">Suodattimet</string>
+    <string name="guide_t2">”Lähelläni” näyttää, mitä lähelläsi tapahtuu. Kohdasta ”Kaikki konserttitalot” voit valita tietyt esityspaikat; jos mitään ei ole valittu, kaikki näytetään. Viereiset painikkeet näyttävät vain yhden tapahtumatyypin.</string>
+    <string name="guide_h3">Lista</string>
+    <string name="guide_t3">Välilehti ”Konsertit” on järjestetty päivittäin. Jokaisessa kortissa näkyy nimi, paikka, kaupunki ja aika sekä merkinnät kuten ”Loppuunmyyty” tai ”Vain muutama lippu jäljellä”. ”Liput” ja ”Verkkosivu” avaavat järjestäjän sivut.</string>
+    <string name="guide_h4">Tallenna ja saa muistutuksia</string>
+    <string name="guide_t4">Tallenna tapahtuma napauttamalla tähteä. Tallennetut kootaan välilehdelle ”Tallennetut”, jossa voit myös valita, milloin muistutus tulee ilmoituksena. Kalenterikuvake lisää tapahtuman kalenteriisi.</string>
+    <string name="guide_h5">Kartta ja widget</string>
+    <string name="guide_t5">Välilehti ”Kartta” näyttää esityspaikat kartalla. Sovelluksen widget aloitusnäytöllä näyttää, mitä lähelläsi tai valitsemassasi maassa tapahtuu.</string>
+    <string name="guide_h6">Päivitykset</string>
+    <string name="guide_t6">Tapahtumat haetaan joka päivä järjestäjien omilta verkkosivuilta. Vedä listaa alaspäin päivittääksesi sen. Ilman verkkoyhteyttä näytetään viimeksi haetut. Tarkista aina aika ja paikka järjestäjältä ennen lippujen ostamista. Tämän ohjeen löydät aina kohdasta (i).</string>
+</resources>
