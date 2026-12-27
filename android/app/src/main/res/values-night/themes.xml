@@ -2,6 +2,5 @@
 <resources>
     <style name="Theme.Operaappen" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/bakgrund_mork</item>
-        <item name="android:statusBarColor">@android:color/transparent</item>
     </style>
 </resources>

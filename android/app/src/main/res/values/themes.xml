@@ -3,7 +3,6 @@
     <!-- Själva utseendet sätts i Compose (ui/Theme.kt); detta är bara fönstret innan appen ritats. -->
     <style name="Theme.Operaappen" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/bakgrund</item>
-        <item name="android:statusBarColor">@android:color/transparent</item>
     </style>
     <color name="bakgrund">#FBF7F2</color>
     <color name="bakgrund_mork">#1A1416</color>
