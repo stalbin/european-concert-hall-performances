@@ -11,15 +11,6 @@
  {
   "title": "Nieuwjaarsconcert Rotterdams Operakoor presenteert een middag vol opera",
   "date": "2027-01-03",
-  "time": "14:15",
-  "genre": "",
-  "venue": "Jurriaanse Zaal",
-  "url": "https://www.dedoelen.nl/nl/agenda/nieuwjaarsconcert-rotterdams-operakoor-presenteert-een-middag-vol-opera-7rtp",
-  "note": "o.l.v. Annelies Prins met aan de piano Mark van Nispen"
- },
- {
-  "title": "Nieuwjaarsconcert Rotterdams Operakoor presenteert een middag vol opera",
-  "date": "2027-01-03",
   "time": "14:30",
   "genre": "",
   "venue": "Jurriaanse Zaal",
@@ -42,6 +33,15 @@
   "genre": "",
   "venue": "Grote Zaal",
   "url": "https://www.dedoelen.nl/nl/agenda/proms-happy-new-year-59wz",
+  "note": "Rotterdams Philharmonisch Orkest"
+ },
+ {
+  "title": "Nieuwjaarsconcert",
+  "date": "2027-01-10",
+  "time": "14:15",
+  "genre": "",
+  "venue": "Grote Zaal",
+  "url": "https://www.dedoelen.nl/nl/agenda/nieuwjaarsconcert-zh7q",
   "note": "Rotterdams Philharmonisch Orkest"
  },
  {
@@ -90,6 +90,15 @@
   "note": "Liza Ferschtman speelt Sjostakovitsj"
  },
  {
+  "title": "Beethoven en Strauss",
+  "date": "2027-01-24",
+  "time": "14:15",
+  "genre": "",
+  "venue": "Grote Zaal",
+  "url": "https://www.dedoelen.nl/nl/agenda/beethoven-en-strauss-6xhw",
+  "note": "Rotterdams Philharmonisch Orkest"
+ },
+ {
   "title": "Brooklyn Rider",
   "date": "2027-01-24",
   "time": "20:15",
@@ -124,6 +133,15 @@
   "venue": "Grote Zaal",
   "url": "https://www.dedoelen.nl/nl/agenda/munchener-kammerorchester-met-leila-josefowicz-6xl3",
   "note": "Grahl, Bartók en Haydn"
+ },
+ {
+  "title": "Mahler en Manoury",
+  "date": "2027-01-31",
+  "time": "14:15",
+  "genre": "",
+  "venue": "Grote Zaal",
+  "url": "https://www.dedoelen.nl/nl/agenda/mahler-en-manoury-879r",
+  "note": "Rotterdams Philharmonisch Orkest"
  },
  {
   "title": "Schilderijententoonstelling",
@@ -351,6 +369,15 @@
   "note": "Rotterdams Philharmonisch Orkest"
  },
  {
+  "title": "Gershwin en Stravinsky",
+  "date": "2027-03-21",
+  "time": "14:15",
+  "genre": "",
+  "venue": "Grote Zaal",
+  "url": "https://www.dedoelen.nl/nl/agenda/gershwin-en-stravinsky-yjt3",
+  "note": "Rotterdams Philharmonisch Orkest"
+ },
+ {
   "title": "Fay & Koosje - Get Happy!",
   "date": "2027-03-21",
   "time": "15:00",
@@ -362,6 +389,24 @@
  {
   "title": "Matthäus-Passion 2027",
   "date": "2027-03-25",
+  "time": "19:30",
+  "genre": "",
+  "venue": "Grote Zaal",
+  "url": "https://www.dedoelen.nl/nl/agenda/matthaus-passion-2027-xmhq",
+  "note": "Rotterdams Philharmonisch Orkest"
+ },
+ {
+  "title": "Matthäus-Passion 2027",
+  "date": "2027-03-26",
+  "time": "19:30",
+  "genre": "",
+  "venue": "Grote Zaal",
+  "url": "https://www.dedoelen.nl/nl/agenda/matthaus-passion-2027-xmhq",
+  "note": "Rotterdams Philharmonisch Orkest"
+ },
+ {
+  "title": "Matthäus-Passion 2027",
+  "date": "2027-03-27",
   "time": "19:30",
   "genre": "",
   "venue": "Grote Zaal",
@@ -396,12 +441,12 @@
   "note": "Adams, Reich en Glass"
  },
  {
-  "title": "Mahler 5 & Beethoven met Akiko Suwanai",
+  "title": "Mahler 5 & Beethoven met Liya Petrova",
   "date": "2027-04-03",
   "time": "19:30",
   "genre": "",
   "venue": "Grote Zaal",
-  "url": "https://www.dedoelen.nl/nl/agenda/mahler-5-beethoven-met-akiko-suwanai-qfxk",
+  "url": "https://www.dedoelen.nl/nl/agenda/mahler-5-beethoven-met-liya-petrova-qfxk",
   "note": "Sinfonia Rotterdam"
  },
  {
@@ -522,8 +567,35 @@
   "note": "Rotterdams Philharmonisch Orkest"
  },
  {
+  "title": "Carmina Burana",
+  "date": "2027-05-21",
+  "time": "20:15",
+  "genre": "",
+  "venue": "Grote Zaal",
+  "url": "https://www.dedoelen.nl/nl/agenda/carmina-burana-r1dk",
+  "note": "Rotterdams Philharmonisch Orkest"
+ },
+ {
+  "title": "Carmina Burana",
+  "date": "2027-05-23",
+  "time": "14:15",
+  "genre": "",
+  "venue": "Grote Zaal",
+  "url": "https://www.dedoelen.nl/nl/agenda/carmina-burana-r1dk",
+  "note": "Rotterdams Philharmonisch Orkest"
+ },
+ {
   "title": "Rufus Wainwright",
   "date": "2027-05-27",
+  "time": "20:15",
+  "genre": "",
+  "venue": "Grote Zaal",
+  "url": "https://www.dedoelen.nl/nl/agenda/rufus-wainwright-4zyh",
+  "note": "Rotterdams Philharmonisch Orkest"
+ },
+ {
+  "title": "Rufus Wainwright",
+  "date": "2027-05-28",
   "time": "20:15",
   "genre": "",
   "venue": "Grote Zaal",
