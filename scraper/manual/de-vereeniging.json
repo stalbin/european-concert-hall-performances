@@ -1,129 +1,12 @@
 [
  {
-  "title": "ATOS Trio",
-  "date": "2026-11-30",
-  "time": "20:15",
-  "genre": "",
-  "venue": "Grote Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/atos-trio-thj2",
-  "note": "Onstuimige romantiek · Kamermuziek Nijmegen"
- },
- {
-  "title": "Kika Sprangers Quintet",
-  "date": "2026-12-03",
-  "time": "20:30",
-  "genre": "",
-  "venue": "Kleine Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/kika-sprangers-quintet-fl83",
-  "note": "river, river"
- },
- {
-  "title": "Messiah",
-  "date": "2026-12-06",
-  "time": "15:00",
-  "genre": "",
-  "venue": "Grote Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/messiah-r3lx",
-  "note": "Maarten Engeltjes, PRJCT Amsterdam & het Vlaams Radiokoor"
- },
- {
-  "title": "Home Alone in Concert",
-  "date": "2026-12-07",
-  "time": "20:00",
-  "genre": "",
-  "venue": "Grote Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/home-alone-in-concert-8wv4",
-  "note": "Noordpool Orkest & Nieuw Vocaal Amsterdam"
- },
- {
-  "title": "Hadewych van Gent",
-  "date": "2026-12-09",
-  "time": "12:30",
-  "genre": "",
-  "venue": "Kleine Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/hadewych-van-gent-m1ff",
-  "note": "Resonanties · Dutch Classical Talent"
- },
- {
-  "title": "Nijmeegs Studenten Orkest",
-  "date": "2026-12-09",
-  "time": "20:15",
-  "genre": "",
-  "venue": "Grote Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/nijmeegs-studenten-orkest-9276",
-  "note": "Sprookjesachtig winterconcert"
- },
- {
-  "title": "Dudok Quartet",
-  "date": "2026-12-12",
-  "time": "11:00",
-  "genre": "",
-  "venue": "Kleine Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/dudok-quartet-z9m1",
-  "note": "Roukens & Schubert"
- },
- {
-  "title": "De Notenkraker van Tsjaikovski",
-  "date": "2026-12-13",
-  "time": "15:00",
-  "genre": "",
-  "venue": "Grote Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/de-notenkraker-van-tsjaikovski-14gn",
-  "note": "Nieuw Nijmeegs Kamerorkest"
- },
- {
-  "title": "Calefax & Quirine Viersen",
-  "date": "2026-12-14",
-  "time": "20:15",
-  "genre": "",
-  "venue": "Grote Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/calefax-quirine-viersen-jmpw",
-  "note": "Ontmoeting van cello en blazers · Kamermuziek Nijmegen"
- },
- {
-  "title": "Klassiek voor kleintjes (1,5 tot 2,5 jaar)",
-  "date": "2026-12-22",
-  "time": "09:30",
-  "genre": "Barn & familj",
-  "venue": "Kleine Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/klassiek-voor-kleintjes-1-5-tot-2-5-jaar-14p6",
-  "note": "Kerstconcert voor je dreumes!"
- },
- {
-  "title": "Klassiek voor kleintjes (0 tot 1,5 jaar)",
-  "date": "2026-12-22",
-  "time": "10:15",
-  "genre": "Barn & familj",
-  "venue": "Kleine Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/klassiek-voor-kleintjes-0-tot-1-5-jaar-skm9",
-  "note": "Kerstconcert voor baby's!"
- },
- {
-  "title": "Klassiek voor kleintjes (2,5 tot 6 jaar)",
-  "date": "2026-12-22",
-  "time": "11:15",
-  "genre": "Barn & familj",
-  "venue": "Kleine Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/klassiek-voor-kleintjes-2-5-tot-6-jaar-nygk",
-  "note": "Kerstconcert voor je peuter of kleuter!"
- },
- {
-  "title": "Kerst met Mahler 6",
-  "date": "2026-12-22",
-  "time": "20:15",
-  "genre": "",
-  "venue": "Grote Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/kerst-met-mahler-6-yxwv",
-  "note": "Orkest Phion"
- },
- {
   "title": "Gratis lunchconcert",
   "date": "2027-01-06",
   "time": "12:30",
   "genre": "",
   "venue": "Grote Zaal",
   "url": "https://www.stadsschouwburgendevereeniging.nl/programma/gratis-lunchconcert-92yn",
-  "note": "winnaar Kamermuziek Concours"
+  "note": "Zafir Duo - winnaar Kamermuziek Concours"
  },
  {
   "title": "Kaleidoscope Chamber Collective",
@@ -144,21 +27,21 @@
   "note": "Go on Forever door Orkest van de Koninklijke Luchtmacht en Renée van Wegberg"
  },
  {
-  "title": "Nieuwjaarsconcert",
+  "title": "Nieuwjaarsconcert Noorderlicht",
   "date": "2027-01-10",
   "time": "14:15",
   "genre": "",
   "venue": "Grote Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/nieuwjaarsconcert-xrqr",
+  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/nieuwjaarsconcert-noorderlicht-xrqr",
   "note": "Orkest Phion"
  },
  {
-  "title": "Metropolis",
+  "title": "film & concert: Metropolis",
   "date": "2027-01-13",
   "time": "19:30",
   "genre": "",
   "venue": "Grote Zaal",
-  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/metropolis-qgsm",
+  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/film-concert-metropolis-qgsm",
   "note": "Wishful Singing · i.s.m. Radboud Reflects"
  },
  {
@@ -169,6 +52,24 @@
   "venue": "Grote Zaal",
   "url": "https://www.stadsschouwburgendevereeniging.nl/programma/nationaal-jeugdorkest-l6w1",
   "note": "Wintertournee met Liza Ferschtman · pay what you can-concert"
+ },
+ {
+  "title": "Maria João Pires",
+  "date": "2027-01-21",
+  "time": "20:15",
+  "genre": "",
+  "venue": "Grote Zaal",
+  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/maria-joao-pires-z9fl",
+  "note": "Uniek, eenmalig concert door een piano-icoon · Kamermuziek Nijmegen"
+ },
+ {
+  "title": "Tuimelaar (6- 18 maanden)",
+  "date": "2027-01-24",
+  "time": "",
+  "genre": "Barn & familj",
+  "venue": "Kleine Zaal",
+  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/tuimelaar-6-18-maanden-fl2f",
+  "note": "Frisse Oren"
  },
  {
   "title": "Tuimelaar (6- 18 maanden)",
@@ -322,6 +223,15 @@
   "venue": "Grote Zaal",
   "url": "https://www.stadsschouwburgendevereeniging.nl/programma/lunchconcert-xl-flhr",
   "note": "side by side met Orkest van de Achttiende Eeuw & jong talent! · beleef een groot orkest voor een kleine bijdrage"
+ },
+ {
+  "title": "Laura Masotto",
+  "date": "2027-03-05",
+  "time": "20:15",
+  "genre": "",
+  "venue": "Kleine Zaal",
+  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/laura-masotto-92gq",
+  "note": "Pulse i.s.m. Doornroosje"
  },
  {
   "title": "Matthäus-Passion",
@@ -547,5 +457,23 @@
   "venue": "Grote Zaal",
   "url": "https://www.stadsschouwburgendevereeniging.nl/programma/ramona-zaharia-is-carmen-r3y1",
   "note": "De liefde, de passie, het leven, de dood"
+ },
+ {
+  "title": "Opera Gala",
+  "date": "2027-07-04",
+  "time": "15:00",
+  "genre": "",
+  "venue": "Grote Zaal",
+  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/opera-gala-sk3m",
+  "note": "met o.a. werken uit beroemde opera’s van Verdi en Puccini"
+ },
+ {
+  "title": "Advent met Daniël Lohues en Holland Baroque",
+  "date": "2027-12-16",
+  "time": "20:15",
+  "genre": "",
+  "venue": "Grote Zaal",
+  "url": "https://www.stadsschouwburgendevereeniging.nl/programma/advent-met-daniel-lohues-en-holland-baroque-5jgv",
+  "note": ""
  }
 ]

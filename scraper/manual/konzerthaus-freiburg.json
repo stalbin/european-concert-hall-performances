@@ -1,113 +1,5 @@
 [
  {
-  "title": "Verbier Festival Chamber Orchestra",
-  "date": "2026-12-02",
-  "time": "20:00",
-  "genre": "",
-  "venue": "",
-  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/verbier-festival-chamber-orchestra",
-  "note": "Klassik"
- },
- {
-  "title": "Drei Haselnüsse für Aschenbrödel - Der Originalfilm mit Live-Orchester",
-  "date": "2026-12-06",
-  "time": "15:00",
-  "genre": "",
-  "venue": "",
-  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/drei-haselnuesse-fuer-aschenbroedel-der-originalfilm-mit-live-orchester-4",
-  "note": "Klassik"
- },
- {
-  "title": "Freiburger Barockorchester: Schubert und Rossini",
-  "date": "2026-12-08",
-  "time": "20:00",
-  "genre": "",
-  "venue": "",
-  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/freiburger-barockorchester-schubert-und-rossini",
-  "note": "Klassik"
- },
- {
-  "title": "Weihnachten mit Sir John Eliot Gardiner",
-  "date": "2026-12-13",
-  "time": "19:00",
-  "genre": "",
-  "venue": "",
-  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/weihnachten-mit-sir-john-eliot-gardiner",
-  "note": "Konzert"
- },
- {
-  "title": "PHILHARMONISCHES ORCHESTER FREIBURG",
-  "date": "2026-12-15",
-  "time": "19:30",
-  "genre": "",
-  "venue": "",
-  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/philharmonisches-orchester-freiburg-2",
-  "note": "Klassik"
- },
- {
-  "title": "SWR Symphonieorchester: Schumann & Brahms",
-  "date": "2026-12-18",
-  "time": "20:00",
-  "genre": "",
-  "venue": "",
-  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/swr-symphonieorchester-schumann-brahms",
-  "note": "Klassik"
- },
- {
-  "title": "Johann Sebastian Bach - Weihnachtsoratorium I-VI - Freiburger Bachchor und Freiburger Bachorchester",
-  "date": "2026-12-19",
-  "time": "18:00",
-  "genre": "",
-  "venue": "",
-  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/johann-sebastian-bach-weihnachtsoratorium-i-vi-freiburger-bachchor-und-freiburger-bachorch-1",
-  "note": "Klassik"
- },
- {
-  "title": "Johann Sebastian Bach - Weihnachtsoratorium I-VI - Freiburger Bachchor und Freiburger Bachorchester",
-  "date": "2026-12-20",
-  "time": "18:00",
-  "genre": "",
-  "venue": "",
-  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/johann-sebastian-bach-weihnachtsoratorium-i-vi-freiburger-bachchor-und-freiburger-bachorch",
-  "note": "Klassik"
- },
- {
-  "title": "Freiburger Barockorchester: Weihnachtskonzert",
-  "date": "2026-12-22",
-  "time": "20:00",
-  "genre": "",
-  "venue": "",
-  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/freiburger-barockorchester-weihnachtskonzert",
-  "note": "Klassik"
- },
- {
-  "title": "Das Phantom der Oper",
-  "date": "2026-12-26",
-  "time": "18:00",
-  "genre": "",
-  "venue": "",
-  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/das-phantom-der-oper-3",
-  "note": "Musical & Oper"
- },
- {
-  "title": "ABBA Gold - The Concert Show - #emotion",
-  "date": "2026-12-27",
-  "time": "20:00",
-  "genre": "",
-  "venue": "",
-  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/abba-gold-the-concert-show-emotion",
-  "note": "Musical & Oper"
- },
- {
-  "title": "Its Christmas Time 2026 - German Brass",
-  "date": "2026-12-28",
-  "time": "20:00",
-  "genre": "",
-  "venue": "",
-  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/its-christmas-time-2026-german-brass",
-  "note": "Klassik"
- },
- {
   "title": "Neujahrskonzert | PHILHARMONISCHES ORCHESTER FREIBURG",
   "date": "2027-01-01",
   "time": "17:00",
@@ -234,6 +126,24 @@
   "note": "Klassik"
  },
  {
+  "title": "Freiburger Studierenden-Orchester",
+  "date": "2027-02-06",
+  "time": "20:00",
+  "genre": "",
+  "venue": "",
+  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/schostakowitsch-11-beethoven-coriolan-ouvertuere",
+  "note": "Klassik"
+ },
+ {
+  "title": "Storytelling Piano",
+  "date": "2027-02-09",
+  "time": "19:30",
+  "genre": "",
+  "venue": "",
+  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/storytelling-piano-1",
+  "note": "Klassik"
+ },
+ {
   "title": "Sinfoniekonzert des KHG-Orchesters Freiburg - Mahler 2",
   "date": "2027-02-13",
   "time": "20:00",
@@ -351,6 +261,15 @@
   "note": "Klassik"
  },
  {
+  "title": "PHILHARMONISCHES ORCHESTER FREIBURG",
+  "date": "2027-03-23",
+  "time": "19:30",
+  "genre": "",
+  "venue": "",
+  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/philharmonisches-orchester-freiburg-3",
+  "note": "Klassik"
+ },
+ {
   "title": "Dark Tenor - Symphonica - Rock meets Klassik",
   "date": "2027-04-02",
   "time": "20:00",
@@ -402,6 +321,24 @@
   "genre": "",
   "venue": "",
   "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/swr-symphonieorchester-u26-konzert",
+  "note": "Klassik"
+ },
+ {
+  "title": "PHILHARMONISCHES ORCHESTER FREIBURG",
+  "date": "2027-04-13",
+  "time": "19:30",
+  "genre": "",
+  "venue": "",
+  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/philharmonisches-orchester-freiburg-5",
+  "note": "Klassik"
+ },
+ {
+  "title": "PHILHARMONISCHES ORCHESTER FREIBURG",
+  "date": "2027-04-14",
+  "time": "19:30",
+  "genre": "",
+  "venue": "",
+  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/philharmonisches-orchester-freiburg-4",
   "note": "Klassik"
  },
  {
@@ -492,6 +429,15 @@
   "genre": "",
   "venue": "",
   "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/freiburger-barockorchester-haendels-resurrezione",
+  "note": "Klassik"
+ },
+ {
+  "title": "50 Jahre Star Wars - Die Filmmusik von John Williams - 50 Jahre Star Wars - Filmmusik von John Williams",
+  "date": "2027-05-29",
+  "time": "20:00",
+  "genre": "",
+  "venue": "",
+  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/50-jahre-star-wars-die-filmmusik-von-john-williams-50-jahre-star-wars-filmmusik-von-john-w",
   "note": "Klassik"
  },
  {
@@ -603,6 +549,15 @@
   "note": "Konzert"
  },
  {
+  "title": "Christmas in Concert - Die Big Band der Bundeswehr",
+  "date": "2027-12-12",
+  "time": "18:30",
+  "genre": "Jazz",
+  "venue": "",
+  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/christmas-in-concert-die-big-band-der-bundeswehr",
+  "note": "Klassik"
+ },
+ {
   "title": "Deutschland von oben - Vivaldi: Die Vier Jahreszeiten",
   "date": "2027-12-15",
   "time": "19:30",
@@ -628,6 +583,15 @@
   "venue": "",
   "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/der-kleine-prinz-das-musical-von-deborah-sasson-und-jochen-sautter-2",
   "note": "Musical & Oper"
+ },
+ {
+  "title": "JODOK - From the Mountains to the Stars",
+  "date": "2028-02-17",
+  "time": "20:00",
+  "genre": "",
+  "venue": "",
+  "url": "https://konzerthaus.freiburg.de/veranstaltungskalender#/konzerthaus/events/detail/jodok-from-the-mountains-to-the-stars",
+  "note": "Klassik"
  },
  {
   "title": "Herman van Veen - unterwegs",

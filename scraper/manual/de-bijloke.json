@@ -1,104 +1,5 @@
 [
  {
-  "title": "Monteverdi’s madrigalen: il terzo libro",
-  "date": "2026-12-01",
-  "time": "20:00",
-  "genre": "Kör & vokal",
-  "venue": "Concertzaal",
-  "url": "https://www.bijloke.be/nl/programma/monteverdi-s-madrigalen-il-terzo-libro-514f",
-  "note": "Concerto Italiano & Rinaldo Alessandrini · oude muziek · vocaal"
- },
- {
-  "title": "Julien Tassin / Erwin Vann / Jean-Marc Butty",
-  "date": "2026-12-02",
-  "time": "20:00",
-  "genre": "Jazz",
-  "venue": "Café",
-  "url": "https://www.bijloke.be/nl/programma/julien-tassin-erwin-vann-jean-marc-butty-hk7q",
-  "note": "Inner Forest · bijloke jazz club · jazz"
- },
- {
-  "title": "Migrations",
-  "date": "2026-12-03",
-  "time": "20:00",
-  "genre": "Kör & vokal",
-  "venue": "Concertzaal",
-  "url": "https://www.bijloke.be/nl/programma/migrations-y3n8",
-  "note": "Álfheiður Erla Guðmundsdóttir & Kunal Lahiry · klassiek · vocaal"
- },
- {
-  "title": "Huehuetenango",
-  "date": "2026-12-04",
-  "time": "20:00",
-  "genre": "Kör & vokal",
-  "venue": "Kraakhuis",
-  "url": "https://www.bijloke.be/nl/programma/huehuetenango-nr3t",
-  "note": "Jonatan Alvarado & Ariel Abramovich · oude muziek · vocaal"
- },
- {
-  "title": "Drie radicale kwartetten",
-  "date": "2026-12-05",
-  "time": "20:00",
-  "genre": "Kammarmusik",
-  "venue": "Kraakhuis",
-  "url": "https://www.bijloke.be/nl/programma/drie-radicale-kwartetten-m5y3",
-  "note": "Bowmore Quartet · all you can hear · kamermuziek · nieuwe muziek"
- },
- {
-  "title": "Prima La Musica zoekt Jong Talent 5",
-  "date": "2026-12-09",
-  "time": "20:00",
-  "genre": "",
-  "venue": "Concertzaal",
-  "url": "https://www.bijloke.be/nl/programma/prima-la-musica-zoekt-jong-talent-5-51my",
-  "note": "Dirk Brossé in concert met jong talent · klassiek"
- },
- {
-  "title": "Brahms & Elgar",
-  "date": "2026-12-10",
-  "time": "20:00",
-  "genre": "Orkester",
-  "venue": "Concertzaal",
-  "url": "https://www.bijloke.be/nl/programma/brahms-elgar-m52z",
-  "note": "Christian Tetzlaff & Brussels Philharmonic · klassiek · symfonisch"
- },
- {
-  "title": "Hermetika: het goddelijk vrouwelijke",
-  "date": "2026-12-12",
-  "time": "20:00",
-  "genre": "",
-  "venue": "",
-  "url": "https://www.bijloke.be/nl/programma/hermetika-het-goddelijk-vrouwelijke-j4n7",
-  "note": "Nadar Ensemble · all you can hear · nieuwe muziek"
- },
- {
-  "title": "Der Messias",
-  "date": "2026-12-13",
-  "time": "15:00",
-  "genre": "Kör & vokal",
-  "venue": "Concertzaal",
-  "url": "https://www.bijloke.be/nl/programma/der-messias-f7p1",
-  "note": "NDR Vokalensemble, Orkest van de Achttiende Eeuw & Klaas Stok · oude muziek · vocaal"
- },
- {
-  "title": "Brieven van Toots",
-  "date": "2026-12-18",
-  "time": "20:00",
-  "genre": "Jazz",
-  "venue": "Concertzaal",
-  "url": "https://www.bijloke.be/nl/programma/brieven-van-toots-bqz3",
-  "note": "Rutger Mathys, Ella Michiels, Max Wyckaert & Wido Uvin · jazz · muziektheater"
- },
- {
-  "title": "Meeuwsens mega-kerst",
-  "date": "2026-12-19",
-  "time": "20:00",
-  "genre": "Recital",
-  "venue": "Concertzaal",
-  "url": "https://www.bijloke.be/nl/programma/meeuwsens-mega-kerst-6flj",
-  "note": "Nikola Meeuwsen · klassiek · piano"
- },
- {
   "title": "Ciao Adriano",
   "date": "2027-01-08",
   "time": "20:00",
@@ -106,6 +7,15 @@
   "venue": "Karmelietenklooster, Gent",
   "url": "https://www.bijloke.be/nl/programma/ciao-adriano-ryxj",
   "note": "Dionysos Now! · oude muziek · vocaal"
+ },
+ {
+  "title": "35e Nieuwjaarsconcert met Prima La Musica",
+  "date": "2027-01-10",
+  "time": "11:00",
+  "genre": "",
+  "venue": "Concertzaal",
+  "url": "https://www.bijloke.be/nl/programma/35e-nieuwjaarsconcert-met-prima-la-musica-ryn5",
+  "note": "O.l.v. maestro Dirk Brossé · klassiek · te gast"
  },
  {
   "title": "Retour à Versailles",
@@ -303,7 +213,7 @@
   "genre": "",
   "venue": "Kraakhuis",
   "url": "https://www.bijloke.be/nl/programma/metamorfosi-m5j4",
-  "note": "Collegium Marianum · global · oude muziek"
+  "note": "Bou Hassoun, Boulanger, Nordberg, Colson, Semerád · global · oude muziek"
  },
  {
   "title": "Bruchs Vioolconcerto",
@@ -385,6 +295,15 @@
   "venue": "O.L.V. Sint-Pieterskerk, Gent",
   "url": "https://www.bijloke.be/nl/programma/de-lamentaties-van-lassus-q8wl",
   "note": "Huelgas Ensemble & Paul Van Nevel · oude muziek · vocaal"
+ },
+ {
+  "title": "VLAMO Open Harmoniekampioenschap",
+  "date": "2027-04-03",
+  "time": "10:30",
+  "genre": "",
+  "venue": "Concertzaal",
+  "url": "https://www.bijloke.be/nl/programma/vlamo-open-harmoniekampioenschap-tsdn",
+  "note": "klassiek · te gast"
  },
  {
   "title": "Neon Dilemma",

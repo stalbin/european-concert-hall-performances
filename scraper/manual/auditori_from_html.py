@@ -35,7 +35,7 @@ _CA_DATE = re.compile(r"(\d{1,2}) d['e ]\s*(" + "|".join(_CA) + r")\s+del?\s+(20
 _HALLS = re.compile(r"^(?:Escenari )?Sala [1-4]\b|Museu de la Música", re.I)
 # Skolföreställningar, Apropa Cultura (för sociala organisationer), singer-songwriter-serierna och Subsònic (elektronik).
 _SKIP_CAT = re.compile(r"Schools|APROPA|^Social$|Sit Back|Escenes|Subsònic", re.I)
-_PART = re.compile(r"(" + "|".join(_MONTHS) + r")\s+((?:\d{1,2}(?:\s*(?:,|and|&)\s*)?)+?)\s*(?:,\s*(20\d\d))?(?=\s*(?:;|and\s+[a-z]|·|$))",
+_PART = re.compile(r"(" + "|".join(_MONTHS) + r")\s+((?:\d{1,2}(?!\d)(?:\s*(?:,|and|&)\s*(?!20\d\d))?)+?)\s*(?:,\s*(20\d\d))?(?=\s*(?:;|and\s+[a-z]|·|$))",
                    re.I)
 _TIME = re.compile(r"(\d{1,2})(?:[.:](\d\d))?\s*([ap])\.?\s*m\b\.?|(\d{1,2})[:.](\d\d)\s*h\b|(\d{1,2}):(\d\d)", re.I)
 

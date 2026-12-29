@@ -153,6 +153,15 @@
   "note": "klassisk"
  },
  {
+  "title": "BEETHOVEN // Horti / Vörös / Bartneck / Sebestyén / Keller",
+  "date": "2027-01-09",
+  "time": "19:30",
+  "genre": "",
+  "venue": "Béla Bartók National Concert Hall",
+  "url": "https://mupa.hu/en/program/classical-music-opera-theatre/beethoven-horti-voros-bartneck-sebestyen-keller-2027-01-09_19-30-bela-bartok-national-concert-hall",
+  "note": "klassisk"
+ },
+ {
   "title": "Müpa Junior Sunday",
   "date": "2027-01-10",
   "time": "10:00",
@@ -270,6 +279,15 @@
   "note": "familj"
  },
  {
+  "title": "PerpiJazz – time travelling through 100 years of pop music",
+  "date": "2027-01-13",
+  "time": "12:00",
+  "genre": "",
+  "venue": "Banner Square",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/perpijazz-time-travelling-through-100-years-of-pop-music-2027-01-13_12-00-banner-square",
+  "note": "familj"
+ },
+ {
   "title": "Budapest Festival Orchestra",
   "date": "2027-01-13",
   "time": "19:45",
@@ -285,6 +303,15 @@
   "genre": "",
   "venue": "Banner Square",
   "url": "https://mupa.hu/en/program/family-and-youth-events/gyorgy-fenyo-d-unusual-literature-class-2027-01-14_11-00-banner-square",
+  "note": "familj"
+ },
+ {
+  "title": "György Fenyő D.: Unusual Literature Class",
+  "date": "2027-01-14",
+  "time": "12:30",
+  "genre": "",
+  "venue": "Banner Square",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/gyorgy-fenyo-d-unusual-literature-class-2027-01-14_12-30-banner-square",
   "note": "familj"
  },
  {
@@ -403,6 +430,24 @@
   "venue": "Festival Theatre",
   "url": "https://mupa.hu/en/program/family-and-youth-events/brass-circus-the-tale-of-the-tuba-tiger-and-the-trumpet-steeds-2027-01-18_11-00-festival-theatre",
   "note": "familj"
+ },
+ {
+  "title": "Brass Circus – The Tale of the Tuba Tiger and the Trumpet Steeds",
+  "date": "2027-01-18",
+  "time": "13:00",
+  "genre": "",
+  "venue": "Festival Theatre",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/brass-circus-the-tale-of-the-tuba-tiger-and-the-trumpet-steeds-2027-01-18_13-00-festival-theatre",
+  "note": "familj"
+ },
+ {
+  "title": "Organ Expedition",
+  "date": "2027-01-19",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Béla Bartók National Concert Hall",
+  "url": "https://mupa.hu/en/program/classical-music-opera-theatre/organ-expedition-2027-01-19_19-00-bela-bartok-national-concert-hall",
+  "note": "klassisk"
  },
  {
   "title": "Sing-along baby – musical activities for small children",
@@ -666,12 +711,30 @@
   "note": "klassisk"
  },
  {
+  "title": "Concert film screening I",
+  "date": "2027-01-30",
+  "time": "13:30",
+  "genre": "",
+  "venue": "Auditorium",
+  "url": "https://mupa.hu/en/program/classical-music-opera-theatre/concert-film-screening-i-2027-01-30_13-30-auditorium",
+  "note": "klassisk"
+ },
+ {
   "title": "Dohnányi Chamber Concert",
   "date": "2027-01-30",
   "time": "13:30",
   "genre": "",
   "venue": "Festival Theatre",
   "url": "https://mupa.hu/en/program/classical-music-opera-theatre/dohnanyi-chamber-concert-2027-01-30_13-30-festival-theatre",
+  "note": "klassisk"
+ },
+ {
+  "title": "Communal singing with Zoltán Kocsis-Holper",
+  "date": "2027-01-30",
+  "time": "14:30",
+  "genre": "",
+  "venue": "Banner Square",
+  "url": "https://mupa.hu/en/program/classical-music-opera-theatre/communal-singing-with-zoltan-kocsis-holper-2027-01-30_14-30-banner-square",
   "note": "klassisk"
  },
  {
@@ -729,6 +792,15 @@
   "note": "klassisk"
  },
  {
+  "title": "Concert film screening II",
+  "date": "2027-01-30",
+  "time": "18:00",
+  "genre": "",
+  "venue": "Auditorium",
+  "url": "https://mupa.hu/en/program/classical-music-opera-theatre/concert-film-screening-ii-2027-01-30_18-00-auditorium",
+  "note": "klassisk"
+ },
+ {
   "title": "Open rehearsal room – Slavic Romanticism",
   "date": "2027-01-30",
   "time": "18:00",
@@ -744,6 +816,15 @@
   "genre": "",
   "venue": "Béla Bartók National Concert Hall",
   "url": "https://mupa.hu/en/program/classical-music-opera-theatre/hungarian-radio-symphony-orchestra-and-choir-2027-01-30_19-00-bela-bartok-national-concert-hall",
+  "note": "klassisk"
+ },
+ {
+  "title": "Concert film screening III",
+  "date": "2027-01-30",
+  "time": "20:00",
+  "genre": "",
+  "venue": "Auditorium",
+  "url": "https://mupa.hu/en/program/classical-music-opera-theatre/concert-film-screening-iii-2027-01-30_20-00-auditorium",
   "note": "klassisk"
  },
  {
@@ -807,6 +888,15 @@
   "genre": "",
   "venue": "Blue Hall",
   "url": "https://mupa.hu/en/program/family-and-youth-events/busy-with-music-2027-02-01_10-45-blue-hall",
+  "note": "familj"
+ },
+ {
+  "title": "Háry János: true or false",
+  "date": "2027-02-01",
+  "time": "11:00",
+  "genre": "",
+  "venue": "Festival Theatre",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/hary-janos-true-or-false-2027-02-01_11-00-festival-theatre",
   "note": "familj"
  },
  {
@@ -963,6 +1053,15 @@
   "note": "familj"
  },
  {
+  "title": "Pop vs. Classical",
+  "date": "2027-02-09",
+  "time": "11:30",
+  "genre": "",
+  "venue": "Glass Hall",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/pop-vs-classical-2027-02-09_11-30-glass-hall",
+  "note": "familj"
+ },
+ {
   "title": "Snétberger 70",
   "date": "2027-02-09",
   "time": "20:00",
@@ -1107,6 +1206,15 @@
   "note": "familj"
  },
  {
+  "title": "Carnival Merry-making – with dance and music",
+  "date": "2027-02-16",
+  "time": "13:00",
+  "genre": "",
+  "venue": "Festival Theatre",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/carnival-merry-making-with-dance-and-music-2027-02-16_13-00-festival-theatre",
+  "note": "familj"
+ },
+ {
   "title": "Budapest Festival Orchestra",
   "date": "2027-02-16",
   "time": "19:45",
@@ -1143,12 +1251,30 @@
   "note": "familj"
  },
  {
+  "title": "KOVÁSZ – a uniquely flavoured jazz show, matured in folk music",
+  "date": "2027-02-17",
+  "time": "12:00",
+  "genre": "",
+  "venue": "Banner Square",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/kovasz-a-uniquely-flavoured-jazz-show-matured-in-folk-music-2027-02-17_12-00-banner-square",
+  "note": "familj"
+ },
+ {
   "title": "György Fenyő D.: Unusual Literature Class",
   "date": "2027-02-18",
   "time": "11:00",
   "genre": "",
   "venue": "Banner Square",
   "url": "https://mupa.hu/en/program/family-and-youth-events/gyorgy-fenyo-d-unusual-literature-class-2027-02-18_11-00-banner-square",
+  "note": "familj"
+ },
+ {
+  "title": "György Fenyő D.: Unusual Literature Class",
+  "date": "2027-02-18",
+  "time": "12:30",
+  "genre": "",
+  "venue": "Banner Square",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/gyorgy-fenyo-d-unusual-literature-class-2027-02-18_12-30-banner-square",
   "note": "familj"
  },
  {
@@ -1257,6 +1383,15 @@
   "genre": "",
   "venue": "Béla Bartók National Concert Hall",
   "url": "https://mupa.hu/en/program/family-and-youth-events/the-magic-tree-2027-02-21_11-00-bela-bartok-national-concert-hall",
+  "note": "familj"
+ },
+ {
+  "title": "Organ Expedition – For Families",
+  "date": "2027-02-21",
+  "time": "16:00",
+  "genre": "",
+  "venue": "Béla Bartók National Concert Hall",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/organ-expedition-for-families-2027-02-21_16-00-bela-bartok-national-concert-hall",
   "note": "familj"
  },
  {
@@ -1401,6 +1536,15 @@
   "genre": "",
   "venue": "Glass Hall",
   "url": "https://mupa.hu/en/program/family-and-youth-events/folk-solos-and-duos-2027-02-27_10-30-glass-hall",
+  "note": "familj"
+ },
+ {
+  "title": "János Vitéz – Musical play",
+  "date": "2027-02-27",
+  "time": "11:00",
+  "genre": "",
+  "venue": "Festival Theatre",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/janos-vitez-musical-play-2027-02-27_11-00-festival-theatre",
   "note": "familj"
  },
  {
@@ -2133,6 +2277,15 @@
   "note": "klassisk"
  },
  {
+  "title": "The Magic Flute Story",
+  "date": "2027-04-06",
+  "time": "11:00",
+  "genre": "",
+  "venue": "Festival Theatre",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/the-magic-flute-story-2027-04-06_11-00-festival-theatre",
+  "note": "familj"
+ },
+ {
   "title": "Dominic Miller",
   "date": "2027-04-06",
   "time": "20:00",
@@ -2340,6 +2493,15 @@
   "note": "familj"
  },
  {
+  "title": "Duo Deliziosa: The Friendship Between Flute and Harp",
+  "date": "2027-04-14",
+  "time": "12:00",
+  "genre": "",
+  "venue": "Banner Square",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/duo-deliziosa-the-friendship-between-flute-and-harp-2027-04-14_12-00-banner-square",
+  "note": "familj"
+ },
+ {
   "title": "Budapest Festival Orchestra",
   "date": "2027-04-14",
   "time": "19:45",
@@ -2355,6 +2517,15 @@
   "genre": "",
   "venue": "Banner Square",
   "url": "https://mupa.hu/en/program/family-and-youth-events/gyorgy-fenyo-d-unusual-literature-class-2027-04-15_11-00-banner-square",
+  "note": "familj"
+ },
+ {
+  "title": "György Fenyő D.: Unusual Literature Class",
+  "date": "2027-04-15",
+  "time": "12:30",
+  "genre": "",
+  "venue": "Banner Square",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/gyorgy-fenyo-d-unusual-literature-class-2027-04-15_12-30-banner-square",
   "note": "familj"
  },
  {
@@ -2457,6 +2628,15 @@
   "note": "familj"
  },
  {
+  "title": "The Magic Flute Story",
+  "date": "2027-04-19",
+  "time": "11:00",
+  "genre": "",
+  "venue": "Festival Theatre",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/the-magic-flute-story-2027-04-19_11-00-festival-theatre",
+  "note": "familj"
+ },
+ {
   "title": "Shostakovich, Tchaikovsky – Alevtina Ioffe",
   "date": "2027-04-19",
   "time": "19:30",
@@ -2527,6 +2707,15 @@
   "venue": "Stairway Hall",
   "url": "https://mupa.hu/en/program/family-and-youth-events/big-kids-busy-with-music-2027-04-22_17-15-stairway-hall",
   "note": "familj"
+ },
+ {
+  "title": "On the Road to Fame",
+  "date": "2027-04-22",
+  "time": "19:30",
+  "genre": "",
+  "venue": "Béla Bartók National Concert Hall",
+  "url": "https://mupa.hu/en/program/classical-music-opera-theatre/on-the-road-to-fame-2027-04-22_19-30-bela-bartok-national-concert-hall",
+  "note": "klassisk"
  },
  {
   "title": "Final Frame",
@@ -2704,8 +2893,17 @@
   "date": "2027-05-02",
   "time": "10:00",
   "genre": "",
-  "venue": "Blue Hall, Glass Hall, Atrium, Foyer",
+  "venue": "Blue Hall, Banner Square, Glass Hall, Foyer",
   "url": "https://mupa.hu/en/program/family-and-youth-events/mupa-junior-sunday-2027-05-02_10-00-blue-hall",
+  "note": "familj"
+ },
+ {
+  "title": "Seven Kingdoms Dance House – Dances of Bodrogköz and the Cimbalom",
+  "date": "2027-05-02",
+  "time": "12:00",
+  "genre": "",
+  "venue": "Glass Hall",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/seven-kingdoms-dance-house-dances-of-bodrogkoz-and-the-cimbalom-2027-05-02_12-00-glass-hall",
   "note": "familj"
  },
  {
@@ -3327,6 +3525,15 @@
   "genre": "",
   "venue": "Festival Theatre",
   "url": "https://mupa.hu/en/program/family-and-youth-events/rhythm-agents-in-spain-2027-06-03_11-00-festival-theatre",
+  "note": "familj"
+ },
+ {
+  "title": "Rhythm Agents – In Spain",
+  "date": "2027-06-03",
+  "time": "13:00",
+  "genre": "",
+  "venue": "Festival Theatre",
+  "url": "https://mupa.hu/en/program/family-and-youth-events/rhythm-agents-in-spain-2027-06-03_13-00-festival-theatre",
   "note": "familj"
  },
  {

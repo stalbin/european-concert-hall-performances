@@ -335,7 +335,8 @@ _ALL = [
            r"zelda|musicals|swan lake|strongman|dance festival|conversation|comedy|late night folk|cirque|rick astley|"
            r"soul christmas|heart christmas|gospel|baby|copeland|epica|mountbatten|prom praise|storytelling|fashion|"
            r"leadership|letters live|bob harris|guilty feminist|evening with|musical rebellion|brighter sounds|"
-           r"kitchen disco|bootleg beatles|tijuana|whiplash|relaxed performance"),
+           r"kitchen disco|bootleg beatles|tijuana|whiplash|relaxed performance|garbage|\babc\b|at the movies|"
+           r"rampage|one piece"),
     H("cadogan-hall", "Cadogan Hall", "London", "GB", "https://cadoganhall.com", UK, strict=True,
       spektrix=("tickets.cadoganhall.com", "cadoganhall")),
     H("southbank-centre", "Southbank Centre", "London", "GB", "https://www.southbankcentre.co.uk", UK, custom=True,

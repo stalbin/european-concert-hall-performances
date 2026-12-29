@@ -1,175 +1,5 @@
 [
  {
-  "title": "Symphonic Concert – Paul Goodwin",
-  "date": "2026-12-03",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Grand Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/concert-simfonic-1719",
-  "note": "George Enescu Philharmonic Orchestra · Conductor Paul Goodwin · Soloist Steven Osborne",
-  "status": ""
- },
- {
-  "title": "Concert simfonic – Paul Goodwin",
-  "date": "2026-12-04",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Grand Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/concert-simfonic-3489",
-  "note": "George Enescu Philharmonic Orchestra · Conductor Paul Goodwin · Soloist Steven Osborne ﻿",
-  "status": "utsalt"
- },
- {
-  "title": "Winter Concert",
-  "date": "2026-12-06",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Small Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/concert-de-iarna-1796",
-  "note": "Intermezzo Cantabile Ensemble · Conductor Erica Dămoc",
-  "status": "utsalt"
- },
- {
-  "title": "Classic is fantastic. Christmas Concert",
-  "date": "2026-12-07",
-  "time": "18:00",
-  "genre": "",
-  "venue": "Grand Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/clasic-e-fantastic-concert-de-sarbatori-8702",
-  "note": "Irina Sârbu Band · Irina Sârbu vocals · Puiu Pascu piano",
-  "status": "utsalt"
- },
- {
-  "title": "Christmas Concert",
-  "date": "2026-12-08",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Grand Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/concert-de-craciun-5883",
-  "note": "George Enescu Philharmonic Choir · Conductor Andrei Stănculescu · Piano Andrei Licareț Featuring Ovidiu Gurban Saxophone Anthony Gutierez Drums Răzvan Cojanu Bass",
-  "status": "utsalt"
- },
- {
-  "title": "Tuesday Nights – Ştefan Ristea",
-  "date": "2026-12-08",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Small Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/stagiunea-de-marti-seara-3094",
-  "note": "Ştefan Ristea violin · Clementina Ristea-Ciucu piano",
-  "status": ""
- },
- {
-  "title": "Vocal-Symphonic – Maxime Pascal",
-  "date": "2026-12-10",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Grand Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/concert-vocal-simfonic-2148",
-  "note": "George Enescu Philharmonic Orchestra and Choir · Conductor Maxime Pascal",
-  "status": ""
- },
- {
-  "title": "Vocal-Symphonic Concert – Maxime Pascal",
-  "date": "2026-12-11",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Grand Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/concert-vocal-simfonic-8506",
-  "note": "George Enescu Philharmonic Orchestra and Choir · Conductor Maxime Pascal",
-  "status": ""
- },
- {
-  "title": "Chamber music recital – Antonio Piculeață",
-  "date": "2026-12-12",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Small Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/recital-cameral-8055",
-  "note": "Antonio Piculeață violin · Robert Bașcoveanu piano",
-  "status": ""
- },
- {
-  "title": "Winter Carols",
-  "date": "2026-12-13",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Grand Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/concert-de-colinde-9924",
-  "note": "Chamber Choir \"Preludiu - Voicu Enăchescu\" · Conductor Andrei Stănculescu · Flavian Chitic Piano",
-  "status": "utsalt"
- },
- {
-  "title": "Tuesday Nights – Mariia Velia",
-  "date": "2026-12-15",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Small Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/stagiunea-de-marti-seara-9822",
-  "note": "Mariia Velia flute · Clementina Ristea-Ciucu piano",
-  "status": ""
- },
- {
-  "title": "Symphonic Concert – Vasily Petrenko",
-  "date": "2026-12-17",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Grand Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/concert-simfonic-5324",
-  "note": "George Enescu Philharmonic Orchestra · Conductor Vasily Petrenko · Soloist Christian Li",
-  "status": "utsalt"
- },
- {
-  "title": "Symphonic Concert – Vasily Petrenko",
-  "date": "2026-12-18",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Grand Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/concert-simfonic-5184",
-  "note": "George Enescu Philharmonic Orchestra · Conductor Vasily Petrenko · Soloist Christian Li",
-  "status": "utsalt"
- },
- {
-  "title": "Christmas Concert",
-  "date": "2026-12-19",
-  "time": "11:00",
-  "genre": "",
-  "venue": "Grand Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/concert-coral-5470",
-  "note": "The Christmas Eve · Symbol–Jean Lupu Choir · Conductor Luminița Guțanu",
-  "status": ""
- },
- {
-  "title": "Christmas Carols Concert",
-  "date": "2026-12-20",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Small Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/concert-de-colinde-2057",
-  "note": "Apollo Quartet · Aron Cavassi violin, Daniel Vots viola, Dávid-Kacsó Soma violoncello, Andra Mărgineanu piano",
-  "status": ""
- },
- {
-  "title": "Mozart on the road",
-  "date": "2026-12-22",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Small Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/mozart-on-the-road-9586",
-  "note": "Harpsichord Recital for Four Hands · Cipriana Smarandescu, Andrea Riderelli",
-  "status": "utsalt"
- },
- {
-  "title": "Organ recital",
-  "date": "2026-12-23",
-  "time": "19:00",
-  "genre": "",
-  "venue": "Grand Auditorium",
-  "url": "https://filarmonicaenescu.ro/en/eveniment/recital-de-orga-8766",
-  "note": "Extraordinary Christmas Recital · Nicolae Moldoveanu organ",
-  "status": ""
- },
- {
   "title": "Vocal-Symphonic Concert – Gabriel Bebeşelea",
   "date": "2027-01-07",
   "time": "19:00",
@@ -187,6 +17,16 @@
   "venue": "Grand Auditorium",
   "url": "https://filarmonicaenescu.ro/en/eveniment/concert-vocal-simfonic-5515",
   "note": "George Enescu Philharmonic Orchestra and Choir · Conductor Gabriel Bebeşelea",
+  "status": ""
+ },
+ {
+  "title": "Vocal Recital",
+  "date": "2027-01-13",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Small Auditorium",
+  "url": "https://filarmonicaenescu.ro/en/eveniment/recital-vocal-8434",
+  "note": "Mihaela Stanciu soprano · Inna Oncescu piano",
   "status": ""
  },
  {
@@ -210,6 +50,26 @@
   "status": ""
  },
  {
+  "title": "Johannes Brahms - Complete Chamber Music VI",
+  "date": "2027-01-17",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Grand Auditorium",
+  "url": "https://filarmonicaenescu.ro/en/eveniment/johannes-brahms-integrala-muzicii-de-camera-vi-6117",
+  "note": "Emil Vişenescu clarinet, Alina Ionescu alto · Mircea Lazăr violin, Iulia Goiană viola · Constantin Borodin violoncello, Andrei Licareț piano",
+  "status": ""
+ },
+ {
+  "title": "MUSICRIT Awards Gala - 5th edition",
+  "date": "2027-01-19",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Grand Auditorium",
+  "url": "https://filarmonicaenescu.ro/en/eveniment/gala-premiilor-musicrit-editia-a-v-a-4417",
+  "note": "Romanian Youth Orchestra · Conductor Cristian Mandeal",
+  "status": ""
+ },
+ {
   "title": "Symphonic Concert – Patricia Kopatchinskaja",
   "date": "2027-01-21",
   "time": "19:00",
@@ -227,6 +87,36 @@
   "venue": "Grand Auditorium",
   "url": "https://filarmonicaenescu.ro/en/eveniment/concert-simfonic-8731",
   "note": "George Enescu Philharmonic Orchestra · Soloist and conductor Patricia Kopatchinskaja",
+  "status": ""
+ },
+ {
+  "title": "Music Made Easy – The Triumph of the Baroque",
+  "date": "2027-01-24",
+  "time": "11:00",
+  "genre": "",
+  "venue": "Grand Auditorium",
+  "url": "https://filarmonicaenescu.ro/en/eveniment/muzica-pe-intelesul-tuturor--5363",
+  "note": "Soloists Corina Mitroi, Delia Diaconescu, Mircea Lazăr",
+  "status": ""
+ },
+ {
+  "title": "Jazz Season – Tetrismatic",
+  "date": "2027-01-25",
+  "time": "19:00",
+  "genre": "Jazz",
+  "venue": "Small Auditorium",
+  "url": "https://filarmonicaenescu.ro/en/eveniment/stagiunea-de-jazz-1113",
+  "note": "Cătălin Milea saxophones · Liviu Negru guitar · Adrian Flautistu bass · Iulian Nicolau drums",
+  "status": ""
+ },
+ {
+  "title": "Tuesday Nights – Ștefana Munteanu",
+  "date": "2027-01-26",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Small Auditorium",
+  "url": "https://filarmonicaenescu.ro/en/eveniment/stagiunea-de-marti-seara-7814",
+  "note": "Ștefana Munteanu viola · Cristiana Mihart piano · Special guest Răzvan Popovici viola",
   "status": ""
  },
  {
@@ -290,6 +180,26 @@
   "status": ""
  },
  {
+  "title": "Piano Recital",
+  "date": "2027-02-13",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Grand Auditorium",
+  "url": "https://filarmonicaenescu.ro/en/eveniment/recital-de-pian-6409",
+  "note": "Viniciu Moroianu",
+  "status": ""
+ },
+ {
+  "title": "The Heirs of Musical Romania",
+  "date": "2027-02-17",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Small Auditorium",
+  "url": "https://filarmonicaenescu.ro/en/eveniment/mostenitorii-romaniei-muzicale-9634",
+  "note": "Sofia Blându violoncello · Nicolas Absalom piano",
+  "status": ""
+ },
+ {
   "title": "Symphonic Concert – Mihhail Gerts",
   "date": "2027-02-18",
   "time": "19:00",
@@ -307,6 +217,26 @@
   "venue": "Grand Auditorium",
   "url": "https://filarmonicaenescu.ro/en/eveniment/concert-simfonic-8015",
   "note": "George Enescu Philharmonic Orchestra · Conductor Mihhail Gerts · Soloist Vadym Kholodenko",
+  "status": ""
+ },
+ {
+  "title": "Johannes Brahms - Complete Chamber Music with Piano VII",
+  "date": "2027-02-21",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Grand Auditorium",
+  "url": "https://filarmonicaenescu.ro/en/eveniment/johannes-brahms-integrala-muzicii-de-camera-vii-6973",
+  "note": "Radu Chișu violin, Iulia Goiană viola · Constantin Borodin violoncello, Andrei Licareț piano",
+  "status": ""
+ },
+ {
+  "title": "Melody, longing, magic",
+  "date": "2027-02-22",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Grand Auditorium",
+  "url": "https://filarmonicaenescu.ro/en/eveniment/melodie-dor-magie-4449",
+  "note": "Ruxandra Donose mezzosoprano · Sergiu Tuhuțiu piano",
   "status": ""
  },
  {
@@ -370,6 +300,16 @@
   "status": ""
  },
  {
+  "title": "Piano Recital – Vlad Dimulescu",
+  "date": "2027-03-17",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Grand Auditorium",
+  "url": "https://filarmonicaenescu.ro/en/eveniment/recital-de-pian-9281",
+  "note": "Vlad Dimulescu",
+  "status": ""
+ },
+ {
   "title": "Symphonic Concert – Frank Dupree",
   "date": "2027-03-18",
   "time": "19:00",
@@ -427,6 +367,16 @@
   "venue": "Grand Auditorium",
   "url": "https://filarmonicaenescu.ro/en/eveniment/concert-vocal-simfonic-8169",
   "note": "George Enescu Philharmonic Orchestra and Choir · Conductor Jérémie Rhorer · Soloist Alexandre Kantorow",
+  "status": ""
+ },
+ {
+  "title": "Organ Recital",
+  "date": "2027-04-03",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Grand Auditorium",
+  "url": "https://filarmonicaenescu.ro/en/eveniment/recital-de-orga-4094",
+  "note": "Nicolae Moldoveanu",
   "status": ""
  },
  {
