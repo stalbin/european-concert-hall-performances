@@ -1,5 +1,23 @@
 [
  {
+  "title": "Bizet: The Pearl Fishers",
+  "date": "2027-01-14",
+  "time": "20:00",
+  "genre": "",
+  "venue": "Auditorium",
+  "url": "https://onlille.com/choisir-un-concert/categories/les-pecheurs-de-perles",
+  "note": "Concert prestige · Joshua Weilerstein · Vlaams Radiokoor · Orchestre National de Lille"
+ },
+ {
+  "title": "Bizet: The Pearl Fishers",
+  "date": "2027-01-15",
+  "time": "20:00",
+  "genre": "",
+  "venue": "Auditorium",
+  "url": "https://onlille.com/choisir-un-concert/categories/les-pecheurs-de-perles",
+  "note": "Concert prestige · Joshua Weilerstein · Vlaams Radiokoor · Orchestre National de Lille"
+ },
+ {
   "title": "The Bugs’ Ball",
   "date": "2027-01-23",
   "time": "11:00",
@@ -16,6 +34,15 @@
   "venue": "",
   "url": "https://onlille.com/choisir-un-concert/categories/17359-2",
   "note": "With family"
+ },
+ {
+  "title": "Just Play",
+  "date": "2027-02-04",
+  "time": "20:00",
+  "genre": "Orkester",
+  "venue": "Auditorium",
+  "url": "https://onlille.com/choisir-un-concert/categories/just-play",
+  "note": "Behind the scenes of symphonic music"
  },
  {
   "title": "Mahler’s Symphony No. 1",
@@ -72,6 +99,15 @@
   "note": "Joshua Weilerstein Musical Direction Martin Fröst Clarinet Orchestre National de Lille Symphony Orchestra · and around the concert"
  },
  {
+  "title": "Chinese Flute Recital",
+  "date": "2027-04-05",
+  "time": "12:30",
+  "genre": "",
+  "venue": "Auditorium",
+  "url": "https://onlille.com/choisir-un-concert/categories/recital-de-flutes-chinoises",
+  "note": "Concert Flash · Zhang Weiliang · Weiliang, Ravel, Schubert, Saint-Saëns"
+ },
+ {
   "title": "The Valkyrie",
   "date": "2027-04-08",
   "time": "20:00",
@@ -97,5 +133,32 @@
   "venue": "Auditorium",
   "url": "https://onlille.com/choisir-un-concert/categories/dvoraks-symphony-no-8",
   "note": "Diego Ceretta Conductor Federico Colli Piano Orchestre National de Lille Symphony Orchestra · and around the concert"
+ },
+ {
+  "title": "Chamber Music with ONL Musicians #4",
+  "date": "2027-05-13",
+  "time": "12:30",
+  "genre": "Kammarmusik",
+  "venue": "Auditorium",
+  "url": "https://onlille.com/choisir-un-concert/categories/musique-de-chambre-avec-les-musiciens-de-lonl-4",
+  "note": "Concert Flash · Britten, Finzi, Prokofiev"
+ },
+ {
+  "title": "Happy Birthday OPUS and OMJ!",
+  "date": "2027-05-23",
+  "time": "16:00",
+  "genre": "",
+  "venue": "Auditorium",
+  "url": "https://onlille.com/choisir-un-concert/categories/joyeux-anniversaire-opus-et-omj",
+  "note": "Albéniz, Debussy, Mussorgsky"
+ },
+ {
+  "title": "Chamber Music with ONL Musicians #5",
+  "date": "2027-06-04",
+  "time": "12:30",
+  "genre": "Kammarmusik",
+  "venue": "Auditorium",
+  "url": "https://onlille.com/choisir-un-concert/categories/musique-de-chambre-avec-les-musiciens-de-lonl-5",
+  "note": "Concert Flash · Ravel, Muczynski, Borodin"
  }
 ]
