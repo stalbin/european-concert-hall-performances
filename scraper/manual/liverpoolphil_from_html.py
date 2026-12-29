@@ -27,7 +27,7 @@ OUT = Path(__file__).resolve().parent / "liverpool-philharmonic.json"
 _MON = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
 _DAY = re.compile(r"(?:([A-Z][a-z]{2}) )?(\d{1,2}) ([A-Z][a-z]{2})")
 _WD = {w: i for i, w in enumerate("mon tue wed thu fri sat sun".split())}
-_KEEP = re.compile(r"classical|jazz|family|choral|organ", re.I)
+_KEEP = re.compile(r"classical|chamber|jazz|family|choral|organ", re.I)
 
 
 def clean(s: str) -> str:
@@ -70,6 +70,7 @@ def parse(html: str, today: date) -> list[dict]:
         venue = clean(ev.select_one(".c-media__venue").get_text(" ")) if ev.select_one(".c-media__venue") else ""
         title = clean(h3.get_text(" "))
         w = clean(when.get_text(" "))
+        cancelled = bool(re.search(r"\b(cancelled|postponed)\b", clean(ev.get_text(" ")), re.I))
         m = re.search(r"(\d{1,2}):(\d\d)", w)
         hm = f"{int(m.group(1)):02d}:{m.group(2)}" if m else ""
         genre = ("Barn & familj" if re.search(r"family", f"{pre} {tags}", re.I) else
@@ -79,7 +80,7 @@ def parse(html: str, today: date) -> list[dict]:
         for d in _dates(w, today):
             out.append({"title": title, "date": d.isoformat(), "time": hm, "genre": genre, "venue": venue,
                         "url": re.sub(r"#.*$", "", a["href"]) if a else "https://www.liverpoolphil.com/whats-on/",
-                        "note": " · ".join(x for x in (pre, summary, tags) if x)[:300]})
+                        "note": " · ".join(x for x in (pre, summary, tags) if x)[:300], "cancelled": cancelled})
     return out
 
 
@@ -93,7 +94,10 @@ def main(paths: list[str]) -> None:
     n = 0
     for p in paths:
         for r in parse(Path(p).read_text(encoding="utf-8", errors="replace"), today):
-            if r["date"] >= today.isoformat():
+            if r.pop("cancelled"):
+                # Inställda konserter tas bort, också om de fanns i filen sedan förra gången.
+                rows.pop((r["title"], r["date"], r["time"]), None)
+            elif r["date"] >= today.isoformat():
                 rows[(r["title"], r["date"], r["time"])] = r
                 n += 1
     data = sorted(rows.values(), key=lambda r: (r["date"], r["time"], r["title"]))

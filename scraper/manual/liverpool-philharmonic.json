@@ -1,102 +1,21 @@
 [
  {
-  "title": "The Nutcracker",
-  "date": "2026-12-03",
-  "time": "19:30",
-  "genre": "Orkester",
+  "title": "New Year's Day Proms",
+  "date": "2027-01-01",
+  "time": "15:00",
+  "genre": "",
   "venue": "Liverpool Philharmonic Hall",
-  "url": "https://www.liverpoolphil.com/book/instance/973001",
-  "note": "Royal Liverpool Philharmonic Orchestra · Petrenko and Giltburg: winter magic · Classical Music (RLPO) · subscription"
+  "url": "https://www.liverpoolphil.com/book/instance/1008801",
+  "note": "RG Live · Classical Music (Non-RLPO)"
  },
  {
-  "title": "Swingin' Christmas",
-  "date": "2026-12-11",
-  "time": "19:30",
-  "genre": "Orkester",
-  "venue": "Liverpool Philharmonic Hall",
-  "url": "https://www.liverpoolphil.com/book/instance/973002",
-  "note": "Royal Liverpool Philharmonic Orchestra · A big band Christmas with Gary Williams · Classical Music (RLPO) · subscription"
- },
- {
-  "title": "Spirit of Christmas",
-  "date": "2026-12-18",
-  "time": "19:30",
-  "genre": "Orkester",
-  "venue": "Liverpool Philharmonic Hall",
-  "url": "https://www.liverpoolphil.com/events/spirit-of-christmas",
-  "note": "Royal Liverpool Philharmonic Orchestra · Liverpool's favourite festive tradition · Classical Music (RLPO) · subscription"
- },
- {
-  "title": "The Snowman in Concert",
-  "date": "2026-12-19",
+  "title": "Harry Potter and the Goblet of Fire™ in Concert",
+  "date": "2027-01-03",
   "time": "",
-  "genre": "Barn & familj",
-  "venue": "Liverpool Philharmonic Hall",
-  "url": "https://www.liverpoolphil.com/events/the-snowman",
-  "note": "Family Concert · Snow is falling, the Northern lights are dancing in the sky – and we’re off on the most enchanting adventure. · Classical Music (RLPO) · subscription"
- },
- {
-  "title": "Spirit of Christmas",
-  "date": "2026-12-19",
-  "time": "19:30",
   "genre": "Orkester",
   "venue": "Liverpool Philharmonic Hall",
-  "url": "https://www.liverpoolphil.com/events/spirit-of-christmas",
-  "note": "Royal Liverpool Philharmonic Orchestra · Liverpool's favourite festive tradition · Classical Music (RLPO) · subscription"
- },
- {
-  "title": "The Snowman in Concert",
-  "date": "2026-12-20",
-  "time": "",
-  "genre": "Barn & familj",
-  "venue": "Liverpool Philharmonic Hall",
-  "url": "https://www.liverpoolphil.com/events/the-snowman",
-  "note": "Family Concert · Snow is falling, the Northern lights are dancing in the sky – and we’re off on the most enchanting adventure. · Classical Music (RLPO) · subscription"
- },
- {
-  "title": "Spirit of Christmas",
-  "date": "2026-12-20",
-  "time": "19:30",
-  "genre": "Orkester",
-  "venue": "Liverpool Philharmonic Hall",
-  "url": "https://www.liverpoolphil.com/events/spirit-of-christmas",
-  "note": "Royal Liverpool Philharmonic Orchestra · Liverpool's favourite festive tradition · Classical Music (RLPO) · subscription"
- },
- {
-  "title": "Spirit of Christmas",
-  "date": "2026-12-21",
-  "time": "19:30",
-  "genre": "Orkester",
-  "venue": "Liverpool Philharmonic Hall",
-  "url": "https://www.liverpoolphil.com/events/spirit-of-christmas",
-  "note": "Royal Liverpool Philharmonic Orchestra · Liverpool's favourite festive tradition · Classical Music (RLPO) · subscription"
- },
- {
-  "title": "A Christmas Organ Treat",
-  "date": "2026-12-22",
-  "time": "13:00",
-  "genre": "Recital",
-  "venue": "Liverpool Philharmonic Hall",
-  "url": "https://www.liverpoolphil.com/book/instance/973205",
-  "note": "Lunchtime Concert · Ian Tracey performs a feast of festive treats on the organ · Classical Music (RLPO)"
- },
- {
-  "title": "Spirit of Christmas",
-  "date": "2026-12-22",
-  "time": "19:30",
-  "genre": "Orkester",
-  "venue": "Liverpool Philharmonic Hall",
-  "url": "https://www.liverpoolphil.com/events/spirit-of-christmas",
-  "note": "Royal Liverpool Philharmonic Orchestra · Liverpool's favourite festive tradition · Classical Music (RLPO) · subscription"
- },
- {
-  "title": "Spirit of Christmas",
-  "date": "2026-12-23",
-  "time": "19:30",
-  "genre": "Orkester",
-  "venue": "Liverpool Philharmonic Hall",
-  "url": "https://www.liverpoolphil.com/events/spirit-of-christmas",
-  "note": "Royal Liverpool Philharmonic Orchestra · Liverpool's favourite festive tradition · Classical Music (RLPO) · subscription"
+  "url": "https://www.liverpoolphil.com/events/harry-potter-and-the-goblet-of-fire-in-concert-12a",
+  "note": "Royal Liverpool Philharmonic Orchestra · Rediscover the magic of Harry Potter and the Goblet of Fire™ with the Orchestra · Classical Music (RLPO) · subscription"
  },
  {
   "title": "Beethoven 1 & 2: The Beginning",
@@ -169,6 +88,42 @@
   "venue": "Liverpool Philharmonic Hall",
   "url": "https://www.liverpoolphil.com/events/beethoven-9-ode-to-joy",
   "note": "Royal Liverpool Philharmonic Orchestra · The crowning glory of a genius · Classical Music (RLPO) · subscription"
+ },
+ {
+  "title": "Pixels Ensemble: Beethoven Firsts",
+  "date": "2027-02-08",
+  "time": "20:00",
+  "genre": "",
+  "venue": "Music Room",
+  "url": "https://www.liverpoolphil.com/book/instance/981402",
+  "note": "Close Up Concerts · Pixels Ensemble spotlight the youthful brilliance of Ludwig van Beethoven · Classical Music (RLPO)"
+ },
+ {
+  "title": "Roderick Williams with the Carducci Quartet",
+  "date": "2027-02-10",
+  "time": "19:30",
+  "genre": "",
+  "venue": "The Tung Auditorium",
+  "url": "https://www.liverpoolphil.com/book/instance/986201",
+  "note": "Chamber Music · A celebration of Schubert · Chamber music · subscription"
+ },
+ {
+  "title": "Rhapsody in Blue",
+  "date": "2027-02-11",
+  "time": "19:30",
+  "genre": "Orkester",
+  "venue": "Liverpool Philharmonic Hall",
+  "url": "https://www.liverpoolphil.com/book/instance/974201",
+  "note": "Royal Liverpool Philharmonic Orchestra · A Stateside soundtrack · Classical Music (RLPO) · subscription"
+ },
+ {
+  "title": "Rachmaninov Piano Concerto No.2",
+  "date": "2027-02-14",
+  "time": "14:00",
+  "genre": "Orkester",
+  "venue": "Liverpool Philharmonic Hall",
+  "url": "https://www.liverpoolphil.com/book/instance/974401",
+  "note": "Royal Liverpool Philharmonic Orchestra · Heartfelt passion and irresistible beauty · Classical Music (RLPO) · subscription"
  },
  {
   "title": "Reinventing Beethoven",
@@ -378,6 +333,24 @@
   "note": "Royal Liverpool Philharmonic Orchestra · Nature's power and beauty in full force · Classical Music (RLPO) · subscription"
  },
  {
+  "title": "Mozart+ Series No.3",
+  "date": "2027-05-23",
+  "time": "14:30",
+  "genre": "",
+  "venue": "The Tung Auditorium",
+  "url": "https://www.liverpoolphil.com/book/instance/986601",
+  "note": "Chamber Music · Legendary Liverpool pianist Paul Lewis presents the third instalment of his Mozart+ world tour · Chamber music · subscription"
+ },
+ {
+  "title": "Akram Abdulfattah",
+  "date": "2027-05-28",
+  "time": "20:00",
+  "genre": "",
+  "venue": "Music Room",
+  "url": "https://www.liverpoolphil.com/book/instance/1108401",
+  "note": "Liverpool Philharmonic in partnership with Liverpool Arab Arts Festival presents · Classical Music (Non-RLPO)"
+ },
+ {
   "title": "Firebird",
   "date": "2027-06-20",
   "time": "14:00",
@@ -394,5 +367,77 @@
   "venue": "Music Room",
   "url": "https://www.liverpoolphil.com/book/instance/984402",
   "note": "Lunchtime Concert · Miquel Ramos Salvadó performs works by Schumann, Widmann and Brahms · Classical Music (RLPO)"
+ },
+ {
+  "title": "Leeds International Piano Competition Recital",
+  "date": "2027-06-22",
+  "time": "19:30",
+  "genre": "Recital",
+  "venue": "The Tung Auditorium",
+  "url": "https://www.liverpoolphil.com/book/instance/986602",
+  "note": "Chamber Music · A solo recital featuring works by Schumann, Beethoven, Prokofiev and Errollyn Wallen · Chamber music · subscription"
+ },
+ {
+  "title": "The Sorcerer’s Apprentice",
+  "date": "2027-06-24",
+  "time": "19:30",
+  "genre": "Orkester",
+  "venue": "Liverpool Philharmonic Hall",
+  "url": "https://www.liverpoolphil.com/book/instance/977001",
+  "note": "Royal Liverpool Philharmonic Orchestra · Radulović returns in a spellbinding programme · Classical Music (RLPO) · subscription"
+ },
+ {
+  "title": "The Hunt for Pirate Treasure",
+  "date": "2027-06-27",
+  "time": "14:30",
+  "genre": "Barn & familj",
+  "venue": "Liverpool Philharmonic Hall",
+  "url": "https://www.liverpoolphil.com/book/instance/978401",
+  "note": "Family Concert · Ahoy there, mateys! We’re off on an adventure across the symphonic seas… · Classical Music (RLPO) · subscription"
+ },
+ {
+  "title": "Youth Company Festival: Liverpool Philharmonic Youth Brass Band Festival",
+  "date": "2027-07-04",
+  "time": "18:30",
+  "genre": "",
+  "venue": "Liverpool Philharmonic Hall",
+  "url": "https://www.liverpoolphil.com/book/instance/978601",
+  "note": "Liverpool Philharmonic Youth Company · Young musicians from across the region come together for a celebration of all things brass! · Classical Music (RLPO) · subscription"
+ },
+ {
+  "title": "Carmina Burana",
+  "date": "2027-07-08",
+  "time": "19:30",
+  "genre": "Orkester",
+  "venue": "Liverpool Philharmonic Hall",
+  "url": "https://www.liverpoolphil.com/book/instance/977002",
+  "note": "Royal Liverpool Philharmonic Orchestra · Dramatic, vibrant, pure electrifying power · Classical Music (RLPO) · subscription"
+ },
+ {
+  "title": "Fête de la Musique",
+  "date": "2027-07-12",
+  "time": "20:00",
+  "genre": "",
+  "venue": "Music Room",
+  "url": "https://www.liverpoolphil.com/book/instance/982201",
+  "note": "Close Up Concerts · An exploration of flute repertoire across more than two centuries through the lens of French musical training and expression · Classical Music (RLPO)"
+ },
+ {
+  "title": "Lang Lang",
+  "date": "2027-07-31",
+  "time": "19:30",
+  "genre": "",
+  "venue": "Liverpool Philharmonic Hall",
+  "url": "https://www.liverpoolphil.com/book/instance/1033001",
+  "note": "Kilimanjaro presents · Classical Music (Non-RLPO)"
+ },
+ {
+  "title": "The Big Christmas Sing A-Long with Aled Jones & Alexander Armstrong",
+  "date": "2027-12-15",
+  "time": "19:30",
+  "genre": "",
+  "venue": "Liverpool Philharmonic Hall",
+  "url": "https://www.liverpoolphil.com/book/instance/1109801",
+  "note": "Classical Music (Non-RLPO)"
  }
 ]

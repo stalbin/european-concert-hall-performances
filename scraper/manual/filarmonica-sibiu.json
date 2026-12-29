@@ -1,52 +1,152 @@
 [
  {
-  "title": "Concert simfonic dedicat Zilei Naționale a României",
-  "date": "2026-12-01",
+  "title": "Concert simfonic / Neil Thomson",
+  "date": "2027-01-14",
   "time": "19:00",
   "genre": "",
   "venue": "Sala Thalia",
-  "url": "https://filarmonicasibiu.ro/concert-simfonic-dedicat-zilei-nationale-a-romaniei",
+  "url": "https://filarmonicasibiu.ro/concert-simfonic-neil-thomson",
   "note": "Concert simfonic",
   "status": ""
  },
  {
-  "title": "SOLO IN LOOP - Maria Papageorgiou",
-  "date": "2026-12-09",
-  "time": "",
+  "title": "Concert simfonic, Tiberiu Oprea / Bartłomiej Tełewiak",
+  "date": "2027-01-21",
+  "time": "19:00",
   "genre": "",
-  "venue": "Chimnița Filarmonicii",
-  "url": "https://filarmonicasibiu.ro/solo-in-loop-maria-papageorgiou-zilele-minoritatilor-daruri-muzicale",
+  "venue": "Sala Thalia",
+  "url": "https://filarmonicasibiu.ro/concert-simfonic-tiberiu-oprea-bartlomiej-telewiak",
+  "note": "Concert simfonic",
+  "status": ""
+ },
+ {
+  "title": "Concert simfonic, Cristian Mandeal / Mircea Marian",
+  "date": "2027-01-28",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Sala Thalia",
+  "url": "https://filarmonicasibiu.ro/concert-simfonic-cristian-mandeal-mircea-marian",
+  "note": "Concert simfonic",
+  "status": ""
+ },
+ {
+  "title": "Concert simfonic / DameInCanto",
+  "date": "2027-02-04",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Sala Thalia",
+  "url": "https://filarmonicasibiu.ro/concert-simfonic-dameincanto",
+  "note": "Concert simfonic",
+  "status": ""
+ },
+ {
+  "title": "Carnavalul Filarmonicii - ediția a VIII-a",
+  "date": "2027-02-11",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Sala Thalia",
+  "url": "https://filarmonicasibiu.ro/carnavalul-filarmonicii-editia-a-viii-a",
+  "note": "Concert simfonic",
+  "status": ""
+ },
+ {
+  "title": "Concert simfonic, Manfredo Schmiedt / Antonio Di Cristofano",
+  "date": "2027-02-18",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Sala Thalia",
+  "url": "https://filarmonicasibiu.ro/concert-simfonic-manfredo-schmiedt-antonio-di-cristofano",
+  "note": "Concert simfonic",
+  "status": ""
+ },
+ {
+  "title": "Recital cameral / Adriana și Ștefan Cazacu",
+  "date": "2027-02-19",
+  "time": "19:00",
+  "genre": "",
+  "venue": "",
+  "url": "https://filarmonicasibiu.ro/recital-cameral-adriana-si-stefan-cazacu",
   "note": "Concert cameral",
   "status": ""
  },
  {
-  "title": "Concert simfonic dedicat Zilei Minorităților",
-  "date": "2026-12-10",
+  "title": "Concert simfonic dedicat Zilei Naționale a Japoniei",
+  "date": "2027-02-25",
   "time": "19:00",
   "genre": "",
   "venue": "Sala Thalia",
-  "url": "https://filarmonicasibiu.ro/concert-simfonic-dedicat-zilei-minoritatilor",
+  "url": "https://filarmonicasibiu.ro/concert-simfonic-dedicat-zilei-nationale-a-japoniei",
   "note": "Concert simfonic",
   "status": ""
  },
  {
-  "title": "Concert de Crăciun - Jacopo Rivani, Iulia Isaev",
-  "date": "2026-12-17",
+  "title": "Recital cameral / Cristian Niculescu și Florin Paul",
+  "date": "2027-03-03",
+  "time": "19:00",
+  "genre": "",
+  "venue": "",
+  "url": "https://filarmonicasibiu.ro/recital-cameral-cristian-niculescu-si-florin-paul",
+  "note": "Concert cameral",
+  "status": ""
+ },
+ {
+  "title": "Concert simfonic, Vanessa Benelli Mosell / Cristian Niculescu / Florin Paul",
+  "date": "2027-03-04",
   "time": "19:00",
   "genre": "",
   "venue": "Sala Thalia",
-  "url": "https://filarmonicasibiu.ro/concert-de-craciun-jacopo-rivani-iulia-isaev",
+  "url": "https://filarmonicasibiu.ro/concert-simfonic-vanessa-benelli-mosell-cristian-niculescu-florin-paul",
   "note": "Concert simfonic",
   "status": ""
  },
  {
-  "title": "Concert de Crăciun - Jacopo Rivani, Iulia Isaev",
-  "date": "2026-12-18",
+  "title": "Astor Piazzolla, o poveste autentică",
+  "date": "2027-03-10",
   "time": "19:00",
   "genre": "",
   "venue": "Sala Thalia",
-  "url": "https://filarmonicasibiu.ro/concert-de-craciun-jacopo-rivani-iulia-isaev",
+  "url": "https://filarmonicasibiu.ro/astor-piazzolla-o-poveste-autentica",
+  "note": "Concert",
+  "status": ""
+ },
+ {
+  "title": "Concert simfonic, Johannes Wildner / Dragoș Dimitriu",
+  "date": "2027-03-11",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Sala Thalia",
+  "url": "https://filarmonicasibiu.ro/concert-simfonic-johannes-wildner-dragos-dimitriu",
   "note": "Concert simfonic",
+  "status": ""
+ },
+ {
+  "title": "Concert simfonic, Alain Pâris / Csíky Boldizsár",
+  "date": "2027-03-18",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Sala Thalia",
+  "url": "https://filarmonicasibiu.ro/concert-simfonic-alain-paris-csiky-boldizsar",
+  "note": "Concert simfonic",
+  "status": ""
+ },
+ {
+  "title": "Concert simfonic dedicat Paștelui Catolic",
+  "date": "2027-03-25",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Sala Thalia",
+  "url": "https://filarmonicasibiu.ro/concert-simfonic-dedicat-pastelui-catolic",
+  "note": "Concert simfonic",
+  "status": ""
+ },
+ {
+  "title": "Recital cameral, Ștefan Cazacu / Alexandru Mihai Burcă",
+  "date": "2027-03-26",
+  "time": "19:00",
+  "genre": "",
+  "venue": "Sala Thalia",
+  "url": "https://filarmonicasibiu.ro/recital-cameral-stefan-cazacu-alexandru-mihai-burca",
+  "note": "Concert cameral",
   "status": ""
  }
 ]
